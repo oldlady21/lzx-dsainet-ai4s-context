@@ -1,8 +1,8 @@
 # lzx-dsainet-ai4s 讨论资料入口
 
 仓库：https://github.com/oldlady21/lzx-dsainet-ai4s-context
-导出时间（UTC）：2026-11-28T11:18:04.272257+00:00
-快照身份：`ee5d57ae4e0ccdbf9d0e448c67d482df7955cdb45c13a82688bddc98eb6735a8`
+导出时间（UTC）：2026-12-02T16:58:21.509336+00:00
+快照身份：`29c2bf175ae9cb530d607a4a386ec6124f64630a1dbe0c968215b60cd444cd7d`
 
 这是本地已保存文件的公开讨论副本。来源与公开文件 SHA-256、脱敏计数、未公开引用见 [SYNC_MANIFEST.json](SYNC_MANIFEST.json)。
 机器字段已机械脱敏；保留原研究身份、冻结边界、预算、证据状态和历史。它不替代本地权威记录，不授予执行/恢复/改协议权限。
@@ -17,17 +17,24 @@
 {
   "dsainet": {
     "source_path": "ai4s/programs/dsainet/research/STATE.yaml",
-    "source_sha256": "164969d5eb490c63ca1490c3c669b1ecbd2a1fa3888476a41b3c5f28ed71d6df",
+    "source_sha256": "18c0133cf62293b982b100182baa9ebab9761760b8499f39bb00823fdcf42ed8",
     "source_public_url": "https://github.com/oldlady21/lzx-dsainet-ai4s-context/blob/main/ai4s/programs/dsainet/research/STATE.yaml",
     "source_in_this_repository": true,
-    "source_updated_at": "2026-11-28T11:05:59.792927+00:00",
-    "status": "COMPLETE_MAX_ROUNDS",
-    "paused": true,
-    "active_run": null,
+    "source_updated_at": "2026-12-02T16:39:34.885259+00:00",
+    "status": "WAITING_REMOTE",
+    "paused": false,
+    "active_run": {
+      "round_id": "dsainet-cov-conditioned-spatial-r1",
+      "dispatch_status": "REMOTE_ACCEPTED"
+    },
     "active_operation": null
   }
 }
 ```
+
+## 文献检索
+
+[MI-EEG 文献检索指南](https://github.com/oldlady21/lzx-mieeg-ai4s-context/blob/main/refs/papers/_index/PUBLIC_SEARCH.md)
 
 ## 阅读顺序
 
@@ -49,7 +56,7 @@
 - [ai4s/PROMPT_INDEX.yaml](<ai4s/PROMPT_INDEX.yaml>)
 - [ai4s/README.md](<ai4s/README.md>)
 - [ai4s/programs/dsainet/PROGRAM.yaml](<ai4s/programs/dsainet/PROGRAM.yaml>)
-- [ai4s/programs/dsainet/PROJECT_PROMPT_v4.1.md](<ai4s/programs/dsainet/PROJECT_PROMPT_v4.1.md>)
+- [ai4s/programs/dsainet/PROJECT_PROMPT_v4.2.md](<ai4s/programs/dsainet/PROJECT_PROMPT_v4.2.md>)
 - [ai4s/programs/dsainet/research/CLAIM_LEDGER.yaml](<ai4s/programs/dsainet/research/CLAIM_LEDGER.yaml>)
 - [ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md](<ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md>)
 - [ai4s/programs/dsainet/research/EVIDENCE_INDEX.yaml](<ai4s/programs/dsainet/research/EVIDENCE_INDEX.yaml>)
@@ -78,6 +85,7 @@
 ## 未公开范围
 
 - 论文PDF、*-paper.md原文读取稿/全文翻译及DOCX继续作为网页项目稳定附件，未纳入公开同步。
+- 文献本地总账、库存、待核版本、入库日志、迁移回执和检索数据库均留在本地。母库仅提供公开检索指南、分类和研究问题索引。
 - boundary.py有多个同名实例，未确认截图文件身份，未纳入。
 - 不自动递归补齐引用；未公开引用见每库SYNC_MANIFEST.json。
 - 不上传凭据、SSH配置、数据集、checkpoint、原始预测、机器日志或完整实验目录。

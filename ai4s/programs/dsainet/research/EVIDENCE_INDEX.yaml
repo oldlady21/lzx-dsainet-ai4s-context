@@ -243,6 +243,77 @@
       "stage_b_authorized_conditionally": true,
       "standard_verified_intake": true,
       "verification_sha256": "2b5bacfaf6c14b2e858bdaa060f1830e028d82f94fe01761cb89198bcefcd4e9"
+    },
+    {
+      "analysis": "ai4s/programs/dsainet/research/cue4_inter_probe_20261130/SOURCE_PROBE_ANALYSIS.json",
+      "analysis_sha256": "4c28e839d7e99989bad2ed7f34babd28ae0245ad1ff5b4dbf4f6f36ba5ffb658",
+      "analysis_source": "ai4s/programs/dsainet/research/cue4_inter_probe_20261130/analyze_probe.py",
+      "analysis_source_sha256": "f202ff5c4d19fcc5a7ed03364ae5d77db1ae2658f5227d4a236ccfac776ade0a",
+      "audit_forwards": 0,
+      "binding": "ai4s/programs/dsainet/research/cue4_inter_probe_20261130/PROBE_BINDING.json",
+      "binding_sha256": "882c375f90922d0d6f0ac18377cc638cd59097204034e93bbcd5ad7d2d633795",
+      "chain_id": "dsainet-transaction-v4.1",
+      "claim_created": false,
+      "decision": "NO_STABLE_DIFFERENCE",
+      "encoder_updates": 0,
+      "evidence_id": "DSAINET-CUE4-INTER-SOURCE-PROBE-20261130",
+      "excluded_forwards": 0,
+      "fit_checkpoint_extracts": 18,
+      "freeze": "ai4s/programs/dsainet/research/cue4_inter_probe_20261130/FREEZE.md",
+      "freeze_sha256": "2c69c86691f00599c0405a8d345fe50fc566ae59c3e907a22cbf6b5c8214ef20",
+      "host_method_check": "Astra",
+      "neural_training_eligible": false,
+      "probe_fits": 36,
+      "probe_source": "ai4s/programs/dsainet/research/cue4_inter_probe_20261130/source_probe.py",
+      "probe_source_sha256": "65dd089bc1f51ecaa58a6ea1b20c32b9f696d951e728e910ba6815b455216073",
+      "receipt": "ai4s/programs/dsainet/research/cue4_inter_probe_20261130/SOURCE_PROBE_RECEIPT.json",
+      "receipt_sha256": "0d0b3fd2f7c9add51a4c9d92326adda68b1a5eb2b78f877d9932f96a89392c0a",
+      "report": "ai4s/programs/dsainet/research/cue4_inter_probe_20261130/REPORT.md",
+      "report_sha256": "0c2fd91247d29516bf5353b3fe183c6c7daffee81b5f323dc21a20100efa36e1",
+      "research_id": "cue4_inter_probe_20261130",
+      "role": "exposed_source_only_matched_linear_readout_diagnostic",
+      "source_contract_file_sha256": "ce85a7188682a2fa7075f079f2182edaf60f218f65945c3588257cfb96ba4508",
+      "source_manifest_sha256": "fc22f73be4c0243f430fbaafb236433d764eb7bbea443ca9f059a5784e89e26d",
+      "source_run_id": "2026-11-30_dsainet_b0_band_limited_central_columns_r1-full-w1",
+      "source_select_rows_read": 20736
+    },
+    {
+      "analysis": "ai4s/programs/dsainet/research/cue4_source_ladder_20261130/LADDER_ANALYSIS.json",
+      "analysis_sha256": "e56dea77e3afe22edf7acbac187edd53cdea76dbdf65e07a2dc7d442d447123c",
+      "audit_forwards": 0,
+      "audit_predictions_read": 0,
+      "binding": "ai4s/programs/dsainet/research/cue4_source_ladder_20261130/LADDER_BINDING.json",
+      "binding_sha256": "dc5923caf7b2a4504bde751fffb8a6c3023e360412ce0818ec8bd5bd9bf7e7a7",
+      "chain_id": "dsainet-transaction-v4.1",
+      "claim_created": false,
+      "decision": "NO_STABLE_REPRESENTATION_GAP",
+      "encoder_updates": 0,
+      "evidence_id": "DSAINET-CUE4-SOURCE-LADDER-20261130",
+      "excluded_forwards": 0,
+      "freeze": "ai4s/programs/dsainet/research/cue4_source_ladder_20261130/FREEZE.md",
+      "freeze_sha256": "2b86a1061ebab110928c1cefd069a67b9b51de1f678eb9a0c01ca0aff1d81f23",
+      "frozen_weights": 18,
+      "neural_training_eligible": false,
+      "probe_fits": 342,
+      "receipt": "ai4s/programs/dsainet/research/cue4_source_ladder_20261130/LADDER_RECEIPT.json",
+      "receipt_sha256": "bf69b78d94ade5336cef006426d6cf06f4096f842acf718a2c6139c45744b7cf",
+      "report": "ai4s/programs/dsainet/research/cue4_source_ladder_20261130/REPORT.md",
+      "report_sha256": "c0f1eb2f8ce0442494f268cb84fa173d10c5778c5a65e4a5ba10e5055e7d3e63",
+      "research_id": "cue4_source_ladder_20261130",
+      "role": "exposed_source_only_fixed_readout_representation_diagnostic",
+      "source_contract_file_sha256": "ce85a7188682a2fa7075f079f2182edaf60f218f65945c3588257cfb96ba4508",
+      "source_evidence_ids": [
+        "AI4S-DSAINET-BAND-LIMITED-CENTRAL-COLUMNS-R1",
+        "DSAINET-CUE4-INTER-SOURCE-PROBE-20261130"
+      ],
+      "source_manifest_sha256": "fc22f73be4c0243f430fbaafb236433d764eb7bbea443ca9f059a5784e89e26d",
+      "source_review_direction": "DSAINET-V41-SERIAL-20261130E-03",
+      "source_run_id": "2026-11-30_dsainet_b0_band_limited_central_columns_r1-full-w1",
+      "source_units": 36,
+      "verification": "ai4s/programs/dsainet/research/cue4_source_ladder_20261130/RECEIPT_VERIFICATION.json",
+      "verification_sha256": "1118d6da6bb0dc9676c378427b947fa440c710020d26b75007ac443faeed646e",
+      "worker": "ai4s/programs/dsainet/research/cue4_source_ladder_20261130/source_ladder.py",
+      "worker_sha256": "07f899d085c2c0254b95ca18eab25dd690fbf649626c8c9fddb9c3ab43c387b5"
     }
   ],
   "direction_decisions": [
@@ -5364,6 +5435,1725 @@
       "training_contract": "ai4s/programs/dsainet/research/dsainet-b0-lateral-hand-readout-r1.yaml",
       "training_contract_canonical_sha256": "e41316d9cbd5e9c994c5c3d26d9909e88182b9674c68f97d883c8ae7e47986e4",
       "training_contract_file_sha256": "972a6625ee8ac9c662550d1fed30348d083d0c57c77f735805d8db781b0dab15"
+    },
+    {
+      "chain_id": "dsainet-transaction-v4.1",
+      "development_protocol": "ai4s/programs/dsainet/research/development_protocol_20261128/PROTOCOL.md",
+      "direction_id": "DSAINET-V41-SERIAL-20261129A-01",
+      "dispatch_report": "ai4s/programs/dsainet/research/serial_screen_20261129a/DISPATCH_REPORT.md",
+      "dispatch_run_id": "2026-11-29_dsainet_b0_source_scale_shrinkage_r1-full-w1",
+      "dispatch_status": "COMPLETE_VERIFIED",
+      "external_review": {
+        "conversation_id": "878d2a2a-121f-4fff-b7e7-48de3bb380a4",
+        "path": "ai4s/programs/dsainet/research/serial_screen_20261129a/NEON_01.json",
+        "requested_model": "gemini-4-neon-high",
+        "sha256": "d1bc5613b23b670dd9a986df5eee241c4259502f851934bcb316d21f8c33b93c",
+        "status": "COMPLETE"
+      },
+      "qualification_decision": "RETAIN_SOURCE_SCALE_SHRINKAGE",
+      "qualification_freeze": "ai4s/programs/dsainet/research/serial_screen_20261129a/FREEZE_01.json",
+      "qualification_freeze_sha256": "b30d17da362c29547c81febbb62f940b03ead05e49788ca3ee3579f2705e3ee7",
+      "qualification_result": "ai4s/programs/dsainet/research/serial_screen_20261129a/RESULT_01.json",
+      "qualification_result_sha256": "39c026e733905594d21338b0687ffd58d42f5a93943aa0ea0cc6b96eaee20951",
+      "record": "ai4s/programs/dsainet/research/serial_screen_20261129a/CANDIDATE_01.md",
+      "remote_status_record": "ai4s/programs/dsainet/research/serial_screen_20261129a/REMOTE_DISPATCH_STATUS.json",
+      "report": "ai4s/programs/dsainet/research/serial_screen_20261129a/DISPOSITION_01.md",
+      "scientific_disposition": "STOP_SOURCE_SCALE_SHRINKAGE",
+      "scientific_fits": 18,
+      "screen_evidence_id": "AI4S-DSAINET-SOURCE-SCALE-SHRINKAGE-R1",
+      "screen_report": "ai4s/programs/dsainet/research/serial_screen_20261129a/closeout/REPORT.md",
+      "source_evidence_ids": [
+        "AI4S-DSAINET-LATERAL-HAND-READOUT-R1"
+      ],
+      "training_contract": "ai4s/programs/dsainet/research/dsainet-b0-source-scale-shrinkage-r1.yaml",
+      "training_contract_canonical_sha256": "5f182453b6038a2bc24615955058a646a235e3023d9829d0dc02d035744837bf",
+      "training_contract_file_sha256": "d5cedff951db44286d66d8f75346edc3ae9ba48a393e3590d2658d2d8a069523"
+    },
+    {
+      "chain_id": "dsainet-transaction-v4.1",
+      "development_protocol": "ai4s/programs/dsainet/research/development_protocol_20261128/PROTOCOL.md",
+      "direction_id": "DSAINET-V41-SERIAL-20261129B-01",
+      "dispatch_status": "STOPPED_PRETRAIN",
+      "external_review": {
+        "conversation_id": "fcedfeca-c2ef-4b60-8831-11944128785e",
+        "path": "ai4s/programs/dsainet/research/serial_screen_20261129b/NEON_01.json",
+        "requested_model": "gemini-4-neon-high",
+        "sha256": "b851772ce89bfea5680d62206d58d1cf9d8e5f795f057f9b0093652b464ea75b",
+        "status": "COMPLETE"
+      },
+      "qualification_decision": "STOP_CHRONO_POSITION_UPDATE",
+      "qualification_freeze": "ai4s/programs/dsainet/research/serial_screen_20261129b/FREEZE_01.json",
+      "qualification_freeze_sha256": "ca1261bcad73a7936c0a7b926997361b94d75b6107376ebb160fa480ed4af9c2",
+      "qualification_result": "ai4s/programs/dsainet/research/serial_screen_20261129b/RESULT_01.json",
+      "qualification_result_sha256": "176bb02809b681106ab59c0376448d09e0d4a35bf1d98004ab4b6e28c6b141b8",
+      "record": "ai4s/programs/dsainet/research/serial_screen_20261129b/CANDIDATE_01.md",
+      "report": "ai4s/programs/dsainet/research/serial_screen_20261129b/DISPOSITION_01.md",
+      "scientific_fits": 0,
+      "source_evidence_ids": [
+        "AI4S-DSAINET-SOURCE-SCALE-SHRINKAGE-R1"
+      ]
+    },
+    {
+      "chain_id": "dsainet-transaction-v4.1",
+      "development_protocol": "ai4s/programs/dsainet/research/development_protocol_20261128/PROTOCOL.md",
+      "direction_id": "DSAINET-V41-SERIAL-20261129B-02",
+      "dispatch_report": "ai4s/programs/dsainet/research/serial_screen_20261129b/DISPATCH_REPORT.md",
+      "dispatch_run_id": "2026-11-29_dsainet_b0_convtime_boundary_support_r1-full-w1",
+      "dispatch_status": "COMPLETE_VERIFIED",
+      "external_review": {
+        "conversation_id": "65035b83-10c9-4efa-80d6-ca967ba89dcc",
+        "path": "ai4s/programs/dsainet/research/serial_screen_20261129b/NEON_02.json",
+        "requested_model": "gemini-4-neon-high",
+        "sha256": "626d05cde36473ee1f5914e8fc6e5a005b466f9eba60edca1472db8e70a58eb6",
+        "status": "COMPLETE"
+      },
+      "qualification_decision": "RETAIN_BOUNDARY_SUPPORT",
+      "qualification_freeze": "ai4s/programs/dsainet/research/serial_screen_20261129b/FREEZE_02.json",
+      "qualification_freeze_sha256": "0a722c764fe0a2188017a27e65de7fff503ef8a03e34ffe8be9fe03a416966e9",
+      "qualification_result": "ai4s/programs/dsainet/research/serial_screen_20261129b/RESULT_02.json",
+      "qualification_result_sha256": "79c112b9333256bfc2949a1117150bba50a57a3322bcb300a273441b7060d4a7",
+      "record": "ai4s/programs/dsainet/research/serial_screen_20261129b/CANDIDATE_02.md",
+      "remote_status_record": "ai4s/programs/dsainet/research/serial_screen_20261129b/REMOTE_DISPATCH_STATUS.json",
+      "report": "ai4s/programs/dsainet/research/serial_screen_20261129b/DISPOSITION_02.md",
+      "scientific_disposition": "STOP_CONVTIME_BOUNDARY_SUPPORT",
+      "scientific_fits": 18,
+      "screen_evidence_id": "AI4S-DSAINET-CONVTIME-BOUNDARY-SUPPORT-R1",
+      "screen_report": "ai4s/programs/dsainet/research/serial_screen_20261129b/closeout/REPORT.md",
+      "source_evidence_ids": [
+        "AI4S-DSAINET-SOURCE-SCALE-SHRINKAGE-R1"
+      ],
+      "training_contract": "ai4s/programs/dsainet/research/dsainet-b0-convtime-boundary-support-r1.yaml",
+      "training_contract_canonical_sha256": "cb2bf77ce1d84a1afaf4232aae367efefeac4eabb42a05b1ed0757dbe9a399f2",
+      "training_contract_file_sha256": "0d0538de5bdf3c81453213994c7f9d298b84e3cc5bc87f892fba37092e318337"
+    },
+    {
+      "chain_id": "dsainet-transaction-v4.1",
+      "development_protocol": "ai4s/programs/dsainet/research/development_protocol_20261130/PROTOCOL.md",
+      "direction_id": "DSAINET-V41-SERIAL-20261130-01",
+      "dispatch_status": "STOPPED_PRETRAIN",
+      "qualification_decision": "STOP_LEFT_FEET_COLUMN_RESIDUAL",
+      "qualification_freeze": "ai4s/programs/dsainet/research/serial_screen_20261130/CANDIDATE_01.md",
+      "qualification_freeze_sha256": "8fb316b0777b01d9bd82ce7ef3fae48ba241b6b6160e7d49d8b3e00e8c3063a0",
+      "qualification_result": "ai4s/programs/dsainet/research/serial_screen_20261130/RESULT_01.json",
+      "qualification_result_sha256": "f03b6a02e08c0e631efcc1d2b4c400f9bd5e27559b1ec1270a6113f0247d4700",
+      "record": "ai4s/programs/dsainet/research/serial_screen_20261130/CANDIDATE_01.md",
+      "report": "ai4s/programs/dsainet/research/serial_screen_20261130/DISPOSITION_01.md",
+      "scientific_fits": 0,
+      "source_evidence_ids": [
+        "AI4S-DSAINET-CENTRAL-WAVEFORM-COMPLETION-R1"
+      ]
+    },
+    {
+      "chain_id": "dsainet-transaction-v4.1",
+      "development_protocol": "ai4s/programs/dsainet/research/development_protocol_20261130/PROTOCOL.md",
+      "direction_id": "DSAINET-V41-SERIAL-20261130-02",
+      "dispatch_status": "STOPPED_PRETRAIN",
+      "external_review": {
+        "conversation_id": "efabb794-1466-4c47-8ff1-7c0e7f9166f3",
+        "path": "ai4s/programs/dsainet/research/serial_screen_20261130/NEON_02.json",
+        "requested_model": "gemini-4-neon-high",
+        "sha256": "f0920d2f9aa49889543049615c347041d0d5369a1e2c1c458eba6ea6c78d79d7",
+        "status": "COMPLETE"
+      },
+      "qualification_decision": "STOP_JOINT_CE_HAND_GUARD",
+      "qualification_freeze": "ai4s/programs/dsainet/research/serial_screen_20261130/CANDIDATE_02.md",
+      "qualification_freeze_sha256": "d4b464983040f4c20ff01e24a68dd5ac8eb5bc41570c0eaf1214282d451f6f7c",
+      "qualification_result": "ai4s/programs/dsainet/research/serial_screen_20261130/RESULT_02.json",
+      "qualification_result_sha256": "71dc8674c7cab86b427c0b82fbb0c8253dbf847677da22249a176467c41a2300",
+      "record": "ai4s/programs/dsainet/research/serial_screen_20261130/CANDIDATE_02.md",
+      "report": "ai4s/programs/dsainet/research/serial_screen_20261130/DISPOSITION_02.md",
+      "scientific_fits": 0,
+      "source_evidence_ids": [
+        "AI4S-DSAINET-LATERAL-HAND-READOUT-R1"
+      ]
+    },
+    {
+      "chain_id": "dsainet-transaction-v4.1",
+      "development_protocol": "ai4s/programs/dsainet/research/development_protocol_20261130/PROTOCOL.md",
+      "direction_id": "DSAINET-V41-SERIAL-20261130-03",
+      "dispatch_status": "STOPPED_PRETRAIN",
+      "qualification_decision": "STOP_FIXED_HAND_LATERAL_RESIDUAL",
+      "qualification_freeze": "ai4s/programs/dsainet/research/serial_screen_20261130/CANDIDATE_03.md",
+      "qualification_freeze_sha256": "34a44b6213cfb3b5d5c5c352678a97401e306ee617fe52db480fdae0c7fcfa6f",
+      "qualification_result": "ai4s/programs/dsainet/research/serial_screen_20261130/RESULT_03.json",
+      "qualification_result_sha256": "e5b98c4b56094e3fbc8ad8acc71d1595587d509720d9740c54ca96610f5b7b69",
+      "record": "ai4s/programs/dsainet/research/serial_screen_20261130/CANDIDATE_03.md",
+      "report": "ai4s/programs/dsainet/research/serial_screen_20261130/DISPOSITION_03.md",
+      "scientific_fits": 0,
+      "source_evidence_ids": [
+        "AI4S-DSAINET-LATERAL-HAND-READOUT-R1"
+      ]
+    },
+    {
+      "chain_id": "dsainet-transaction-v4.1",
+      "development_protocol": "ai4s/programs/dsainet/research/development_protocol_20261130/PROTOCOL.md",
+      "direction_id": "DSAINET-V41-SERIAL-20261130-04",
+      "dispatch_report": "ai4s/programs/dsainet/research/serial_screen_20261130/DISPATCH_REPORT.md",
+      "dispatch_run_id": "2026-11-30_dsainet_b0_band_limited_central_columns_r1-full-w1",
+      "dispatch_status": "COMPLETE_VERIFIED",
+      "external_review": {
+        "conversation_id": "7672f69e-ea84-482d-90b2-5580bfd0865e",
+        "coverage": "initial design, followed by locally verified revision",
+        "path": "ai4s/programs/dsainet/research/serial_screen_20261130/NEON_04.json",
+        "requested_model": "gemini-4-neon-high",
+        "sha256": "bf1cfddb992530a703facf34489214f824840e69da63b5f846a341f6b66a989b",
+        "status": "COMPLETE"
+      },
+      "qualification_decision": "RETAIN_BAND_LIMITED_CENTRAL_COLUMNS_FOR_MULTISUBJECT_DESIGN",
+      "qualification_freeze": "ai4s/programs/dsainet/research/serial_screen_20261130/CANDIDATE_04.md",
+      "qualification_freeze_sha256": "ed7b3dc3914c1b9a83e2572a12eff00bfe45ca1589c7e5ac7c6b377e91710787",
+      "qualification_result": "ai4s/programs/dsainet/research/serial_screen_20261130/RESULT_04.json",
+      "qualification_result_sha256": "cd70d894f1a8b7dd9800c2166c7cff9cacf4aa727722570d3834cb52308fbd33",
+      "record": "ai4s/programs/dsainet/research/serial_screen_20261130/CANDIDATE_04.md",
+      "remote_status_record": "ai4s/programs/dsainet/research/serial_screen_20261130/REMOTE_DISPATCH_STATUS.json",
+      "remote_status_sha256": "d44d18e29c3cc6bb47623e005371a0b9be519f8cdf45ab6bde462fd7c66acbde",
+      "report": "ai4s/programs/dsainet/research/serial_screen_20261130/DISPOSITION_04.md",
+      "research_brief": "ai4s/programs/dsainet/research/serial_screen_20261130/research_brief.md",
+      "research_brief_sha256": "d7fcccef6032d41cf5474780c2cc13a2b9909c2a3ba484df9811fcec4c384233",
+      "scheduled_scientific_audits": 54,
+      "scheduled_scientific_fits": 54,
+      "scientific_audits": 54,
+      "scientific_disposition": "STOP_BAND_LIMITED_CENTRAL_COLUMNS",
+      "scientific_fits": 54,
+      "screen_evidence_id": "AI4S-DSAINET-BAND-LIMITED-CENTRAL-COLUMNS-R1",
+      "screen_report": "ai4s/programs/dsainet/research/serial_screen_20261130/closeout/REPORT.md",
+      "source_evidence_ids": [
+        "AI4S-DSAINET-CENTRAL-WAVEFORM-COMPLETION-R1"
+      ],
+      "technical_check": "ai4s/programs/dsainet/research/serial_screen_20261130/TECH_04.json",
+      "technical_check_sha256": "24b1a5505ae90c886c6df3b21f224b08450fa5b1446e70d7095e473a759e5a75",
+      "training_contract": "ai4s/programs/dsainet/research/dsainet-b0-band-limited-central-columns-r1.yaml",
+      "training_contract_canonical_sha256": "9efb4aac5c2e5f4ae117032f67281ba47789da6baf6f174cb2997e12919e0806",
+      "training_contract_file_sha256": "ce85a7188682a2fa7075f079f2182edaf60f218f65945c3588257cfb96ba4508"
+    },
+    {
+      "chain_id": "dsainet-transaction-v4.1",
+      "design_disposition": "STOP_PREFREEZE_54_FIT_DESIGN",
+      "development_protocol": "ai4s/programs/dsainet/research/development_protocol_20261130/PROTOCOL.md",
+      "direction_id": "DSAINET-V41-SERIAL-20261130B-01",
+      "dispatch_status": "STOPPED_PREFREEZE",
+      "external_review": {
+        "actual_model_variant": null,
+        "coverage": "design_consultation",
+        "delivery": "user_managed_web",
+        "path": "ai4s/programs/dsainet/research/serial_screen_20261130b/WEB_REVIEW_PACKET.md",
+        "raw_export": "ai4s/programs/dsainet/research/serial_screen_20261130b/WEB_REVIEW_GEMINI_20261130.md",
+        "raw_export_sha256": "d24a334880ec71f4f1c2b60bf61f280ba2596049cb7ce8ed12e78da316bee84d",
+        "recommendation": "STOP",
+        "reported_model_family": "Gemini",
+        "sha256": "067653739d5a7e2ec6b2ac2d4d7397b74d7b675ec025c615f9e002167cef606a",
+        "status": "RECEIVED_USER_WEB_REVIEW",
+        "submitted_prompt_verified": true
+      },
+      "qualification_decision": "RETAIN_LATERAL_POWER_RIGHT_HAND_TONGUE_FOR_MULTISUBJECT_DESIGN",
+      "qualification_freeze": "ai4s/programs/dsainet/research/serial_screen_20261130b/CANDIDATE_01.md",
+      "qualification_freeze_sha256": "4d501e1cd0af0a62dd263f8e3dd89c4a36d15b04115fed003e86909490d12e7c",
+      "qualification_result": "ai4s/programs/dsainet/research/serial_screen_20261130b/RESULT_01.json",
+      "qualification_result_sha256": "fffebcd149dac770c905cf3252e8b4605d7deb75284a89900939944730b7c921",
+      "qualification_script": "ai4s/programs/dsainet/research/serial_screen_20261130b/replay_power.py",
+      "qualification_script_sha256": "28b8ab28a4ea16320913d0b5ec9fc982e313700f55516af18dbddfe1e3ebf95d",
+      "record": "ai4s/programs/dsainet/research/serial_screen_20261130b/CANDIDATE_01.md",
+      "record_sha256": "4d501e1cd0af0a62dd263f8e3dd89c4a36d15b04115fed003e86909490d12e7c",
+      "report": "ai4s/programs/dsainet/research/serial_screen_20261130b/DISPOSITION_01.md",
+      "report_sha256": "b0703c30f41238cea17b32a51f5983b7fe136593b7a5ef007f4aed905695aaca",
+      "research_brief": "ai4s/programs/dsainet/research/serial_screen_20261130b/research_brief.md",
+      "research_brief_sha256": "31bab338c1f116461554cb9d3af076f52bc267e4e569300d3125f94565b60b99",
+      "review_disposition": "ai4s/programs/dsainet/research/serial_screen_20261130b/REVIEW_DISPOSITION.md",
+      "review_disposition_sha256": "73453cc04a94689fa4902a301bb8fdfc8b56648384fbfb124a2c465f76af337a",
+      "scientific_audits": 0,
+      "scientific_disposition": "UTILITY_UNTESTED",
+      "scientific_fits": 0,
+      "source_evidence_ids": [
+        "AI4S-DSAINET-BAND-LIMITED-CENTRAL-COLUMNS-R1",
+        "AI4S-DSAINET-LATERAL-HAND-READOUT-R1"
+      ],
+      "source_manifest_sha256": "fc22f73be4c0243f430fbaafb236433d764eb7bbea443ca9f059a5784e89e26d",
+      "source_run_id": "2026-11-30_dsainet_b0_band_limited_central_columns_r1-full-w1"
+    },
+    {
+      "chain_id": "dsainet-transaction-v4.1",
+      "direction_id": "DSAINET-V41-SERIAL-20261130C-01",
+      "dispatch_status": "STOPPED_PRETRAIN",
+      "host_cross_check": "Astra; near-neighbor and design only; no external adjudication",
+      "qualification_decision": "STOP_CROSS_GROUP_SPECTRUM_JITTER",
+      "qualification_result": "ai4s/programs/dsainet/research/serial_screen_20261130c/RESULT_01.json",
+      "qualification_result_sha256": "625fb1247460f6294e1b7fd37f492e6d183bc4efd0a83c3ec6a3ec688b01c9c5",
+      "qualification_script": "ai4s/programs/dsainet/research/serial_screen_20261130c/check_cross_spectrum.py",
+      "qualification_script_sha256": "bf1c8ef92baed7ba7f7e96614ac680578ddc0e2c72e900152da486d2bb8018c4",
+      "record": "ai4s/programs/dsainet/research/serial_screen_20261130c/CANDIDATE_01.md",
+      "record_sha256": "00558092aef237bc4d75733e0047b5c0b4d91a53f179fe854b1bb2f4e2e18dbd",
+      "report": "ai4s/programs/dsainet/research/serial_screen_20261130c/DISPOSITION_01.md",
+      "report_sha256": "53d16e8eb0863c7f465a7195a85a356c72a84a832f5499cb3d5c4f98918de50b",
+      "scientific_audits": 0,
+      "scientific_fits": 0,
+      "source_evidence_ids": [
+        "AI4S-DSAINET-BAND-LIMITED-CENTRAL-COLUMNS-R1"
+      ]
+    },
+    {
+      "chain_id": "dsainet-transaction-v4.1",
+      "direction_id": "DSAINET-V41-SERIAL-20261130C-02",
+      "dispatch_status": "STOPPED_PRETRAIN",
+      "qualification_decision": "STOP_POWER_SUPPORTED_PAIR_LOSS",
+      "qualification_result": "ai4s/programs/dsainet/research/serial_screen_20261130c/RESULT_02.json",
+      "qualification_result_sha256": "8be46e96b3478864a2d88e64adc86b64d6f21fa9b1b809044a8b263bba175546",
+      "qualification_script": "ai4s/programs/dsainet/research/serial_screen_20261130c/check_power_support.py",
+      "qualification_script_sha256": "22620e6af361bbeeb1d2b0ab86e20a16f283847c5aea138844694b61d0daef72",
+      "record": "ai4s/programs/dsainet/research/serial_screen_20261130c/CANDIDATE_02.md",
+      "record_sha256": "1c3a09506be7c06be18e28d191afc6dd7747eb623d19b6b6099610671b4568ba",
+      "report": "ai4s/programs/dsainet/research/serial_screen_20261130c/DISPOSITION_02.md",
+      "report_sha256": "0f4a9cd6bacd15d99c34ff5213cd1e87a6107f38c86d7acc5181523721a51d84",
+      "scientific_audits": 0,
+      "scientific_fits": 0,
+      "source_directions": [
+        "DSAINET-V41-SERIAL-20261130C-01"
+      ],
+      "source_evidence_ids": [
+        "AI4S-DSAINET-BAND-LIMITED-CENTRAL-COLUMNS-R1"
+      ]
+    },
+    {
+      "chain_id": "dsainet-transaction-v4.1",
+      "direction_id": "DSAINET-V41-SERIAL-20261130C-03",
+      "dispatch_status": "STOPPED_PRETRAIN",
+      "qualification_decision": "STOP_FIXED_DIRECTION_RADIUS_SEPARATION",
+      "qualification_result": "ai4s/programs/dsainet/research/serial_screen_20261130c/RESULT_03.json",
+      "qualification_result_sha256": "7af0699efc9f534d837d1e48fc1f5263da2a81d4870a7d42f6ec3c7be1370f4f",
+      "qualification_script": "ai4s/programs/dsainet/research/serial_screen_20261130c/check_radius.py",
+      "qualification_script_sha256": "bed364b7f13869a66bd773640a0a064f6e70d7165cc15b737f7936720099a98b",
+      "record": "ai4s/programs/dsainet/research/serial_screen_20261130c/CANDIDATE_03.md",
+      "record_sha256": "b472669a8967a0e9190bd916baf2038c212050617ed994cee0f1182d3f3cdd89",
+      "report": "ai4s/programs/dsainet/research/serial_screen_20261130c/DISPOSITION_03.md",
+      "report_sha256": "b15c66ea134478a32cb615b204d72050db7835ea90cdb06307ba3a57f5cbef4f",
+      "scientific_audits": 0,
+      "scientific_fits": 0,
+      "source_evidence_ids": [
+        "AI4S-DSAINET-BAND-LIMITED-CENTRAL-COLUMNS-R1"
+      ]
+    },
+    {
+      "chain_id": "dsainet-transaction-v4.1",
+      "contract_draft": "ai4s/programs/dsainet/research/serial_screen_20261130c/PROPOSED_CONTRACT.json",
+      "contract_draft_sha256": "28861bc05bf02865890d386bb8bc3b6e5d304c38b2ed02665a2e2790b19b3e13",
+      "cpu_worker_smoke": "ai4s/programs/dsainet/research/serial_screen_20261130c/CPU_WORKER_SMOKE.json",
+      "cpu_worker_smoke_sha256": "fb593fb3fa7702d8cdf6f3b9f1d0b58acef89ca15ea7da35f6970308c28a447e",
+      "design_disposition": "STOP_PREFREEZE_ANGULAR_VS_RADIAL",
+      "direction_id": "DSAINET-V41-SERIAL-20261130C-04",
+      "dispatch_status": "STOPPED_PREFREEZE",
+      "external_review": {
+        "actual_model_variant": null,
+        "coverage": "design_consultation",
+        "method": "user_managed_web",
+        "path": "ai4s/programs/dsainet/research/serial_screen_20261130c/WEB_REVIEW_PACKET.md",
+        "raw_export": "ai4s/programs/dsainet/research/serial_screen_20261130c/WEB_REVIEW_GEMINI_20261130.md",
+        "raw_export_sha256": "c56adaa5456c758c4d923dc8f267038c75ff7922073957ebf57e7d799767d5aa",
+        "recommendation": "STOP",
+        "reported_model_family": "Gemini",
+        "sha256": "ec526ac9b663c7360a6715d6e945f8bb86e356ffbc9312683275cd5f3c1877b9",
+        "status": "RECEIVED_USER_WEB_REVIEW",
+        "submitted_prompt_verified": true
+      },
+      "host_method_check": "Astra",
+      "qualification_decision": "RETAIN_BAND_ANGULAR_VS_GAIN_FOR_NINE_CONTEXTS",
+      "qualification_result": "ai4s/programs/dsainet/research/serial_screen_20261130c/RESULT_04.json",
+      "qualification_result_sha256": "8850e3317018694e34377824a34548641b5959c8a0dc6039d1bca5ffad7ab98d",
+      "qualification_script": "ai4s/programs/dsainet/research/serial_screen_20261130c/check_angular_gain.py",
+      "qualification_script_sha256": "a26d7608a4c372968d0333139c3e014f5146978f36716c424e6a5074019f6415",
+      "record": "ai4s/programs/dsainet/research/serial_screen_20261130c/CANDIDATE_04.md",
+      "record_sha256": "03a9a895daff3addc07f86d9753825666014bdb29ca04183ad0184e8b67af887",
+      "report": "ai4s/programs/dsainet/research/serial_screen_20261130c/DISPOSITION_04.md",
+      "report_sha256": "5d5da3a0db9a27dad05b4c770068cb3395e9cd2e5168433fabd286f4a862bc5b",
+      "research_brief": "ai4s/programs/dsainet/research/serial_screen_20261130c/research_brief.md",
+      "research_brief_sha256": "ee32e194c75734361100cfa33ad3b2b4ad049baa47a799c87355f4539dc2c3f2",
+      "review_disposition": "ai4s/programs/dsainet/research/serial_screen_20261130c/REVIEW_DISPOSITION_04.md",
+      "review_disposition_sha256": "7daf313447430553198733ed12ebdee4d86d46d1751718c2a2bfcfb7a10966bd",
+      "scientific_audits": 0,
+      "scientific_disposition": "UTILITY_UNTESTED",
+      "scientific_fits": 0,
+      "source_directions": [
+        "DSAINET-V41-SERIAL-20261130C-03"
+      ],
+      "source_evidence_ids": [
+        "AI4S-DSAINET-BAND-LIMITED-CENTRAL-COLUMNS-R1"
+      ]
+    },
+    {
+      "chain_id": "dsainet-transaction-v4.1",
+      "direction_id": "DSAINET-V41-SERIAL-20261130C-05",
+      "dispatch_status": "STOPPED_PRETRAIN",
+      "qualification_decision": "STOP_ORDERED_POWER_LEFT_FEET",
+      "qualification_result": "ai4s/programs/dsainet/research/serial_screen_20261130c/RESULT_05.json",
+      "qualification_result_sha256": "7cec7664906bc1bfebc7a09e30ebc4de3b8a9623803b00507c1f4b2670f0a36a",
+      "qualification_script": "ai4s/programs/dsainet/research/serial_screen_20261130c/check_temporal_power.py",
+      "qualification_script_sha256": "2be5c09f76d00a07e7fee90287ad1318106e8d7c6d3304a433e8649dcc6c534c",
+      "record": "ai4s/programs/dsainet/research/serial_screen_20261130c/CANDIDATE_05.md",
+      "record_sha256": "e59c71b0d2afe25695c2fbfb050f7c5a92619019937366274fb72a4951871c42",
+      "report": "ai4s/programs/dsainet/research/serial_screen_20261130c/DISPOSITION_05.md",
+      "report_sha256": "14907f2f5e4ca5d051abb673fda32b32ea091171233d3d7c13b6d3e7b1aa82c5",
+      "scientific_audits": 0,
+      "scientific_fits": 0,
+      "source_evidence_ids": [
+        "AI4S-DSAINET-BAND-LIMITED-CENTRAL-COLUMNS-R1"
+      ]
+    },
+    {
+      "chain_id": "dsainet-transaction-v4.1",
+      "direction_id": "DSAINET-V41-SERIAL-20261130C-06",
+      "dispatch_status": "STOPPED_PRETRAIN",
+      "qualification_decision": "STOP_SOURCE_CSP_LEFT_FEET",
+      "qualification_result": "ai4s/programs/dsainet/research/serial_screen_20261130c/RESULT_06.json",
+      "qualification_result_sha256": "ecd0843f8bb06174948644d22fe7cc2505cb1423439ae2afcded4bcc75fa4b97",
+      "qualification_script": "ai4s/programs/dsainet/research/serial_screen_20261130c/check_source_csp.py",
+      "qualification_script_sha256": "2f9a8934a538417547becd50eb8b0ad588f98276bcb4d3fc69c33e7bcae8cc2a",
+      "record": "ai4s/programs/dsainet/research/serial_screen_20261130c/CANDIDATE_06.md",
+      "record_sha256": "51588ef94415755fe2009e2ae5312905ce90469135873527d8391875c9420c09",
+      "report": "ai4s/programs/dsainet/research/serial_screen_20261130c/DISPOSITION_06.md",
+      "report_sha256": "b0838b6472a577713fd1fb41f2f3e30bc8869f43fdb826dd01a9bbabe5947ce0",
+      "scientific_audits": 0,
+      "scientific_fits": 0,
+      "source_evidence_ids": [
+        "AI4S-DSAINET-BAND-LIMITED-CENTRAL-COLUMNS-R1"
+      ]
+    },
+    {
+      "chain_id": "dsainet-transaction-v4.1",
+      "direction_id": "DSAINET-V41-SERIAL-20261130D-01",
+      "dispatch_status": "STOPPED_PRETRAIN",
+      "qualification_decision": "STOP_LOW_FREQUENCY_COMMON_MODE_AUG",
+      "qualification_result": "ai4s/programs/dsainet/research/serial_screen_20261130d/RESULT_01.json",
+      "qualification_result_sha256": "b8caa3bd5951a321af72a3ea00c9e3f99ee11a138f2dba2514017addfaa033b0",
+      "qualification_script": "ai4s/programs/dsainet/research/serial_screen_20261130d/check_common_mode.py",
+      "qualification_script_sha256": "4cfb816ad68a8b771edfefd387f23fe2356b98af0adef57f6299a01756cc8e25",
+      "record": "ai4s/programs/dsainet/research/serial_screen_20261130d/CANDIDATE_01.md",
+      "record_sha256": "be0967babe1e6cd48d1d9791bbc81f97354c9f8848c3d99e4d8e0451db0c031f",
+      "report": "ai4s/programs/dsainet/research/serial_screen_20261130d/DISPOSITION_01.md",
+      "report_sha256": "4422db148cc9657a6296d3d061d8d048afb52464e4ffcdebea179ed358f2b0ae",
+      "scientific_audits": 0,
+      "scientific_fits": 0,
+      "source_directions": [
+        "DSAINET-V41-SERIAL-20261130C-05",
+        "DSAINET-V41-SERIAL-20261130C-06"
+      ]
+    },
+    {
+      "chain_id": "dsainet-transaction-v4.1",
+      "direction_id": "DSAINET-V41-SERIAL-20261130D-02",
+      "dispatch_status": "STOPPED_PRETRAIN",
+      "qualification_decision": "STOP_PAIR_GRADIENT_ORIENTATION",
+      "qualification_result": "ai4s/programs/dsainet/research/serial_screen_20261130d/RESULT_02.json",
+      "qualification_result_sha256": "e4262c4b2807a114f4618e3bf8a9b9156e1c3763b2f404031b2f305cd36ab32c",
+      "qualification_script": "ai4s/programs/dsainet/research/serial_screen_20261130d/check_pair_geometry.py",
+      "qualification_script_sha256": "2093c7de63935a8b97799140bd987c1fa1d2b3e3c6bfd2adb8f6cd8a23ef32b0",
+      "record": "ai4s/programs/dsainet/research/serial_screen_20261130d/CANDIDATE_02.md",
+      "record_sha256": "3b2e87e44386b492118e170fe50830b3c35dce5b0f61ef7166c257852d9a0813",
+      "report": "ai4s/programs/dsainet/research/serial_screen_20261130d/DISPOSITION_02.md",
+      "report_sha256": "89f14f925afa8d1d4c039e5803f690545a1182bbd490c4bacb5773e4e96e9202",
+      "scientific_audits": 0,
+      "scientific_fits": 0,
+      "source_evidence_ids": [
+        "AI4S-DSAINET-BAND-LIMITED-CENTRAL-COLUMNS-R1"
+      ]
+    },
+    {
+      "branch_transform": "ai4s/programs/dsainet/research/serial_screen_20261130d/branch_views.py",
+      "branch_transform_sha256": "25d4957d626c23c28b563ac24fdde133935dfbf54ec1751e6f8b7c80d99625e6",
+      "chain_id": "dsainet-transaction-v4.1",
+      "cpu_tech": "ai4s/programs/dsainet/research/serial_screen_20261130d/CPU_BRANCH_TECH.json",
+      "cpu_tech_sha256": "0ed525236d21550cf6930cdecb518c05f2d8bd615bcbb3cc128d0629fbb0524b",
+      "direction_id": "DSAINET-V41-SERIAL-20261130D-03",
+      "dispatch_status": "STOPPED_PRETRAIN",
+      "host_method_check": "Astra",
+      "qualification_decision": "STOP_NATIVE_BRANCH_PAIR_AUX",
+      "qualification_result": "ai4s/programs/dsainet/research/serial_screen_20261130d/RESULT_03.json",
+      "qualification_result_sha256": "8b036ca47a62ef530bf6c23513de6e253cabfeeea479e2c4f765c7bb8324665f",
+      "qualification_script": "ai4s/programs/dsainet/research/serial_screen_20261130d/replay_branch_remote.py",
+      "qualification_script_sha256": "d5fee02445dbf86d140bc935b62e1a5330d5c8a2013116b01181bd08d6fcd0b5",
+      "read_only_verified_weights": 18,
+      "record": "ai4s/programs/dsainet/research/serial_screen_20261130d/CANDIDATE_03.md",
+      "record_sha256": "385d0035bb68b4ec265fcb8b57f8e5759f5e2298bc2e475b834f046f7a94ea8a",
+      "report": "ai4s/programs/dsainet/research/serial_screen_20261130d/DISPOSITION_03.md",
+      "report_sha256": "6fe96d55f83e12227f6957ee6d4e942540871132df0a6401c5f956988973f85a",
+      "reused_run_id": "2026-11-30_dsainet_b0_band_limited_central_columns_r1-full-w1",
+      "scientific_audits": 0,
+      "scientific_fits": 0,
+      "source_evidence_ids": [
+        "AI4S-DSAINET-BAND-LIMITED-CENTRAL-COLUMNS-R1"
+      ],
+      "strategic_review": {
+        "actual_model_variant": null,
+        "coverage": "program_strategy_consultation",
+        "disposition": "SOURCE_TRACE_RECOMPUTED_NO_CANDIDATE_QUALIFIED",
+        "follow_up_diagnostic_evidence_id": "DSAINET-CUE4-INTER-SOURCE-PROBE-20261130",
+        "n_verified_source_traces": 18,
+        "raw_export": "ai4s/programs/dsainet/research/serial_screen_20261130d/WEB_REVIEW_GEMINI_20261130.md",
+        "raw_export_sha256": "a747d802814e27295a0ead5c97eff941571ee20e34f9b7868326649b57fe21ef",
+        "read_new_audit_predictions": false,
+        "recommendation": "NO_IMMEDIATE_NINE_FOLD_TRAINING",
+        "reported_model_family": "Gemini",
+        "review_disposition": "ai4s/programs/dsainet/research/serial_screen_20261130d/REVIEW_DISPOSITION.md",
+        "review_disposition_sha256": "e7679ce6ada38fb6ce2297a66e566efe4519b2c385aa5ba6771d27814a0658ad",
+        "run_id": "2026-11-30_dsainet_b0_band_limited_central_columns_r1-full-w1",
+        "status": "RECEIVED_USER_WEB_REVIEW",
+        "submitted_prompt_verified": true,
+        "trace_recompute": "ai4s/programs/dsainet/research/serial_screen_20261130d/B0_SELECTION_TRACE_CHECK.json",
+        "trace_recompute_sha256": "1574dd17777fcc31171b46de7621a65132959578914673b67d6d0de4b25f866e",
+        "trace_script": "ai4s/programs/dsainet/research/serial_screen_20261130d/check_b0_selection_traces.py",
+        "trace_script_sha256": "269d5ba577451fbc559493e426a2996decc68cdef02c8647a29b5b0d3dea8dea"
+      },
+      "strategic_web_packet": "ai4s/programs/dsainet/research/serial_screen_20261130d/WEB_REVIEW_PACKET.md",
+      "strategic_web_packet_sha256": "f5ea4305ea301ed06da86c701983291824a38d76df05ee546ea13d0f21aba6ef"
+    },
+    {
+      "chain_id": "dsainet-transaction-v4.1",
+      "direction_id": "DSAINET-V41-SERIAL-20261130E-01",
+      "dispatch_status": "STOPPED_PRETRAIN",
+      "qualification_decision": "STOP_RADIAL_LOGIT_GRADIENT_QUALIFICATION",
+      "qualification_result": "ai4s/programs/dsainet/research/serial_screen_20261130e/RESULT_01.json",
+      "qualification_result_sha256": "b12ced3bff198315856132ac8936d1ce9fc9a708bc4bd2084481b4a2514efdae",
+      "qualification_script": "ai4s/programs/dsainet/research/serial_screen_20261130e/check_radial_gradient.py",
+      "qualification_script_sha256": "7ef620d0b4b656d5cb7559f7ea3a38d1bbec7d3992f14166076a51f32824860e",
+      "record": "ai4s/programs/dsainet/research/serial_screen_20261130e/CANDIDATE_01.md",
+      "record_sha256": "4b400c44b8c45836c2681a7456390ecef99588dc31d46e64d227da7660b2277d",
+      "report": "ai4s/programs/dsainet/research/serial_screen_20261130e/DISPOSITION_01.md",
+      "report_sha256": "4be3b31d2f77889f1068c59f1e57784dafa6c21c7e59bb023ece0c9466da5b4e",
+      "reused_run_id": "2026-11-30_dsainet_b0_band_limited_central_columns_r1-full-w1",
+      "scientific_audits": 0,
+      "scientific_fits": 0,
+      "source_evidence_ids": [
+        "AI4S-DSAINET-BAND-LIMITED-CENTRAL-COLUMNS-R1",
+        "DSAINET-CUE4-INTER-SOURCE-PROBE-20261130"
+      ],
+      "source_manifest_sha256": "fc22f73be4c0243f430fbaafb236433d764eb7bbea443ca9f059a5784e89e26d"
+    },
+    {
+      "chain_id": "dsainet-transaction-v4.1",
+      "direction_id": "DSAINET-V41-SERIAL-20261130E-02",
+      "dispatch_status": "STOPPED_PRETRAIN",
+      "qualification_decision": "STOP_LOCAL_REFERENCE_PAIR_QUALIFICATION",
+      "qualification_result": "ai4s/programs/dsainet/research/serial_screen_20261130e/RESULT_02.json",
+      "qualification_result_sha256": "14601e9d4e3ee2af468177141772d9eb739b427d444a983785fca19df13485f1",
+      "qualification_script": "ai4s/programs/dsainet/research/serial_screen_20261130e/check_local_reference.py",
+      "qualification_script_sha256": "7a5c9c51e6e49d6942fa73dc84e56ddd840dca74caeabedb31d795cfeb163ec0",
+      "record": "ai4s/programs/dsainet/research/serial_screen_20261130e/CANDIDATE_02.md",
+      "record_sha256": "9355849c7ca25ba34a336225140ae7283d93edea7b3eff4786e899890a7f4b88",
+      "report": "ai4s/programs/dsainet/research/serial_screen_20261130e/DISPOSITION_02.md",
+      "report_sha256": "a25bc2bee89d8b9e13cbd02ea29e76239c66224abc11d32e4ab3da60ca6f95b0",
+      "reused_run_id": "2026-11-30_dsainet_b0_band_limited_central_columns_r1-full-w1",
+      "scientific_audits": 0,
+      "scientific_fits": 0,
+      "source_evidence_ids": [
+        "AI4S-DSAINET-BAND-LIMITED-CENTRAL-COLUMNS-R1",
+        "DSAINET-CUE4-INTER-SOURCE-PROBE-20261130"
+      ],
+      "source_manifest_sha256": "fc22f73be4c0243f430fbaafb236433d764eb7bbea443ca9f059a5784e89e26d"
+    },
+    {
+      "chain_id": "dsainet-transaction-v4.1",
+      "direction_id": "DSAINET-V41-SERIAL-20261130E-03",
+      "dispatch_status": "STOPPED_PRETRAIN",
+      "qualification_decision": "STOP_EQUAL_RMS_SEED_POOLING",
+      "qualification_result": "ai4s/programs/dsainet/research/serial_screen_20261130e/RESULT_03.json",
+      "qualification_result_sha256": "0747d2c16f9247b955524c8b3f27734755e1eed4462980f0e6fbbdc381fb26be",
+      "qualification_script": "ai4s/programs/dsainet/research/serial_screen_20261130e/check_seed_pool.py",
+      "qualification_script_sha256": "2fe0f47f6c0b3d010ae0337ed75180ec8715b8ed851a5dbf837e0919b673a78d",
+      "record": "ai4s/programs/dsainet/research/serial_screen_20261130e/CANDIDATE_03.md",
+      "record_sha256": "8dda05ef0b8b98ee5332f6ed43a86573323d3ed3c0a562ae6c5af162b374460c",
+      "report": "ai4s/programs/dsainet/research/serial_screen_20261130e/DISPOSITION_03.md",
+      "report_sha256": "9c1a204cdaac55fd486ceb8e530b730f16a3d8aabbd17b4681b0454564780aa2",
+      "reused_run_id": "2026-11-30_dsainet_b0_band_limited_central_columns_r1-full-w1",
+      "scientific_audits": 0,
+      "scientific_fits": 0,
+      "source_evidence_ids": [
+        "AI4S-DSAINET-BAND-LIMITED-CENTRAL-COLUMNS-R1",
+        "DSAINET-CUE4-INTER-SOURCE-PROBE-20261130"
+      ],
+      "source_manifest_sha256": "fc22f73be4c0243f430fbaafb236433d764eb7bbea443ca9f059a5784e89e26d",
+      "strategic_review": {
+        "actual_model_variant": null,
+        "coverage": "discriminate_shared_error_explanations",
+        "disposition": "PREPARE_SOURCE_ONLY_LADDER",
+        "follow_up_diagnostic_evidence_id": "DSAINET-CUE4-SOURCE-LADDER-20261130",
+        "ladder_decision": "NO_STABLE_REPRESENTATION_GAP",
+        "ladder_status": "COMPLETE_SOURCE_ONLY",
+        "raw_export": "ai4s/programs/dsainet/research/serial_screen_20261130e/WEB_REVIEW_GEMINI_20261130.md",
+        "raw_export_sha256": "8b44988a6619cf266f3f885ebe2ac1428579e14c6acc62718260935a195cd3ec",
+        "raw_quality_asset_check": "ai4s/programs/dsainet/research/serial_screen_20261130e/RAW_QUALITY_ASSET_CHECK.json",
+        "raw_quality_asset_check_sha256": "acfee5e8db7e8635a1bf77d6d5d5e45b25c4886d58c8e62d9e33801a197aec67",
+        "recommendation": "NO_IMMEDIATE_NINE_FOLD_TRAINING",
+        "reported_model_family": "Gemini",
+        "review_disposition": "ai4s/programs/dsainet/research/serial_screen_20261130e/REVIEW_DISPOSITION.md",
+        "review_disposition_sha256": "f84950749a226e7c43cfafc1e6f6d5c4b1054fa08d77faa5a134b861fc7202ed",
+        "status": "RECEIVED_USER_WEB_REVIEW",
+        "submitted_prompt_verified": true,
+        "training_eligible": false,
+        "use_development_audit": false
+      },
+      "strategic_web_packet": "ai4s/programs/dsainet/research/serial_screen_20261130e/WEB_REVIEW_PACKET.md",
+      "strategic_web_packet_sha256": "f838498ab74ebbe905e0d5dd6a8f00e1bc9ec5a4dd8cbbff63dd5e752832cddf"
+    },
+    {
+      "chain_id": "dsainet-transaction-v4.1",
+      "claim_created": false,
+      "control_check": "ai4s/programs/dsainet/research/serial_screen_20261130f/C1_CONTROL.md",
+      "control_check_sha256": "50390ced6b02d90939e8b64b4897d5123d1fe1b900d4c40d1739a5f39295a384",
+      "direction_id": "DSAINET-V41-SERIAL-20261130F-01",
+      "dispatch_status": "STOPPED_PRETRAIN",
+      "freeze": "ai4s/programs/dsainet/research/serial_screen_20261130f/C1_FREEZE.md",
+      "freeze_sha256": "e09e245204b93a5671edbce03f957713a1e4a8711e22b1ee78a7ec6fedcce917",
+      "independent_result": "ai4s/programs/dsainet/research/serial_screen_20261130f/C1_RECOMPUTE.json",
+      "independent_result_sha256": "7f6c47fa4fcf03729d623a0c8daa374e3996f05c9fe29b47baec47c55e816b12",
+      "independent_script": "ai4s/programs/dsainet/research/serial_screen_20261130f/verify_c1.py",
+      "independent_script_sha256": "b7dfe098534caac80139a67b1112a6e53375372b008be46f410a657d212e12c3",
+      "invalid_superseded_receipt": "ai4s/programs/dsainet/research/serial_screen_20261130f/C1_INVALID_RECEIPT.json",
+      "invalid_superseded_receipt_sha256": "05db5986259c83b54140b2598610378e445423fff705f0bf566009ac259ef597",
+      "native_analysis": "ai4s/programs/dsainet/research/serial_screen_20261130f/analyze_native.py",
+      "native_analysis_sha256": "31a296bfe33834c74612cab1a80329aaf997ccbc1055dfdc9b64f9d95def1d8a",
+      "native_binding": "ai4s/programs/dsainet/research/serial_screen_20261130f/NATIVE_BINDING.json",
+      "native_binding_sha256": "688cdb1eed70c05328cbffab61e335279b866885dd7f7415ba830e556f99a6d3",
+      "native_freeze": "ai4s/programs/dsainet/research/serial_screen_20261130f/NATIVE_FREEZE.md",
+      "native_freeze_sha256": "147073ea5815d5127b0b6ff48250a659d213cf7aad0bc538cafaad8a91c59f96",
+      "native_receipt": "ai4s/programs/dsainet/research/serial_screen_20261130f/NATIVE_RECEIPT.json",
+      "native_receipt_sha256": "2be4f82721b91dfeebeb61d4c90997a7917648f54671902e8398079f598d554d",
+      "native_replay_script": "ai4s/programs/dsainet/research/serial_screen_20261130f/run_native.py",
+      "native_replay_script_sha256": "ef7eff705147ced1d54a43a5260985b04da674effdf27fcf1f2478cb3cfd34b5",
+      "native_summary": "ai4s/programs/dsainet/research/serial_screen_20261130f/NATIVE_SUMMARY.json",
+      "native_summary_sha256": "d3f07a94b5a5881d91012c94bf9bae6c2cb5640b20211cf39255d90165e1cdd0",
+      "native_worker": "ai4s/programs/dsainet/research/serial_screen_20261130f/native_worker.py",
+      "native_worker_sha256": "7f5dee7f973860e2adee2c7bbaf51eb25cc868aff62348d80b360f577525fcc2",
+      "qualification_decision": "STOP_EARLY_HAND_TEMPLATE_PERTURBATION_AFTER_WEB_REVIEW",
+      "qualification_result": "ai4s/programs/dsainet/research/serial_screen_20261130f/C1_RESULT.json",
+      "qualification_result_sha256": "c1f91b8a3fc6a5411d5fe672aac9c81c51a91fdfe9d940cfbc4d5aed681238c6",
+      "qualification_script": "ai4s/programs/dsainet/research/serial_screen_20261130f/screen_c1.py",
+      "qualification_script_sha256": "3152e550bdef0e2bb06cc6cc157430aa96b241b05c28c9d8f4febca5ff57b0a9",
+      "record": "ai4s/programs/dsainet/research/serial_screen_20261130f/C1_DESIGN.md",
+      "record_sha256": "a1c47aae9d2e92b1351d21f432d12a4eda3d61d1fd0823a1904a71054b57a025",
+      "report": "ai4s/programs/dsainet/research/serial_screen_20261130f/DISPOSITION.md",
+      "report_sha256": "acd5f4f12d7e41a066b753cc21bf6728997063eb75419686fdee5ece86e306a9",
+      "reused_run_id": "2026-11-30_dsainet_b0_band_limited_central_columns_r1-full-w1",
+      "scientific_audits": 0,
+      "scientific_fits": 0,
+      "source_evidence_ids": [
+        "DSAINET-CUE4-SOURCE-LADDER-20261130",
+        "AI4S-DSAINET-BAND-LIMITED-CENTRAL-COLUMNS-R1"
+      ],
+      "source_manifest_sha256": "fc22f73be4c0243f430fbaafb236433d764eb7bbea443ca9f059a5784e89e26d",
+      "strategic_review": {
+        "actual_model_variant": null,
+        "coverage": "same_cue_utility_of_early_hand_template_perturbation",
+        "disposition": "ai4s/programs/dsainet/research/serial_screen_20261130f/REVIEW_DISPOSITION.md",
+        "disposition_sha256": "86f945de5d70bd89f987981ed7c13340a8981cd797efadbbb70b22289884e993",
+        "packet": "ai4s/programs/dsainet/research/serial_screen_20261130f/WEB_REVIEW_PACKET.md",
+        "packet_sha256": "45d7499876df662a2ea6baa85e4c3db556ffb53d5d2662b7e465ac6015fc950c",
+        "raw_export": "ai4s/programs/dsainet/research/serial_screen_20261130f/WEB_REVIEW_GEMINI_20261201.md",
+        "raw_export_sha256": "5c4bfa2f287994b60d121c59d102c67032e0b2ff8f704a0413f2f93172cec5e1",
+        "recommendation": "CLOSE_EXACT_CANDIDATE",
+        "reported_model_family": "Gemini",
+        "status": "RECEIVED_USER_WEB_REVIEW",
+        "submitted_prompt_verified": true,
+        "training_eligible": false
+      },
+      "strategic_web_packet": "ai4s/programs/dsainet/research/serial_screen_20261130f/WEB_REVIEW_PACKET.md",
+      "strategic_web_packet_sha256": "45d7499876df662a2ea6baa85e4c3db556ffb53d5d2662b7e465ac6015fc950c",
+      "training_option": "ai4s/programs/dsainet/research/serial_screen_20261130f/TRAINING_OPTION.md",
+      "training_option_sha256": "1ad2bb641f18f8a73cca0c9bf88467d6239fdae4b44995668f328c15e0dc31c1"
+    },
+    {
+      "analysis_script": "ai4s/programs/dsainet/research/serial_screen_20261201/analyze.py",
+      "analysis_script_sha256": "3cd49ea5cf4dcb7a8e67570f971e406d32c0f81f53acba5780fe52f5e8d35ee7",
+      "artifacts": {
+        "ANALYSIS.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_20261201/ANALYSIS.json",
+          "sha256": "4a22d7e0e4baf774bf1b879e4ef3e897ca1301a9155cdc92288f4b8a7b5dc6a2"
+        },
+        "BINDING.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_20261201/BINDING.json",
+          "sha256": "11f9047f2c6cb8dc17b50ac217e1ab47c36dfa0a927bee8e99361f8af563e316"
+        },
+        "FREEZE.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_20261201/FREEZE.md",
+          "sha256": "9cb79fdb1c8ed05a1ba0b7ac77f72ddc0960635b6a26531dcfa32cf3b31edd37"
+        },
+        "POWER_CHECK.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_20261201/POWER_CHECK.json",
+          "sha256": "f09d7ad50340e8946941634c6bb4b7f234f024524e153272c9ec64062e8be321"
+        },
+        "RECEIPT.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_20261201/RECEIPT.json",
+          "sha256": "a4e4d80eb110f7f5f8a45d734f3e324d9416285bd9c2eb0a76ec9d3a56292dc0"
+        },
+        "REPORT.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_20261201/REPORT.md",
+          "sha256": "1b59570295969591e201ce4848c9e43668a3751fc1819ff8fd5036478aff486c"
+        },
+        "check_features.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_20261201/check_features.py",
+          "sha256": "f0964fbda07d98eefb7c124466bf8bf92d482316469a4c141af87fcd26c5ac25"
+        },
+        "run_probe.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_20261201/run_probe.py",
+          "sha256": "3b2e1df83997fe35ddfc0395653c9e9cec262f1540ea9ae5edd76a446a0c71e1"
+        },
+        "worker.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_20261201/worker.py",
+          "sha256": "14c36ac65fb46ba3318a20c3bf1863ce795c21e86335ec39a2cd6561d8371ccc"
+        }
+      },
+      "chain_id": "dsainet-transaction-v4.1",
+      "claim_created": false,
+      "direction_id": "DSAINET-V41-SERIAL-20261201-01",
+      "dispatch_status": "STOPPED_PRETRAIN",
+      "previous_direction": "DSAINET-V41-SERIAL-20261130F-01",
+      "qualification_decision": "STOP_LATE_CENTRAL_HAND_RERANK",
+      "reused_run_id": "2026-11-30_dsainet_b0_band_limited_central_columns_r1-full-w1",
+      "scientific_audits": 0,
+      "scientific_fits": 0,
+      "source_manifest_sha256": "fc22f73be4c0243f430fbaafb236433d764eb7bbea443ca9f059a5784e89e26d"
+    },
+    {
+      "analysis_script": "ai4s/programs/dsainet/research/serial_screen_20261201b/analyze.py",
+      "analysis_script_sha256": "c80b5013dc037469ca84f99391ac1b867dd10c0d77a9459de90a6361122e8dc3",
+      "artifacts": {
+        "ANALYSIS.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_20261201b/ANALYSIS.json",
+          "sha256": "bc4864a339dac13f3fd4a3745160620e35a683231d9c6436bbf0212bf26a092e"
+        },
+        "BINDING.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_20261201b/BINDING.json",
+          "sha256": "56a33db9ab4f2045ac41054c74a9c816ecdaad40e6c70778e48c787b2887c963"
+        },
+        "FREEZE.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_20261201b/FREEZE.md",
+          "sha256": "84d23914e1ab58e9c49c0e5b6200c196fcd09e2fa929ad0bfab402b182906aa6"
+        },
+        "RECEIPT.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_20261201b/RECEIPT.json",
+          "sha256": "50d6a04b6365f6fbf7a115763c78bfd8663403175897f14c4e069c839d3c363b"
+        },
+        "REPORT.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_20261201b/REPORT.md",
+          "sha256": "74d2be89f151976c6feadf18651439c35390feee366fbcb56519b1c470ce218f"
+        },
+        "SIMPLE_CHECK.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_20261201b/SIMPLE_CHECK.json",
+          "sha256": "cf69d83457d7ec1dafa9c21815ea8d62da148aaed7b3387c97868bc0c9f9abdf"
+        },
+        "WEB_REVIEW_PACKET.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_20261201b/WEB_REVIEW_PACKET.md",
+          "sha256": "e93f0dd9c3aff69ae19bd5a264931246e1128b82a15548e03b9e7c9a4cec1725"
+        },
+        "check_simple.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_20261201b/check_simple.py",
+          "sha256": "7c466c9fd8ed84fad2739a6d4d33819393426e64a8fe5996a3aa28001ff608d5"
+        },
+        "run_probe.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_20261201b/run_probe.py",
+          "sha256": "dff9a196b81d6faf2109c4f963497822e1a764ca540ddcea814187fa37bc9870"
+        },
+        "worker.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_20261201b/worker.py",
+          "sha256": "719c7f4929473c5e6a3492378f0af87c9f1810353ce965c7266889041c0d20a3"
+        }
+      },
+      "chain_id": "dsainet-transaction-v4.1",
+      "claim_created": false,
+      "direction_id": "DSAINET-V41-SERIAL-20261201-02",
+      "dispatch_status": "STOPPED_PRETRAIN",
+      "previous_direction": "DSAINET-V41-SERIAL-20261201-01",
+      "qualification_decision": "PASS_SOURCE_EARLY_TEMPLATE_HAND_RERANK",
+      "reused_run_id": "2026-11-30_dsainet_b0_band_limited_central_columns_r1-full-w1",
+      "scientific_audits": 0,
+      "scientific_fits": 0,
+      "source_manifest_sha256": "fc22f73be4c0243f430fbaafb236433d764eb7bbea443ca9f059a5784e89e26d",
+      "strategic_review": {
+        "actual_model_variant": null,
+        "development_audit_eligible": false,
+        "disposition": "ai4s/programs/dsainet/research/serial_screen_20261201b/REVIEW_DISPOSITION.md",
+        "disposition_sha256": "bef4b9b73623d46cdb49f58ece3b1ef508ead4d9e595a16f484bdabd6a7ebda5",
+        "eog_followup": "NOT_PERFORMED",
+        "packet": "ai4s/programs/dsainet/research/serial_screen_20261201b/WEB_REVIEW_PACKET.md",
+        "packet_sha256": "e93f0dd9c3aff69ae19bd5a264931246e1128b82a15548e03b9e7c9a4cec1725",
+        "post_rerank_raw_nll": "NOT_MEASURED",
+        "raw_export": "ai4s/programs/dsainet/research/serial_screen_20261201b/WEB_REVIEW_GEMINI_20261201.md",
+        "raw_export_sha256": "c07e20b9c5318cd39998b25a04c56d1c29847fda0fd3e7f97817ab13d2f65e3e",
+        "recommendation": "RETAIN_SAME_CUE_POSITIVE_CONTROL_ONLY",
+        "reported_model_family": "Gemini",
+        "status": "RECEIVED_USER_WEB_REVIEW",
+        "submitted_prompt_verified": true,
+        "training_eligible": false
+      }
+    },
+    {
+      "artifacts": {
+        "FREEZE.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_20261201c/FREEZE.md",
+          "sha256": "25a37cc76de73c8b6678a610fe74223584fa59fdcdae02cf050ed77507f8274e"
+        },
+        "REPORT.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_20261201c/REPORT.md",
+          "sha256": "ca4bebc07dc2e4c8b920a722eef01d97388e7ab322d5ce052294d8b431660890"
+        },
+        "RESULT.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_20261201c/RESULT.json",
+          "sha256": "9fdff9d8ba7e6c6ecf47831c9b69abe6256e3f73eeb6ce41130f4aa13742b721"
+        },
+        "RESULT_INVALID_CHANNELS.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_20261201c/RESULT_INVALID_CHANNELS.json",
+          "sha256": "4a05661c5810f8509faa48f78d57377ba657ab58b8e7be4fdbf023a6edfed082"
+        },
+        "probe.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_20261201c/probe.py",
+          "sha256": "cd027f18edfb9fcdd0de72df8ad0bb667711b6f16d07d842ba0f2223455dac2e"
+        }
+      },
+      "chain_id": "dsainet-transaction-v4.1",
+      "claim_created": false,
+      "direction_id": "DSAINET-V41-SERIAL-20261201-03",
+      "dispatch_status": "STOPPED_PRETRAIN",
+      "previous_direction": "DSAINET-V41-SERIAL-20261201-02",
+      "qualification_decision": "STOP_SINGLE_TRIAL_SOURCE_ROUTING",
+      "scientific_audits": 0,
+      "scientific_fits": 0
+    },
+    {
+      "artifacts": {
+        "ANALYSIS.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_20261201d/ANALYSIS.json",
+          "sha256": "32e5d094a67765580827e7e66b6dff18c42d699d2b2fcb1c9c6c3499ea2684fa"
+        },
+        "BINDING.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_20261201d/BINDING.json",
+          "sha256": "48550c510d75ec90ff85b67e2dddfd8cd11f2d42159cd926fd8edacef9c1a24f"
+        },
+        "FEATURE_VERIFICATION.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_20261201d/FEATURE_VERIFICATION.json",
+          "sha256": "407b35a806b0363f22d5d49fae69a232c3f61927adff6f344fb394bb11b6b79c"
+        },
+        "FREEZE.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_20261201d/FREEZE.md",
+          "sha256": "4f8ecbb17dca475538a0019d5a380ff9ef0f51754971e73417be039fc6480dc4"
+        },
+        "RECEIPT.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_20261201d/RECEIPT.json",
+          "sha256": "c58d47c4e9331071df0383f5c5d3a4b2c50e81a1c7b705a8a3dde25f7bb99c81"
+        },
+        "REPORT.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_20261201d/REPORT.md",
+          "sha256": "063a17bb8692ab88ecad8de5e33600fd7f590b7af316078bd3460af3fcbfa808"
+        },
+        "analyze.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_20261201d/analyze.py",
+          "sha256": "4c16872556fc22aeee5c574562e4d5854e477eef3f1ba820512e6b7e82395edc"
+        },
+        "run_probe.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_20261201d/run_probe.py",
+          "sha256": "f7b22b9235d1775635fdbb7df5b8e1bb10369239596446f6fdcf6cd4eba0cac0"
+        },
+        "verify_geometry.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_20261201d/verify_geometry.py",
+          "sha256": "b4d32d6d0e07231a38aa04a55ec1342a0d71e5d459255618c592924841027eef"
+        },
+        "worker.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_20261201d/worker.py",
+          "sha256": "61c8e337e7257b8824fb308549f4b2e5fbc5e9146d1c7bc5b032c065b4b1ab18"
+        }
+      },
+      "chain_id": "dsainet-transaction-v4.1",
+      "claim_created": false,
+      "direction_id": "DSAINET-V41-SERIAL-20261201-04",
+      "dispatch_status": "STOPPED_PRETRAIN",
+      "previous_direction": "DSAINET-V41-SERIAL-20261201-03",
+      "qualification_decision": "STOP_LATE_FEET_TONGUE_COV_READOUT",
+      "scientific_audits": 0,
+      "scientific_fits": 0
+    },
+    {
+      "artifacts": {
+        "FREEZE.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_20261201e/FREEZE.md",
+          "sha256": "c08b89d1990e9670d8d6e8a7002aa274c9833c74b253a11494ab2ea47c149b0d"
+        },
+        "REPORT.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_20261201e/REPORT.md",
+          "sha256": "5241c4fb4a01e217cc135612d958e0c7bbf334c412d91a6fbe69adfcc265f9a4"
+        },
+        "RESULT.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_20261201e/RESULT.json",
+          "sha256": "e03e01e3620bf974a8fcbad1e6b845da98ee056e8ece50e09d86abdd0a5f96e6"
+        },
+        "VERIFIED.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_20261201e/VERIFIED.json",
+          "sha256": "bf7ec712a10ff871d449deb00a34319e0cf322a39143fae5ce4e3a45145928d7"
+        },
+        "WEB_REVIEW_PACKET.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_20261201e/WEB_REVIEW_PACKET.md",
+          "sha256": "c5049964b6be656c07074d23e8be7f1de8f84e2f183669fba75901973f05ec1b"
+        },
+        "probe.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_20261201e/probe.py",
+          "sha256": "aa304a0cc61e09b570aee2434d7c9c2b3b2944a2dc1a8254c6ec976ff92fd661"
+        },
+        "verify.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_20261201e/verify.py",
+          "sha256": "50dc351c2b307e233205fb18fa1c34414375a95615d2ef065df099342838a6e7"
+        }
+      },
+      "chain_id": "dsainet-transaction-v4.1",
+      "claim_created": false,
+      "direction_id": "DSAINET-V41-SERIAL-20261201-05",
+      "dispatch_status": "STOPPED_PRETRAIN",
+      "previous_direction": "DSAINET-V41-SERIAL-20261201-04",
+      "qualification_decision": "STOP_CROSS_BLOCK_LATE_RECOMBINATION_AFTER_WEB_REVIEW",
+      "scientific_audits": 0,
+      "scientific_fits": 0,
+      "source_qualification_before_review": "BLOCK_RETRIEVAL_AND_DONOR_CHECKS_PASS",
+      "strategic_review": {
+        "actual_model_variant": null,
+        "additional_source_checks": "NOT_PERFORMED",
+        "development_audit_eligible": false,
+        "disposition": "ai4s/programs/dsainet/research/serial_screen_20261201e/REVIEW_DISPOSITION.md",
+        "disposition_sha256": "9e998751b5e917e6d6f2f72b5f8f25a1bbe6f472259dd064b1b557fc7d87b1ba",
+        "packet": "ai4s/programs/dsainet/research/serial_screen_20261201e/WEB_REVIEW_PACKET.md",
+        "packet_sha256": "c5049964b6be656c07074d23e8be7f1de8f84e2f183669fba75901973f05ec1b",
+        "raw_export": "ai4s/programs/dsainet/research/serial_screen_20261201e/WEB_REVIEW_GEMINI_20261201.md",
+        "raw_export_sha256": "f9f3d932a6ea76244ead7f0469f6bad2ffde8d2d81ff1f4bae2da95322d402f4",
+        "recommendation": "CLOSE_AT_DESIGN",
+        "reported_model_family": "Gemini",
+        "status": "RECEIVED_USER_WEB_REVIEW",
+        "submitted_prompt_verified": true,
+        "training_eligible": false
+      }
+    },
+    {
+      "artifacts": {
+        "DISPOSITION.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261201/DISPOSITION.md",
+          "sha256": "60cb804ced0d677872411a1697def492d4ebd11bb2613cb07076abdf9f0b6a5f"
+        },
+        "QUALIFICATION.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261201/QUALIFICATION.json",
+          "sha256": "4ba694f7ad3855431e67efb67739c6ce75ebf6184d6a8575585d60b5180d1121"
+        },
+        "WEB_REVIEW_PACKET.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261201/WEB_REVIEW_PACKET.md",
+          "sha256": "7a6458397cd0313ff23044d0ccf807356b7331daa501fd797a157e976653c2ff"
+        },
+        "qualify_operator.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261201/qualify_operator.py",
+          "sha256": "936968c10f05ec620b2dcdbb305573237f540be1b3289e3e0e7d7a845503a07c"
+        },
+        "research_brief.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261201/research_brief.md",
+          "sha256": "f49fb874ecda7c7b518d52cb4a86dfdedfc868864c6af3376abc1e4c497b04cf"
+        }
+      },
+      "chain_id": "dsainet-transaction-v4.2",
+      "claim_created": false,
+      "direction_id": "DSAINET-V42-SERIAL-20261201-01",
+      "dispatch_status": "STOPPED_PRETRAIN",
+      "exposure": "exposed_development_context_0_fit_only_operator_check",
+      "previous_direction": "DSAINET-V41-SERIAL-20261201-05",
+      "qualification_decision": "STOP_FIXED_PRE_ELU_CROSS_FILTER_ROTATION_AFTER_WEB_REVIEW",
+      "scientific_audits": 0,
+      "scientific_fits": 0,
+      "source_contract_sha256": "ce85a7188682a2fa7075f079f2182edaf60f218f65945c3588257cfb96ba4508",
+      "source_evidence_ids": [
+        "AI4S-DSAINET-dsainet-b0-spatial-first-r1",
+        "AI4S-DSAINET-dsainet-b0-patch-preelu-polyphase-r1",
+        "DSAINET-CUE4-SOURCE-LADDER-20261130"
+      ],
+      "source_qualification_before_review": "PASS_LOCAL_OPERATOR_QUALIFICATION",
+      "strategic_review": {
+        "actual_model_variant": null,
+        "agy_calls": 0,
+        "development_audit_eligible": false,
+        "disposition": "ai4s/programs/dsainet/research/serial_screen_v42_20261201/REVIEW_DISPOSITION.md",
+        "disposition_sha256": "9de3922b4c5cf273a1a36bee8ff3c8d424f7f32961a867beff9b1d477ba7cdf7",
+        "packet": "ai4s/programs/dsainet/research/serial_screen_v42_20261201/WEB_REVIEW_PACKET.md",
+        "packet_sha256": "7a6458397cd0313ff23044d0ccf807356b7331daa501fd797a157e976653c2ff",
+        "raw_export": "ai4s/programs/dsainet/research/serial_screen_v42_20261201/WEB_REVIEW_GEMINI_20261201.md",
+        "raw_export_sha256": "255432a779fafc5c02c566a6750d4cc3459bc560a60d295d70e244c5e8fd1f3e",
+        "recommendation": "CLOSE_AT_DESIGN",
+        "reported_model_family": "Gemini",
+        "requested_path": "user_web",
+        "status": "RECEIVED_USER_WEB_REVIEW",
+        "submitted_prompt_verified": true,
+        "training_eligible": false
+      }
+    },
+    {
+      "artifacts": {
+        "OPERATOR_CHECK.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261201b/OPERATOR_CHECK.json",
+          "sha256": "45c97ceddfb8be481037b9cffe1f1b615ec61efed7f13e3aec2937442251e128"
+        },
+        "REPORT.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261201b/REPORT.md",
+          "sha256": "29bee4d21499ed23adfa304c68612e28ff747440f27e98c06c0a94434608ef07"
+        },
+        "SOURCE_CHECK.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261201b/SOURCE_CHECK.json",
+          "sha256": "af6cba76ae1280f89f6c43fa5ac2e92ba7e0d3b4fce0c51b0a32349b7c9847e9"
+        },
+        "SUMMARY.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261201b/SUMMARY.json",
+          "sha256": "0f4255796882abc454c81e9adb43782392e3b3f20ecedc6cd8a654fda53bb235"
+        },
+        "WEB_REVIEW_PACKET.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261201b/WEB_REVIEW_PACKET.md",
+          "sha256": "4495aa3aa9da4d5b246ba3b39639e45ad30809944c7a0874ceb1b8a0af1073af"
+        },
+        "operator_check.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261201b/operator_check.py",
+          "sha256": "0445d7fb8bad9bfa1f9fba5300a3d09c4e96b3c2d0ae680d87c5c075378aec7f"
+        },
+        "research_brief.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261201b/research_brief.md",
+          "sha256": "1598e7d433f93b0581c6ef25464566d6b78c0762e4a07b451d1e293c41e6b287"
+        },
+        "run_source_check.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261201b/run_source_check.py",
+          "sha256": "1a55eea2f69a52a82c7c83e892f8b2a64fbf6f2d4d443679b52e4e497303adba"
+        },
+        "source_check.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261201b/source_check.py",
+          "sha256": "32735e91d6aa7711926cf117d47c4145f10a22fdba947ea992025137751490a6"
+        },
+        "summarize.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261201b/summarize.py",
+          "sha256": "e18e6f6e3c177f436bbecea00f37fbf48c670a676db4b2e49479cdeabfe68644"
+        }
+      },
+      "chain_id": "dsainet-transaction-v4.2",
+      "claim_created": false,
+      "direction_id": "DSAINET-V42-SERIAL-20261201-02",
+      "dispatch_status": "STOPPED_PRETRAIN",
+      "exposure": "all nine exposed development subjects; per-context source fit/select only; old checkpoints selected using the same source-select people",
+      "local_operator_check": "PASS_LOCAL_OPERATOR_CHECK",
+      "overall_one_minus_common_correct": -30,
+      "overall_one_minus_two_correct": 55,
+      "previous_direction": "DSAINET-V42-SERIAL-20261201-01",
+      "qualification_decision": "STOP_FIXED_CROSS_HALF_NEIGHBOUR_TAPS_AFTER_WEB_REVIEW",
+      "rejected_operator_draft": "superseded: additive tap and invalid duplicate-lane check; draft receipt excluded",
+      "run_id": null,
+      "scientific_audits": 0,
+      "scientific_fits": 0,
+      "source_artifact_manifest_sha256": "fc22f73be4c0243f430fbaafb236433d764eb7bbea443ca9f059a5784e89e26d",
+      "source_checkpoints": 18,
+      "source_contract_sha256": "ce85a7188682a2fa7075f079f2182edaf60f218f65945c3588257cfb96ba4508",
+      "source_evidence_ids": [
+        "AI4S-DSAINET-BAND-LIMITED-CENTRAL-COLUMNS-R1",
+        "DSAINET-SUBWINDOW-QUERY-WORKERFIX1-RESULT-20261112",
+        "AI4S-DSAINET-dsainet-b0-patch-preelu-polyphase-r1"
+      ],
+      "source_linear_head_fits": 54,
+      "source_qualification_before_review": "MIXED_SOURCE_RATIONALE",
+      "source_run": "2026-11-30_dsainet_b0_band_limited_central_columns_r1-full-w1",
+      "source_select_forwards": 5184,
+      "strategic_review": {
+        "actual_model_variant": null,
+        "agy_calls": 0,
+        "development_audit_eligible": false,
+        "disposition": "ai4s/programs/dsainet/research/serial_screen_v42_20261201b/REVIEW_DISPOSITION.md",
+        "disposition_sha256": "dcd8cd55b7dc54bfc4cc195e08aae35a18da58cb565dee1bb0fb6e9e72291ab0",
+        "packet": "ai4s/programs/dsainet/research/serial_screen_v42_20261201b/WEB_REVIEW_PACKET.md",
+        "packet_sha256": "4495aa3aa9da4d5b246ba3b39639e45ad30809944c7a0874ceb1b8a0af1073af",
+        "raw_export": "ai4s/programs/dsainet/research/serial_screen_v42_20261201b/WEB_REVIEW_GEMINI_20261201.md",
+        "raw_export_sha256": "e2d7c5281ec6952e0516b7e97a1dd096f7848f7417129d082ff1093f79dd38c8",
+        "recommendation": "CLOSE_AT_DESIGN",
+        "reported_model_family": "Gemini",
+        "requested_path": "user_web",
+        "status": "RECEIVED_USER_WEB_REVIEW",
+        "submitted_prompt_verified": true,
+        "training_eligible": false
+      },
+      "unique_source_select_trials": 1296
+    },
+    {
+      "admission_at_probe": {
+        "contract_sha256": "92f19e31c237fe61a63bd449740a9f9ef15808b66a735402a7145996c6a289e8",
+        "eligible_gpu_ids": [],
+        "minimum_free_mib": 6144,
+        "required": 4,
+        "run_id": "2026-12-01_dsainet_spatial_bank_tied_projection_r1-full-w1",
+        "stage": "before_smoke",
+        "status": "WAITING_FOR_CAPACITY",
+        "transaction_id": "2026-12-01_dsainet_spatial_bank_tied_projection_r1-tx",
+        "updated_at": "2026-12-01T10:33:36.530790+00:00"
+      },
+      "agy_calls": 0,
+      "artifacts": {
+        "ANALYSIS_CHECK.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261201c/ANALYSIS_CHECK.json",
+          "sha256": "d86fe1a5ebd95be08f8288ad4760367bf890acbd0f490a3bec67a0d479925ae0"
+        },
+        "AUTHORIZATION.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261201c/AUTHORIZATION.md",
+          "sha256": "1ee4598925b77bc28ad3a041a5e48e4ca9dbde6f717a72f959852bbbab5bd64d"
+        },
+        "BARRIER_CHECK.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261201c/BARRIER_CHECK.json",
+          "sha256": "f137af0d4926a0765a67964d23b93ceda0cde2b9545499c4107b312511e89ac7"
+        },
+        "DISPOSITION.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261201c/DISPOSITION.md",
+          "sha256": "bf3c6e2b8303792c65d0b4655864e9468f4469f6280dca7fa3b58ee0759d98b1"
+        },
+        "OPERATOR_CHECK.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261201c/OPERATOR_CHECK.json",
+          "sha256": "f0bb789b201995e95a9eb76211aea8c9133f93851643f5a99d35546c6d643168"
+        },
+        "WEB_REVIEW_PACKET.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261201c/WEB_REVIEW_PACKET.md",
+          "sha256": "6ec6ac16dfb22f92e233956ba2608ebada14d1f02a6c34d4265c2c959ec84c59"
+        },
+        "analyze_screen.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261201c/analyze_screen.py",
+          "sha256": "3ec6e7eb5705d83d704446f84907ea74fcddd3be03af92386f2b5d6391c53bf5"
+        },
+        "check_analysis.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261201c/check_analysis.py",
+          "sha256": "103dc53dc0286d4f799f81d22a3aac7f69f1fc94a8bcad97c7bdb77f3c262f00"
+        },
+        "check_barrier.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261201c/check_barrier.py",
+          "sha256": "c4c44417f273a32e242e3ba6ef30f058717db57a96012b0c15eba9996dcecbb2"
+        },
+        "check_operator.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261201c/check_operator.py",
+          "sha256": "0959a80b1727ff71b49a6055d1a272f158d0b1cab69a49c48ad1b7ec001f1cdb"
+        },
+        "model.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261201c/model.py",
+          "sha256": "d817aab16ac18d52c646b30cf378d9ec05ea460017d9354ac34af0d49f9ef88a"
+        },
+        "research_brief.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261201c/research_brief.md",
+          "sha256": "7ae378402afea43fa9c4f18e0822e2a8ca1d5af833ec460827db0ae93c73aabd"
+        }
+      },
+      "authorized_executor": "lab10",
+      "chain_id": "dsainet-transaction-v4.2",
+      "claim_created": false,
+      "control_choice": "P shares the projection; C can untie identical initial affines",
+      "current_execution": {
+        "audit_queue": {
+          "completed": 54,
+          "failed": 0,
+          "pending": 0,
+          "running": 0,
+          "total": 54,
+          "updated_at": "2026-12-01T16:16:37.229952+00:00"
+        },
+        "authorization": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261201c/repair_c0/REPAIR_AUTHORIZATION.md",
+          "sha256": "a317ca09c5f357a3c408acbd3865fa8eded101aa06c87de8488a838d4c87bb1d"
+        },
+        "contract": {
+          "path": "ai4s/programs/dsainet/research/dsainet-spatial-bank-tied-projection-r1-repair-c0.yaml",
+          "sha256": "36c0426a17c1df9e024e793037b54f9dd46bdb24823bf9d7bc94f6773b378f96"
+        },
+        "fit_producers": {
+          "2026-12-01_dsainet_spatial_bank_tied_projection_r1_queue1-full-w1": 53,
+          "2026-12-01_dsainet_spatial_bank_tied_projection_r1_repair_c0-full-w1": 1
+        },
+        "original_fit_producer": "2026-12-01_dsainet_spatial_bank_tied_projection_r1_queue1-full-w1",
+        "preserved_fits": 53,
+        "remote_verification": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261201c/repair_c0/REMOTE_VERIFICATION.json",
+          "sha256": "35ca975bd710f479620f0cebfeceefb5294771899f7c95b4aa30160303a9352b"
+        },
+        "retry_task": "C0_s0_t5",
+        "run_id": "2026-12-01_dsainet_spatial_bank_tied_projection_r1_repair_c0-full-w1",
+        "scientific_claim": false,
+        "source_inventory": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261201c/repair_c0/SOURCE_INVENTORY.json",
+          "sha256": "dddfe0c26aed4a375ded14b9a98d4174a555795593765fc0610127baecc1b236"
+        },
+        "status": "PASS"
+      },
+      "direction_id": "DSAINET-V42-SERIAL-20261201-03",
+      "dispatch_report": "ai4s/programs/dsainet/research/serial_screen_v42_20261201c/DISPATCH_REPORT.md",
+      "dispatch_run_id": "2026-12-01_dsainet_spatial_bank_tied_projection_r1-full-w1",
+      "dispatch_status": "REMOTE_VERIFIED",
+      "exposure": "exposed_nine_person_development",
+      "operator_status": "PASS_LOCAL_OPERATOR_CHECK",
+      "post_dispatch_status_check": {
+        "admission": {
+          "contract_sha256": "92f19e31c237fe61a63bd449740a9f9ef15808b66a735402a7145996c6a289e8",
+          "eligible_gpu_ids": [],
+          "minimum_free_mib": 6144,
+          "required": 4,
+          "run_id": "2026-12-01_dsainet_spatial_bank_tied_projection_r1-full-w1",
+          "stage": "before_smoke",
+          "status": "WAITING_FOR_CAPACITY",
+          "transaction_id": "2026-12-01_dsainet_spatial_bank_tied_projection_r1-tx",
+          "updated_at": "2026-12-01T11:19:10.374506+00:00"
+        },
+        "nodes": {
+          "smoke": "RUNNING"
+        },
+        "observed_at": "2026-12-01T19:19:14.632185+08:00",
+        "record": "ai4s/programs/dsainet/research/serial_screen_v42_20261201c/WEB_REVIEW_REMOTE_STATUS_20261201.json",
+        "run_id": "2026-12-01_dsainet_spatial_bank_tied_projection_r1-full-w1",
+        "sha256": "c6e1c3bb82506cad3f96f7c85188e2ed4ba3bbaddff51e38964ba90be28ae739"
+      },
+      "previous_direction": "DSAINET-V42-SERIAL-20261201-02",
+      "prior_queue_execution": {
+        "authorization": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261201c/autoqueue/QUEUE_AUTHORIZATION.md",
+          "sha256": "c21de488f8e22871e077bf8b1ccfc8e3bba6908c8731b7acbc66967449ef5686"
+        },
+        "authorized_gpu_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "campaign_id": "dsainet-spatial-bank-tied-projection-r1-20261201",
+        "canonical_contract_sha256": "f33434060afb502cc3a635bfdc380c16c2c70f2a6eb9e949d1c63d8cef406f94",
+        "concurrency_policy": "per_task_memory_capacity",
+        "contract": {
+          "path": "ai4s/programs/dsainet/research/dsainet-spatial-bank-tied-projection-r1-queue1.yaml",
+          "sha256": "c8b04e2972ce8c89072e480c614ad14cccd932b6e409804e7ef9c65bfefe46c4"
+        },
+        "fixed_minimum_physical_gpu_count": null,
+        "max_jobs_per_gpu": null,
+        "observed_at": "2026-12-01T19:32:12.424297+08:00",
+        "preparation": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261201c/autoqueue/PREPARATION_RECEIPT.json",
+          "sha256": "b6c615573a06058feb6d855c1c8b5fcf4050a59b6fd609634a947b9c635c3e02"
+        },
+        "remaining_execution_cap_seconds": 16196,
+        "remote_status": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261201c/autoqueue/REMOTE_QUEUE_20261201T193212.json",
+          "sha256": "bb7e0c9fcb300337334dfd74abb99d85ee9f50479bb2ec3d6dd383543c615f26"
+        },
+        "run_id": "2026-12-01_dsainet_spatial_bank_tied_projection_r1_queue1-full-w1",
+        "smoke_queue": {
+          "admission_mode": "capacity",
+          "completed": 0,
+          "failed": 0,
+          "pending": 1,
+          "resource_observation_state": "OBSERVED",
+          "running": 0,
+          "total": 1,
+          "updated_at": "2026-12-01T11:32:03.373990+00:00"
+        },
+        "source_execution_seconds": 3.732938051223755,
+        "source_queue_seconds": 3248.976813316345,
+        "status": "REMOTE_QUEUE_VERIFIED",
+        "stop_receipt": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261201c/autoqueue/STOP_RECEIPT.json",
+          "sha256": "dfe93e0d6ffa31df7077672f843cca70692f5f380d0b1f4b88d444ff2bf37bf6"
+        },
+        "superseded_zero_attempts": true,
+        "supersedes_run": "2026-12-01_dsainet_spatial_bank_tied_projection_r1-full-w1"
+      },
+      "qualification_decision": "PASS_FOR_BOUNDED_JOINT_LEARNING_WITH_GPU_PREFLIGHT",
+      "qualification_samples": "context 0: 32 fit trials, seed 0/1; no optimizer steps",
+      "remote_observed_at": "2026-12-01T18:33:39.485950+08:00",
+      "remote_status_record": "ai4s/programs/dsainet/research/serial_screen_v42_20261201c/REMOTE_DISPATCH_STATUS.json",
+      "remote_status_sha256": "bba5c87cf360b3caf546d65cbc61e2be323d3e81b7c16dffab5fd65e030f95cb",
+      "remotely_observed_nodes": {
+        "smoke": "RUNNING"
+      },
+      "scheduled_scientific_audits": 54,
+      "scheduled_scientific_fits": 54,
+      "scientific_audits": 0,
+      "scientific_fits": 0,
+      "source_evidence_ids": [
+        "DSAINET-ADD-ONE-NATIVE-COMPLEMENT-DIRECTION-20261118",
+        "DSAINET-SCALE-SPATIAL-CONTRASTS-20261121",
+        "DSAINET-V42-SERIAL-20261201-02"
+      ],
+      "strategic_review": {
+        "actual_model_variant": null,
+        "additional_arm_dispatched": false,
+        "agy_calls": 0,
+        "disposition": "ai4s/programs/dsainet/research/serial_screen_v42_20261201c/REVIEW_DISPOSITION.md",
+        "disposition_sha256": "b5bd30eeec20e128fdcf42ca20c7c38086263e56d02a77437fea73ae63f9671d",
+        "packet": "ai4s/programs/dsainet/research/serial_screen_v42_20261201c/WEB_REVIEW_PACKET.md",
+        "packet_sha256": "6ec6ac16dfb22f92e233956ba2608ebada14d1f02a6c34d4265c2c959ec84c59",
+        "prospective_control": "P_noswap only for later consideration after all frozen gates pass",
+        "raw_export": "ai4s/programs/dsainet/research/serial_screen_v42_20261201c/WEB_REVIEW_GEMINI_20261201.md",
+        "raw_export_sha256": "34100d5b3cb5bb907c60b898eeb347022492f1f2db2dd4f4e6c82866923c98bb",
+        "recommendation": "KEEP_FROZEN_THREE_ARM_SCREEN_LIMIT_ATTRIBUTION",
+        "reported_model_family": "Gemini",
+        "requested_path": "user_web",
+        "status": "RECEIVED_USER_WEB_REVIEW",
+        "submitted_prompt_verified": true
+      },
+      "training_contract": "ai4s/programs/dsainet/research/dsainet-spatial-bank-tied-projection-r1.yaml",
+      "training_contract_canonical_sha256": "92f19e31c237fe61a63bd449740a9f9ef15808b66a735402a7145996c6a289e8",
+      "training_contract_file_sha256": "5993c10be294b21591679618860acd1909cec532da267ebf3a4c10e2ed349e0a"
+    },
+    {
+      "artifacts": {
+        "04_disposition.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202/04_disposition.md",
+          "sha256": "60dfa98cb5075d9416f890c0000bd5d76b386f0eaf8d67cae758af9597bc14dc"
+        }
+      },
+      "chain_id": "dsainet-transaction-v4.2",
+      "development_audits": 0,
+      "direction_id": "DSAINET-V42-SERIAL-20261202-04",
+      "dispatch_status": "STOPPED_PRETRAIN",
+      "previous_direction": "DSAINET-V42-SERIAL-20261201-03",
+      "qualification_decision": "STOP_FIXED_HALF_SWAP_CONTROL_IDENTICAL_TO_NATIVE",
+      "scientific_fits": 0,
+      "source_evidence_ids": [
+        "AI4S-DSAINET-dsainet-spatial-projection-replication-r1",
+        "DSAINET-V42-SERIAL-20261201-03"
+      ]
+    },
+    {
+      "artifacts": {
+        "REVIEW_DISPOSITION.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202/REVIEW_DISPOSITION.md",
+          "sha256": "60564e6bebc761f96a2bb9aed75c1d587dbf7e5682af620adb4662a02403e077"
+        },
+        "SOURCE_TRANSPORT.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202/SOURCE_TRANSPORT.json",
+          "sha256": "0dd0a727474cbc074b31b489eb1db5d51e6ab97d5f4f42df19d13f50f5e67258"
+        },
+        "TRANSPORT_CHECK.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202/TRANSPORT_CHECK.json",
+          "sha256": "eb1654b62b49558bcbe41c99ab954b957fd32f817bd01e2e7f902a9578433def"
+        },
+        "WEB_REVIEW_GEMINI_20261202.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202/WEB_REVIEW_GEMINI_20261202.md",
+          "sha256": "374fd0e4d0846b44ec07603cad564d766cf9e11d83952bbb84e993f4718365b4"
+        },
+        "WEB_REVIEW_PACKET.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202/WEB_REVIEW_PACKET.md",
+          "sha256": "9a31e15f48c8a015fd74161990136f354cfd96b5156ce1b1e81e08ba125eb428"
+        },
+        "check_transport.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202/check_transport.py",
+          "sha256": "c9074bbd0fe20733f3ffa760184f928136b050e061de4941d723b3bd857cf518"
+        },
+        "research_brief.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202/research_brief.md",
+          "sha256": "25523289096ab285a76f67511dcbbb5c699729d4ede44516f11f4b7d16856399"
+        },
+        "source_transport.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202/source_transport.py",
+          "sha256": "5c9069a510e6297ab16747a6d483586a7337ab25ff9265c49b284da02a6e7593"
+        }
+      },
+      "chain_id": "dsainet-transaction-v4.2",
+      "development_audits": 0,
+      "direction_id": "DSAINET-V42-SERIAL-20261202-05",
+      "dispatch_status": "STOPPED_PRETRAIN",
+      "previous_direction": "DSAINET-V42-SERIAL-20261202-04",
+      "qualification_decision": "STOP_FIXED_EIGHT_PASS_INTER_AFTER_WEB_REVIEW",
+      "scientific_fits": 0,
+      "source_evidence_ids": [
+        "AI4S-DSAINET-dsainet-spatial-projection-replication-r1",
+        "DSAINET-V42-SERIAL-20261202-04"
+      ]
+    },
+    {
+      "admission_at_probe": null,
+      "agy_calls": 0,
+      "artifacts": {
+        "ANALYSIS_CHECK.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202b/ANALYSIS_CHECK.json",
+          "sha256": "63f84dec66b985465438d8e50da3d9b69b261241f3cd9e4925b320021d989ae1"
+        },
+        "AUTHORIZATION.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202b/AUTHORIZATION.md",
+          "sha256": "2b9d7b92c7a0899ead36a34f96a9f4dbc6fc50e45e6b78c2691b0d3c1041d440"
+        },
+        "BARRIER_CHECK.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202b/BARRIER_CHECK.json",
+          "sha256": "3b012bcf49e4bcc75cb0f1275f17660db5b61c38c13eaf2409313693b75e68a3"
+        },
+        "DISPOSITION.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202b/DISPOSITION.md",
+          "sha256": "491d49f4d6e5e7adf9ee707b03f53172df88087cd2ec3d754e8f0008913daae6"
+        },
+        "OPERATOR_CHECK.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202b/OPERATOR_CHECK.json",
+          "sha256": "190081e0f02f05a3a126a9777f89e652c0ba3113217f1224995283c96578823d"
+        },
+        "WEB_REVIEW_PACKET.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202b/WEB_REVIEW_PACKET.md",
+          "sha256": "38b067d44c9e19fc9896e11a0d7a048b1ac6fb10d2f1d5e46f2814e9d8ef15f9"
+        },
+        "analyze_screen.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202b/analyze_screen.py",
+          "sha256": "4f31f2db3f6398fb036eae3c98612f1a35f23421bfb3f10ecbbaebb9dea9d9e6"
+        },
+        "check_analysis.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202b/check_analysis.py",
+          "sha256": "9a852a6abd656dc2e10a1006271d3db67549bef0aa58c6714e54eaf467b1cf62"
+        },
+        "check_barrier.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202b/check_barrier.py",
+          "sha256": "60eb92cdbc4c21f1624f86c12d1a8b871a9892ccb22c254deb2501e8fde24de8"
+        },
+        "check_operator.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202b/check_operator.py",
+          "sha256": "72687bf3c4120fcc9aa6408b0f9683a37bbdae439c6c007127d4ad1c52efee2a"
+        },
+        "model.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202b/model.py",
+          "sha256": "95b8505ff7b3e7b2c8677fb48e683dfca5b8ebab5fee4774088370f07c415cdd"
+        },
+        "research_brief.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202b/research_brief.md",
+          "sha256": "aa1f06f3b5965523cabc1bb6a675d396738f0851c5411e8105acb240acd51fbb"
+        }
+      },
+      "authorized_executor": "lab10",
+      "chain_id": "dsainet-transaction-v4.2",
+      "claim_created": false,
+      "control_choice": "P gates from other branch, C from same branch",
+      "direction_id": "DSAINET-V42-SERIAL-20261202-06",
+      "dispatch_report": "ai4s/programs/dsainet/research/serial_screen_v42_20261202b/DISPATCH_REPORT.md",
+      "dispatch_run_id": "2026-12-02_dsainet_mid_cross_gate_r1-full-w1",
+      "dispatch_status": "REMOTE_VERIFIED",
+      "exposure": "exposed_nine_person_development",
+      "operator_status": "PASS_LOCAL_OPERATOR_CHECK",
+      "previous_direction": "DSAINET-V42-SERIAL-20261202-05",
+      "qualification_decision": "PASS_FOR_BOUNDED_JOINT_LEARNING_WITH_GPU_PREFLIGHT",
+      "qualification_samples": "context 0: 8 fit trials, seed 0/1; no optimizer steps",
+      "remote_observed_at": "2026-12-02T20:18:36.598175+08:00",
+      "remote_status_record": "ai4s/programs/dsainet/research/serial_screen_v42_20261202b/REMOTE_DISPATCH_STATUS.json",
+      "remote_status_sha256": "b1c828c9938fd55f5859af2640b34f1fe54afee8d2b5993c6dafd47d59e17b53",
+      "remotely_observed_nodes": {
+        "smoke": "RUNNING"
+      },
+      "scheduled_scientific_audits": 54,
+      "scheduled_scientific_fits": 54,
+      "scientific_audits": 0,
+      "scientific_fits": 0,
+      "source_evidence_ids": [
+        "AI4S-DSAINET-dsainet-spatial-projection-replication-r1",
+        "DSAINET-V42-SERIAL-20261202-05"
+      ],
+      "training_contract": "ai4s/programs/dsainet/research/dsainet-mid-cross-gate-r1.yaml",
+      "training_contract_canonical_sha256": "78a8b566307ba3eb9e95ca5211c31da68785957eff8c0142382b48edccc87df0",
+      "training_contract_file_sha256": "5a01e41956b40042c70b4d809d007d416b19ed814b16d55f28c21d4edf884764"
+    },
+    {
+      "agy_calls": 0,
+      "artifacts": {
+        "ANALYSIS_CHECK.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202c/ANALYSIS_CHECK.json",
+          "sha256": "2f8943dce9ebf8b17e1dad01ced28081da4ee3f0409f036970435e7e44c54f56"
+        },
+        "BARRIER_CHECK.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202c/BARRIER_CHECK.json",
+          "sha256": "825a3dc6137438bd603670bf04eb1221e8bae55864b402ad205da917987b928f"
+        },
+        "OPERATOR_CHECK.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202c/OPERATOR_CHECK.json",
+          "sha256": "5c4886b675fefafbb78e8698bb7066ae36b67c5e5d764a287b342181c19e5069"
+        },
+        "REVIEW_DISPOSITION.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202c/REVIEW_DISPOSITION.md",
+          "sha256": "dd86a813ffa08238197932c07d011ad6795231505f7c8d4e108778475e538c50"
+        },
+        "SOURCE_CONTROL.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202c/SOURCE_CONTROL.json",
+          "sha256": "3f7b06a8644e80b5dc2457f23ce178754008efdea113f401330ffbb173d2370e"
+        },
+        "WEB_REVIEW_GEMINI_20261202_2353.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202c/WEB_REVIEW_GEMINI_20261202_2353.md",
+          "sha256": "1188f4d4cb6f0bce2cc9c75c9d674dd1276caf8eea2ff6c5167ffd57c2d068e9"
+        },
+        "WEB_REVIEW_PACKET.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202c/WEB_REVIEW_PACKET.md",
+          "sha256": "96780126b0b978743330bb27b7192437ac46174516108fc8d8948ea7b86bc10c"
+        },
+        "check_operator.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202c/check_operator.py",
+          "sha256": "4db49ab051fe0caf97d30a624f623cc3e1e50df92c87352698ab21f7d2af4590"
+        },
+        "model.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202c/model.py",
+          "sha256": "185f1aed05fec4729fcecd84b9972283e967ca729653b99809c996092a19049d"
+        },
+        "research_brief.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202c/research_brief.md",
+          "sha256": "41a561631f43000b3370a39f437dfd7472fab47aff87554208bc43dfacf03df4"
+        },
+        "source_control.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202c/source_control.py",
+          "sha256": "7eb7f08ea954a6275951992fdfb754cb2a381fcb61db3a5d9fb4ff07dbc12fa0"
+        }
+      },
+      "chain_id": "dsainet-transaction-v4.2",
+      "direction_id": "DSAINET-V42-SERIAL-20261202-07",
+      "dispatch_status": "STOPPED_PRETRAIN",
+      "operator_status": "PASS_LOCAL_OPERATOR_CHECK",
+      "previous_direction": "DSAINET-V42-SERIAL-20261202-06",
+      "qualification_decision": "STOP_FIXED_SIGNED_WINDOW_AREA_AFTER_WEB_REVIEW",
+      "qualification_samples": "576 exposed historical fit trials; source-only ridge readouts, two seeds; no scientific DSAINet fits",
+      "scientific_audits": 0,
+      "scientific_fits": 0,
+      "source_evidence_ids": [
+        "AI4S-DSAINET-dsainet-mid-cross-gate-r1",
+        "AI4S-DSAINET-dsainet-spatial-projection-replication-r1"
+      ]
+    },
+    {
+      "agy_calls": 0,
+      "artifacts": {
+        "ANALYSIS_CHECK.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202d/ANALYSIS_CHECK.json",
+          "sha256": "ef6b768ae55b38841fe0e7131374d3447b3ed13cd95237088044726faa99fbfd"
+        },
+        "BARRIER_CHECK.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202d/BARRIER_CHECK.json",
+          "sha256": "b2696a6dfeb674a30680ba346b5de3e3926dfe5c47a185f70800a434d491466a"
+        },
+        "MIRROR_SUBSPACE.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202d/MIRROR_SUBSPACE.json",
+          "sha256": "9448e2b659aa99acf0839c018f7eed8efeb6c7593300026e587ca31373ef1254"
+        },
+        "OPERATOR_CHECK.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202d/OPERATOR_CHECK.json",
+          "sha256": "b622d6fb16ae752d5399443ca956f973c0b0150485587a35a64a50b0084758b2"
+        },
+        "REVIEW_DISPOSITION.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202d/REVIEW_DISPOSITION.md",
+          "sha256": "d2155005ef66d500a7de7a741727c14f4bfe7a4a94cbd5d0c251ee1870c59a43"
+        },
+        "SOURCE_TOPOGRAPHY.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202d/SOURCE_TOPOGRAPHY.json",
+          "sha256": "3ba9b81dcffaa2ebe93582fc482fa57754899d19b87c53821a70182dae4801c0"
+        },
+        "WEB_REVIEW_GEMINI_20261203_0005.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202d/WEB_REVIEW_GEMINI_20261203_0005.md",
+          "sha256": "e77fc6c33b1ba99ebdf3140c0873c6d53261a678fd157ed684ea745b9d11b95a"
+        },
+        "WEB_REVIEW_PACKET.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202d/WEB_REVIEW_PACKET.md",
+          "sha256": "ae11a632ed13bd75a7d79d76c8d96467556f44fa5bda8e616f954ead95d96027"
+        },
+        "check_operator.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202d/check_operator.py",
+          "sha256": "19cd31eb3d731e9902f9bac26ba041a442177de72292ab198e84627152c66e6e"
+        },
+        "mirror_subspace.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202d/mirror_subspace.py",
+          "sha256": "2110eef9dcbd84adc85cdaaaa7eab25a58aa60ebc42e9aa3ac1a8ec1e6f4aa31"
+        },
+        "model.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202d/model.py",
+          "sha256": "9b90cd45bec41f6234d32001608adbbd479f2019bf84bd84c2fb5e7a9b16f340"
+        },
+        "research_brief.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202d/research_brief.md",
+          "sha256": "9b52348d3a7685fcfd968ace0ac9dcc4a01e2a329d4f63a19d1fa1ebd964cc1b"
+        },
+        "source_topography.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261202d/source_topography.py",
+          "sha256": "956b81fa8a604ef71a842cec22876acf565f10a64cb2dff14aea3df60656c2b0"
+        }
+      },
+      "chain_id": "dsainet-transaction-v4.2",
+      "direction_id": "DSAINET-V42-SERIAL-20261202-08",
+      "dispatch_status": "STOPPED_PRETRAIN",
+      "previous_direction": "DSAINET-V42-SERIAL-20261202-07",
+      "qualification_decision": "STOP_FULL_GROUP_MIRROR_BINDING_PRETRAIN",
+      "qualification_samples": "two historical B0 checkpoints and 576 exposed historical fit trials; no scientific fits",
+      "review_decision": "CLOSE_EXACT_INSTANCE",
+      "review_source": "Gemini web export, model version undisclosed, user supplied",
+      "scientific_audits": 0,
+      "scientific_fits": 0,
+      "source_evidence_ids": [
+        "AI4S-DSAINET-dsainet-mid-cross-gate-r1",
+        "AI4S-DSAINET-dsainet-spatial-projection-replication-r1",
+        "DSAINET-V42-SERIAL-20261202-07"
+      ]
+    },
+    {
+      "agy_calls": 0,
+      "artifacts": {
+        "BROADCAST_CHECK.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261203/BROADCAST_CHECK.json",
+          "sha256": "256a4238228f01906122c4810993acdd9bb1ec402db3dfe491f5576abf8fbf85"
+        },
+        "OPERATOR_CHECK.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261203/OPERATOR_CHECK.json",
+          "sha256": "a7fd7ff7683c6ea4a1548202d74dd6d7b01dde5270f6aa32edc9a53937a88ec8"
+        },
+        "POOL_CHECK.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261203/POOL_CHECK.json",
+          "sha256": "cc097cda1935ff58f9af254c77018be5e9beff135e29885c65095cb3cb9c5f93"
+        },
+        "REVIEW_DISPOSITION.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261203/REVIEW_DISPOSITION.md",
+          "sha256": "590553ae37d4d6dc1767c668d3a40118d40123d312e4da0d9a0589ca15dcd050"
+        },
+        "SOURCE_PHASE.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261203/SOURCE_PHASE.json",
+          "sha256": "5d6b746c6f5535e3c02346bdadcf87e4f8e90a59d92a8f779a9f685a2ab08881"
+        },
+        "TEMPORAL_CONTROL.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261203/TEMPORAL_CONTROL.json",
+          "sha256": "a776acf93301954accfd2d7e9e7e9a92505779e306284c2716a14a26503c7588"
+        },
+        "WEB_REVIEW_GEMINI_20261203_0028.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261203/WEB_REVIEW_GEMINI_20261203_0028.md",
+          "sha256": "770964eeef5eefae89590c4f72b1a02fc6c29d1fd12a29a4e6091553215bc8a6"
+        },
+        "WEB_REVIEW_PACKET.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261203/WEB_REVIEW_PACKET.md",
+          "sha256": "853988075d01665bbf4e920cb381cdb7bd6655344f8eb0f3487caac1fe087159"
+        },
+        "check_broadcast.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261203/check_broadcast.py",
+          "sha256": "f287b65e555b43e568595256cbbc895b6ed53204f20d16a8ee7f4eed91ffa5ef"
+        },
+        "check_operator.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261203/check_operator.py",
+          "sha256": "9dd850fc69dd8425f4fc40ecc66d06fc600d36cad54d5ec95eafd38e5c2072ff"
+        },
+        "check_pool.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261203/check_pool.py",
+          "sha256": "230a786a6391ca7f4d52c6c6c17d524e5e54821d58238bbd3eeb9ba28f762d90"
+        },
+        "model.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261203/model.py",
+          "sha256": "76fe8945bc8dc1182563afca619c201b63db275d1df2a587e4744ef6f877984b"
+        },
+        "research_brief.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261203/research_brief.md",
+          "sha256": "332838984089b44a08af68a5ecf62f01320da5c0cde95fd9473ff4b78430e0e2"
+        },
+        "source_phase.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261203/source_phase.py",
+          "sha256": "f2113aa641288eccb30f46356e2619c0b99a266431f845564cf57046f092f93a"
+        },
+        "temporal_control.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261203/temporal_control.py",
+          "sha256": "1cd5038cbf5351228a13f1ddaa7a00aee0fa64fa887e61e14597c3fcbb1ec704"
+        }
+      },
+      "chain_id": "dsainet-transaction-v4.2",
+      "direction_id": "DSAINET-V42-SERIAL-20261203-09",
+      "dispatch_status": "STOPPED_PRETRAIN",
+      "previous_direction": "DSAINET-V42-SERIAL-20261202-08",
+      "proposed_control": "time-mean broadcast of the identical rhythm branch",
+      "qualification_decision": "STOP_LOCAL_RHYTHM_ENERGY_PRETRAIN",
+      "qualification_samples": "Current context 0 fit-only operator checks; historical exposed A04-A06 sources for paired-day exploratory prototypes.",
+      "raw_nll_policy": "reported separately, not additional hard gate",
+      "review_disposition": "close current local energy branch; preserve training and causal limits",
+      "review_model": "Gemini web, exact model version undisclosed",
+      "scientific_audits": 0,
+      "scientific_fits": 0,
+      "source_evidence_ids": [
+        "DSAINET-V42-SERIAL-20261202-08",
+        "AI4S-DSAINET-dsainet-mid-cross-gate-r1",
+        "AI4S-DSAINET-dsainet-spatial-projection-replication-r1"
+      ]
+    },
+    {
+      "admission_at_probe": null,
+      "agy_calls": 0,
+      "artifacts": {
+        "ANALYSIS_CHECK.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261203b/ANALYSIS_CHECK.json",
+          "sha256": "d7c32a47dd545f521025a34fd3e755e926a39bcb675074db25db25681b32c4d9"
+        },
+        "AUTHORIZATION.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261203b/AUTHORIZATION.md",
+          "sha256": "f6e301a14e064ea30b794e2d31af1416bf13b10352690c92dc9a4622bb7cf8b8"
+        },
+        "BARRIER_CHECK.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261203b/BARRIER_CHECK.json",
+          "sha256": "374b6df5803824aa3892d695ac37024d251a2a62be6965ff406335233797fb29"
+        },
+        "DISPOSITION.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261203b/DISPOSITION.md",
+          "sha256": "23e6c09e7695698164441c1986732e2a2273b407f53e8b7a4986fc69e7c98e42"
+        },
+        "OPERATOR_CHECK.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261203b/OPERATOR_CHECK.json",
+          "sha256": "2fc4097c6f0a51bf799fae08169bb7ddbc7352715c18d58e94ae67341bb0e565"
+        },
+        "SOURCE_CONDITION.json": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261203b/SOURCE_CONDITION.json",
+          "sha256": "30c955d091516bb7f0e8c4410e9f341f203e3d958d6842cade6fe38392bbfa3b"
+        },
+        "SOURCE_EVIDENCE.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261203b/SOURCE_EVIDENCE.md",
+          "sha256": "c2f72341af3596db184e7d6fc835b64c2c05679beedcb00002fdf1cb9b9261c4"
+        },
+        "WEB_REVIEW_PACKET.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261203b/WEB_REVIEW_PACKET.md",
+          "sha256": "59cc8bb4f12424ba313ba086d1f823f85456a44f179747061c0b322e870ce4e0"
+        },
+        "analyze_screen.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261203b/analyze_screen.py",
+          "sha256": "8a477e636e36217bff98d0aa22428cf7fa710b49a59128c20a55f1869eb3c6a9"
+        },
+        "check_analysis.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261203b/check_analysis.py",
+          "sha256": "8770897cd4f8c16e79f64e32470cf07994558579e0fdde74697f04f55d0248a2"
+        },
+        "check_barrier.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261203b/check_barrier.py",
+          "sha256": "60eb92cdbc4c21f1624f86c12d1a8b871a9892ccb22c254deb2501e8fde24de8"
+        },
+        "check_operator.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261203b/check_operator.py",
+          "sha256": "f9aa8f4d8c2470739c749d5938d9b5fb9225730428fa8c02f21e7841ab1cb09d"
+        },
+        "model.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261203b/model.py",
+          "sha256": "3761a5bc92583ce89e6bd1676fbd0852f79e5ae569367476b884a8a5d450b276"
+        },
+        "research_brief.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261203b/research_brief.md",
+          "sha256": "53c157acbff95a852716286ad339bc87e5328dba34dbaffbfaeda6566f85f4aa"
+        },
+        "source_condition.py": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261203b/source_condition.py",
+          "sha256": "a7f44576754e347012919af03fb4ba4395f9c26f60812a38bc8a0f25f643daba"
+        }
+      },
+      "authorized_executor": "lab10",
+      "chain_id": "dsainet-transaction-v4.2",
+      "claim_created": false,
+      "control_choice": "P conditions on projected covariance, C on diagonal channel variances",
+      "direction_id": "DSAINET-V42-SERIAL-20261203-10",
+      "dispatch_report": "ai4s/programs/dsainet/research/serial_screen_v42_20261203b/DISPATCH_REPORT.md",
+      "dispatch_run_id": "2026-12-03_dsainet_cov_conditioned_spatial_r1-full-w1",
+      "dispatch_status": "REMOTE_VERIFIED",
+      "exposure": "exposed_nine_person_development",
+      "operator_status": "PASS_LOCAL_OPERATOR_CHECK",
+      "previous_direction": "DSAINET-V42-SERIAL-20261203-09",
+      "qualification_decision": "PASS_FOR_BOUNDED_JOINT_LEARNING_WITH_GPU_PREFLIGHT",
+      "qualification_samples": "context 0: 8 fit trials, seed 0/1; no optimizer steps",
+      "remote_observed_at": "2026-12-03T00:39:51.177340+08:00",
+      "remote_status_record": "ai4s/programs/dsainet/research/serial_screen_v42_20261203b/REMOTE_DISPATCH_STATUS.json",
+      "remote_status_sha256": "68fa0799a55d18ddcc6247a93c773b52f935762ccd4ab53d0980b226ecc70e45",
+      "remotely_observed_nodes": {
+        "screen": "RUNNING",
+        "smoke": "PASS"
+      },
+      "scheduled_scientific_audits": 54,
+      "scheduled_scientific_fits": 54,
+      "scientific_audits": 0,
+      "scientific_fits": 0,
+      "source_evidence_ids": [
+        "AI4S-DSAINET-dsainet-spatial-projection-replication-r1",
+        "DSAINET-V42-SERIAL-20261203-09"
+      ],
+      "training_contract": "ai4s/programs/dsainet/research/dsainet-cov-conditioned-spatial-r1.yaml",
+      "training_contract_canonical_sha256": "8e0463f65477942f022286e8aa3209eb1f07ef55b20ba6b68b3b9a6fc68eaa7a",
+      "training_contract_file_sha256": "90798e41cd8b6805595659f4fffc9eae0364c8a44cf06e702947facfbf15939a"
     }
   ],
   "engineering_preparations": [
@@ -14581,6 +16371,110 @@
       "role": "exposed_development_source_screen",
       "round_id": "dsainet-b0-lateral-hand-readout-r1",
       "run_id": "2026-11-28_dsainet_b0_lateral_hand_readout_r1-full-w1"
+    },
+    {
+      "analysis": {
+        "path": "ai4s/programs/dsainet/research/serial_screen_20261129a/closeout/FROZEN_ANALYSIS.json",
+        "sha256": "160be78cedfd2d425e5064d853d88882792299976699d2a94d8d91d511ecad44"
+      },
+      "contract_sha256": "5f182453b6038a2bc24615955058a646a235e3023d9829d0dc02d035744837bf",
+      "decision": "NO_SIGNAL",
+      "decision_record": "ai4s/programs/dsainet/research/serial_screen_20261129a/closeout/DECISION.json",
+      "decision_record_sha256": "dda3b57b1b0a600869c1ef129ac343eb818134bf9ed0ccf9a3fc03b602a36c96",
+      "disposition": "STOP_SOURCE_SCALE_SHRINKAGE",
+      "evidence_id": "AI4S-DSAINET-SOURCE-SCALE-SHRINKAGE-R1",
+      "intake_status": "verified_ai4s_round",
+      "report": {
+        "path": "ai4s/programs/dsainet/research/serial_screen_20261129a/closeout/REPORT.md",
+        "sha256": "ffc6cb084cbf9645cc8ebb49b7a47fb3a2869a0c6f2da74237c8682b50a54aff"
+      },
+      "role": "exposed_development_source_screen",
+      "round_id": "dsainet-b0-source-scale-shrinkage-r1",
+      "run_id": "2026-11-29_dsainet_b0_source_scale_shrinkage_r1-full-w1"
+    },
+    {
+      "analysis": {
+        "path": "ai4s/programs/dsainet/research/serial_screen_20261129b/closeout/FROZEN_ANALYSIS.json",
+        "sha256": "8f9b2288777b4fb60326b0aa34b68a0fb838da2fdf6ce889b96de47d73def843"
+      },
+      "contract_sha256": "cb2bf77ce1d84a1afaf4232aae367efefeac4eabb42a05b1ed0757dbe9a399f2",
+      "decision": "NO_SIGNAL",
+      "decision_record": "ai4s/programs/dsainet/research/serial_screen_20261129b/closeout/DECISION.json",
+      "decision_record_sha256": "556bf41fb5af6e6d9e04c2b220251984f2b75adc98febc876096fd07959849ec",
+      "disposition": "STOP_CONVTIME_BOUNDARY_SUPPORT",
+      "evidence_id": "AI4S-DSAINET-CONVTIME-BOUNDARY-SUPPORT-R1",
+      "intake_status": "verified_ai4s_round",
+      "report": {
+        "path": "ai4s/programs/dsainet/research/serial_screen_20261129b/closeout/REPORT.md",
+        "sha256": "edc70ef5e35b7528aded6ea4050f5239eb20d036ba01dfde776692607764552d"
+      },
+      "role": "exposed_development_source_screen",
+      "round_id": "dsainet-b0-convtime-boundary-support-r1",
+      "run_id": "2026-11-29_dsainet_b0_convtime_boundary_support_r1-full-w1"
+    },
+    {
+      "analysis": {
+        "path": "ai4s/programs/dsainet/research/serial_screen_20261130/closeout/FROZEN_ANALYSIS.json",
+        "sha256": "8a26e8e3adb9222e229353c1e6f74d2ab2232cb757dc41bc03ca2da41d1eb9ec"
+      },
+      "contract_sha256": "9efb4aac5c2e5f4ae117032f67281ba47789da6baf6f174cb2997e12919e0806",
+      "decision": "NO_SIGNAL",
+      "decision_record": "ai4s/programs/dsainet/research/serial_screen_20261130/closeout/DECISION.json",
+      "decision_record_sha256": "7d158c552351aef62545d70b65d8c47167b3fd4ac6e2e13db8f3abacad3788d4",
+      "disposition": "STOP_BAND_LIMITED_CENTRAL_COLUMNS",
+      "evidence_id": "AI4S-DSAINET-BAND-LIMITED-CENTRAL-COLUMNS-R1",
+      "intake_status": "verified_ai4s_round",
+      "report": {
+        "path": "ai4s/programs/dsainet/research/serial_screen_20261130/closeout/REPORT.md",
+        "sha256": "da8aaa14e0ee6c54baac21b549429d1b17fc6e190da17f32fe88c1675325b2dc"
+      },
+      "role": "exposed_development_multisubject_screen",
+      "round_id": "dsainet-b0-band-limited-central-columns-r1",
+      "run_id": "2026-11-30_dsainet_b0_band_limited_central_columns_r1-full-w1"
+    },
+    {
+      "claim_status": "no_paper_claim",
+      "decision": "SCREEN_POSITIVE",
+      "decision_record": "ai4s/programs/dsainet/research/dsainet-spatial-bank-tied-projection-r1-repair-c0_decision.yaml",
+      "evidence_id": "AI4S-DSAINET-dsainet-spatial-bank-tied-projection-r1-repair-c0",
+      "executor_id": "lab10",
+      "follow_up_status": "v3_record_design_constraint_or_precise_closure",
+      "intake_status": "verified_ai4s_round",
+      "interpretation_boundary": "Nine exposed development subjects. This is a development screen.",
+      "role": "ai4s_screen_support",
+      "round_contract": "ai4s/programs/dsainet/research/dsainet-spatial-bank-tied-projection-r1-repair-c0.yaml",
+      "round_id": "dsainet-spatial-bank-tied-projection-r1-repair-c0",
+      "run_id": "2026-12-01_dsainet_spatial_bank_tied_projection_r1_repair_c0-full-w1"
+    },
+    {
+      "claim_status": "no_paper_claim",
+      "decision": "NO_SIGNAL",
+      "decision_record": "ai4s/programs/dsainet/research/dsainet-spatial-projection-replication-r1_decision.yaml",
+      "evidence_id": "AI4S-DSAINET-dsainet-spatial-projection-replication-r1",
+      "executor_id": "lab10",
+      "follow_up_status": "v3_record_design_constraint_or_precise_closure",
+      "intake_status": "verified_ai4s_round",
+      "interpretation_boundary": "Nine exposed development subjects under the frozen 5/2/1/1 role matrix; this screen does not constitute independent confirmation.",
+      "prohibited_follow_up": "exact_candidate_rescue_or_recombination_under_the_frozen_contract",
+      "role": "exact_negative_boundary",
+      "round_contract": "ai4s/programs/dsainet/research/dsainet-spatial-projection-replication-r1.yaml",
+      "round_id": "dsainet-spatial-projection-replication-r1",
+      "run_id": "2026-12-02_dsainet_spatial_projection_replication_r1-full-w1"
+    },
+    {
+      "claim_status": "no_paper_claim",
+      "decision": "NO_SIGNAL",
+      "decision_record": "ai4s/programs/dsainet/research/dsainet-mid-cross-gate-r1_decision.yaml",
+      "evidence_id": "AI4S-DSAINET-dsainet-mid-cross-gate-r1",
+      "executor_id": "lab10",
+      "follow_up_status": "v3_record_design_constraint_or_precise_closure",
+      "intake_status": "verified_ai4s_round",
+      "interpretation_boundary": "Nine exposed development subjects under the frozen 5/2/1/1 role matrix; this screen does not constitute independent confirmation.",
+      "prohibited_follow_up": "exact_candidate_rescue_or_recombination_under_the_frozen_contract",
+      "role": "exact_negative_boundary",
+      "round_contract": "ai4s/programs/dsainet/research/dsainet-mid-cross-gate-r1.yaml",
+      "round_id": "dsainet-mid-cross-gate-r1",
+      "run_id": "2026-12-02_dsainet_mid_cross_gate_r1-full-w1"
     }
   ],
   "schema_version": "mieeg-ai4s-evidence-index-v1",
@@ -14727,5 +16621,5 @@
       "used_by_round": "dsa-kshape-v0.1-repair2"
     }
   ],
-  "updated_at": "2026-11-28T11:05:58.563273+00:00"
+  "updated_at": "2026-12-02T16:40:42.763746+00:00"
 }
