@@ -6,7 +6,7 @@
     "不自动递归补齐引用；未公开引用见每库SYNC_MANIFEST.json。",
     "不上传凭据、SSH配置、数据集、checkpoint、原始预测、机器日志或完整实验目录。"
   ],
-  "exported_at": "2026-12-02T16:58:21.509336+00:00",
+  "exported_at": "2026-12-02T17:18:29.264632+00:00",
   "files": [
     {
       "bytes": 12158,
@@ -146,16 +146,16 @@
       "source_sha256": "a3f7766b81e7835d8a513f7806b6db5049512459b9680a96a65fb82e20302434"
     },
     {
-      "bytes": 882310,
+      "bytes": 882938,
       "path": "ai4s/programs/dsainet/research/EVIDENCE_INDEX.yaml",
-      "public_git_blob_sha1": "ff4e5e674a6f01e9ae91621f0a5fed2217de7d1e",
-      "public_sha256": "2863a1140da4544e03f33fb7cf3bf58f498e287250bb64a1146619db04f1d25e",
+      "public_git_blob_sha1": "32c886aede52c5f4f31202fe7708b8363685b4ef",
+      "public_sha256": "d835b508f335a88b1cdaae740085f6d4334ea9bbe5d2a65b117a4a0d353fdd53",
       "redactions": {
         "machine_field": 19,
         "unix_home_path": 8,
         "workspace_prefix": 7
       },
-      "source_sha256": "94d99d0f757a1e9ede29abeb39142fc94093b48d6f1ac65a7e4734b2cc02380b"
+      "source_sha256": "5c493e0541fbdf87eb6207e0e8320bf8f6f1296c102deba5d34e79a8a9272d52"
     },
     {
       "bytes": 1743,
@@ -416,7 +416,7 @@
     "ai4s/prompts/LEVEL2_EXECUTION_v3.3.md",
     "ai4s/prompts/LEVEL2_EXECUTION_v3.4.md"
   ],
-  "snapshot_id": "29c2bf175ae9cb530d607a4a386ec6124f64630a1dbe0c968215b60cd444cd7d",
+  "snapshot_id": "ce5819c1de062216c14efbc9592e281da5ef5bd5cde0c6d96837d510ae0bac92",
   "unpublished_references": [
     {
       "from": "AGENTS.md",

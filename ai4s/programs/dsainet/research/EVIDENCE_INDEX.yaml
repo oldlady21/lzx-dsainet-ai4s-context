@@ -7082,6 +7082,10 @@
           "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261203b/OPERATOR_CHECK.json",
           "sha256": "2fc4097c6f0a51bf799fae08169bb7ddbc7352715c18d58e94ae67341bb0e565"
         },
+        "REVIEW_DISPOSITION.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261203b/REVIEW_DISPOSITION.md",
+          "sha256": "70288af5e1d33e993415a42573d55820992e896a98b39fd52496b4a1702cba4c"
+        },
         "SOURCE_CONDITION.json": {
           "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261203b/SOURCE_CONDITION.json",
           "sha256": "30c955d091516bb7f0e8c4410e9f341f203e3d958d6842cade6fe38392bbfa3b"
@@ -7089,6 +7093,10 @@
         "SOURCE_EVIDENCE.md": {
           "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261203b/SOURCE_EVIDENCE.md",
           "sha256": "c2f72341af3596db184e7d6fc835b64c2c05679beedcb00002fdf1cb9b9261c4"
+        },
+        "WEB_REVIEW_GEMINI_20261203_0057.md": {
+          "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261203b/WEB_REVIEW_GEMINI_20261203_0057.md",
+          "sha256": "a66d8c1aeab9149ab6acc382bcf367273cd9369dac6c8c7f8d3f13fec212a78f"
         },
         "WEB_REVIEW_PACKET.md": {
           "path": "ai4s/programs/dsainet/research/serial_screen_v42_20261203b/WEB_REVIEW_PACKET.md",
@@ -7133,6 +7141,8 @@
       "dispatch_status": "REMOTE_VERIFIED",
       "exposure": "exposed_nine_person_development",
       "operator_status": "PASS_LOCAL_OPERATOR_CHECK",
+      "post_dispatch_web_review_scope": "INTERPRETATION_ONLY",
+      "pre_dispatch_web_review_of_experiment_value": "NOT_REVIEWED",
       "previous_direction": "DSAINET-V42-SERIAL-20261203-09",
       "qualification_decision": "PASS_FOR_BOUNDED_JOINT_LEARNING_WITH_GPU_PREFLIGHT",
       "qualification_samples": "context 0: 8 fit trials, seed 0/1; no optimizer steps",
@@ -16621,5 +16631,5 @@
       "used_by_round": "dsa-kshape-v0.1-repair2"
     }
   ],
-  "updated_at": "2026-12-02T16:40:42.763746+00:00"
+  "updated_at": "2026-12-02T17:10:18.455874+00:00"
 }

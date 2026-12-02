@@ -1,8 +1,8 @@
 # lzx-dsainet-ai4s 讨论资料入口
 
 仓库：https://github.com/oldlady21/lzx-dsainet-ai4s-context
-导出时间（UTC）：2026-12-02T16:58:21.509336+00:00
-快照身份：`29c2bf175ae9cb530d607a4a386ec6124f64630a1dbe0c968215b60cd444cd7d`
+导出时间（UTC）：2026-12-02T17:18:29.264632+00:00
+快照身份：`ce5819c1de062216c14efbc9592e281da5ef5bd5cde0c6d96837d510ae0bac92`
 
 这是本地已保存文件的公开讨论副本。来源与公开文件 SHA-256、脱敏计数、未公开引用见 [SYNC_MANIFEST.json](SYNC_MANIFEST.json)。
 机器字段已机械脱敏；保留原研究身份、冻结边界、预算、证据状态和历史。它不替代本地权威记录，不授予执行/恢复/改协议权限。
