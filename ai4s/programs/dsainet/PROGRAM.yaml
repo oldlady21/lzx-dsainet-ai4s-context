@@ -31,7 +31,7 @@
     "max_rounds": 3,
     "minimum_positive_subjects": 5,
     "monitor": "blocking",
-    "night_budget_hours": 10,
+    "night_budget_hours": 24,
     "queue_time_policy": "exclude_resource_wait"
   },
   "executors": {
@@ -119,7 +119,7 @@
   ],
   "program_id": "dsainet",
   "prompt_governance": {
-    "expected_active_chain_id": "dsainet-transaction-v4.2",
+    "expected_active_chain_id": "dsainet-transaction-v4.3",
     "index": "ai4s/PROMPT_INDEX.yaml",
     "mismatch_policy": "BLOCK"
   },
