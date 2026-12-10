@@ -1,0 +1,5390 @@
+{
+  "analysis_input_sha256": "d43a5065985f0c17451d7c831491facc07a88f99c8f90964e1a62c22ca2db192",
+  "decision": {
+    "decision": "NO_SIGNAL",
+    "disposition": "NO_SIGNAL",
+    "round_id": "dsainet-tokenizer-pair-differential-r1"
+  },
+  "recorded_at": "2026-12-09T13:54:28.927280+00:00",
+  "round_result": {
+    "executor_id": "lab10",
+    "harm_floor_delta": -5,
+    "intake_verified": true,
+    "interpretation_boundary": "Nine exposed development subjects under the frozen 5/2/1/1 role matrix; this screen does not constitute independent confirmation.",
+    "metric_unit": "accuracy_pp",
+    "minimum_mean_delta_pp": 0.5,
+    "minimum_positive_subjects": 0,
+    "research_stage": "TOKENIZER_PAIR_DIFFERENTIAL_MULTISUBJECT_SCREEN",
+    "round_id": "dsainet-tokenizer-pair-differential-r1",
+    "run_id": "2026-12-09_dsainet_tokenizer_pair_differential_r1-full-w1",
+    "screen_analysis": {
+      "barrier": {
+        "fit_count": 54,
+        "schema": "ai4s-dsainet-fit-barrier-v1",
+        "sha256": "1f9b1a2c5bb85893c8b4dcaef2ee6e5ec68884a69a67f1b3efd01e1d455819ca"
+      },
+      "candidate": "dsainet-tokenizer-pair-differential-r1",
+      "gates": {
+        "disposition": "NO_SIGNAL",
+        "gates": {
+          "b0_capability_pass": true,
+          "baseline_min_seed_acc_percent_exclusive": 25.0,
+          "each_seed_delta_positive": true,
+          "each_seed_direction_pass": false,
+          "harm_threshold_pp": 5.0,
+          "individual_risk_pass": false,
+          "max_people_at_or_beyond_harm_threshold": 1,
+          "max_people_at_or_beyond_severe_threshold": 0,
+          "mean_accuracy_pass": false,
+          "mean_p_minus_b0_acc_pp": 1.0,
+          "mean_p_minus_c_h_acc_pp": 0.5,
+          "raw_nll": "report_only",
+          "screen_pass": false,
+          "severe_harm_threshold_pp": 10.0
+        },
+        "individual_risk": {
+          "B0": {
+            "mean_delta_pp_without_person": {
+              "A01": -0.09765625,
+              "A02": -0.8029513888888888,
+              "A03": -0.68359375,
+              "A04": 0.8680555555555556,
+              "A05": -0.2712673611111111,
+              "A06": -0.29296875,
+              "A07": -1.0199652777777777,
+              "A08": -1.0091145833333333,
+              "A09": -0.7703993055555556
+            },
+            "net_correct_count": [
+              -38,
+              27,
+              16,
+              -127,
+              -22,
+              -20,
+              47,
+              46,
+              24
+            ],
+            "people_drop_at_least_10pp": 1,
+            "people_drop_at_least_5pp": 1,
+            "person_delta_pp": [
+              -3.298611111111111,
+              2.34375,
+              1.3888888888888888,
+              -11.024305555555555,
+              -1.9097222222222223,
+              -1.7361111111111112,
+              4.079861111111111,
+              3.9930555555555554,
+              2.0833333333333335
+            ]
+          },
+          "C_H": {
+            "mean_delta_pp_without_person": {
+              "A01": 1.1610243055555556,
+              "A02": 1.1176215277777777,
+              "A03": 1.5950520833333333,
+              "A04": 3.4613715277777777,
+              "A05": 1.8229166666666667,
+              "A06": 2.24609375,
+              "A07": 1.2912326388888888,
+              "A08": 0.8463541666666666,
+              "A09": 1.5625
+            },
+            "net_correct_count": [
+              67,
+              71,
+              27,
+              -145,
+              6,
+              -33,
+              55,
+              96,
+              30
+            ],
+            "people_drop_at_least_10pp": 1,
+            "people_drop_at_least_5pp": 1,
+            "person_delta_pp": [
+              5.815972222222222,
+              6.163194444444445,
+              2.34375,
+              -12.586805555555555,
+              0.5208333333333334,
+              -2.8645833333333335,
+              4.774305555555555,
+              8.333333333333334,
+              2.6041666666666665
+            ]
+          }
+        },
+        "overall": {
+          "c_h_minus_b0_acc_pp": -2.1315586419753085,
+          "c_h_minus_b0_raw_nll": 0.011308096807179258,
+          "mean_acc_percent": {
+            "B0": 52.32445987654321,
+            "C_H": 50.1929012345679,
+            "P": 51.87114197530864
+          },
+          "mean_raw_nll": {
+            "B0": 1.489126321214832,
+            "C_H": 1.5004344180220113,
+            "P": 1.455089462727257
+          },
+          "p_minus_b0_acc_pp": -0.4533179012345679,
+          "p_minus_b0_raw_nll": -0.03403685848757506,
+          "p_minus_c_h_acc_pp": 1.6782407407407407,
+          "p_minus_c_h_raw_nll": -0.04534495529475449
+        },
+        "per_seed": {
+          "0": {
+            "c_h_minus_b0_acc_pp": -2.8935185185185186,
+            "mean_acc_percent": {
+              "B0": 51.92901234567901,
+              "C_H": 49.035493827160494,
+              "P": 52.951388888888886
+            },
+            "mean_raw_nll": {
+              "B0": 1.5169101140311292,
+              "C_H": 1.539343873289439,
+              "P": 1.4234040196888198
+            },
+            "p_minus_b0_acc_pp": 1.0223765432098766,
+            "p_minus_c_h_acc_pp": 3.915895061728395
+          },
+          "1": {
+            "c_h_minus_b0_acc_pp": -1.3695987654320987,
+            "mean_acc_percent": {
+              "B0": 52.719907407407405,
+              "C_H": 51.35030864197531,
+              "P": 50.79089506172839
+            },
+            "mean_raw_nll": {
+              "B0": 1.4613425283985346,
+              "C_H": 1.4615249627545839,
+              "P": 1.4867749057656938
+            },
+            "p_minus_b0_acc_pp": -1.9290123456790123,
+            "p_minus_c_h_acc_pp": -0.5594135802469136
+          }
+        }
+      },
+      "intake": {
+        "analysis_receipt_sha256": "85972cb904f7484bfe3d2100e744f51cc97368eb8211c26732db21bdbc0e706a",
+        "artifact_manifest_sha256": "b169753aebf0c21c03c7e4a87a0ed18b8074cf545e5e522897efa7e0241572dd",
+        "contract_sha256": "f0501bec74d06a8009a243977092525731f496f03e0c7c294462afef7956c2e5",
+        "full_payload_local": false,
+        "intake_scope": "analysis_v1",
+        "run_id": "2026-12-09_dsainet_tokenizer_pair_differential_r1-full-w1",
+        "transaction_id": "2026-12-09_dsainet_tokenizer_pair_differential_r1-tx",
+        "transfer_bytes": 5063355,
+        "verified": true
+      },
+      "run_id": "2026-12-09_dsainet_tokenizer_pair_differential_r1-full-w1",
+      "schema": "dsainet-serial-screen-v42-analysis-v1",
+      "task_counts": {
+        "audit": 54,
+        "fit": 54
+      },
+      "units": {
+        "context_0_seed_0_A03": {
+          "fit_task_ids": {
+            "B0": "B0_s0_t0",
+            "C_H": "C_H_s0_t0",
+            "P": "P_s0_t0"
+          },
+          "person_index": 2,
+          "sessions": {
+            "E": {
+              "class_counts": [
+                72,
+                72,
+                72,
+                72
+              ],
+              "metrics": {
+                "B0": {
+                  "acc": 0.6770833333333334,
+                  "confusion": [
+                    [
+                      27,
+                      19,
+                      18,
+                      8
+                    ],
+                    [
+                      2,
+                      52,
+                      3,
+                      15
+                    ],
+                    [
+                      1,
+                      11,
+                      56,
+                      4
+                    ],
+                    [
+                      3,
+                      3,
+                      6,
+                      60
+                    ]
+                  ],
+                  "correct_count": 195,
+                  "raw_nll": 0.796270097541546
+                },
+                "C_H": {
+                  "acc": 0.7118055555555556,
+                  "confusion": [
+                    [
+                      59,
+                      1,
+                      9,
+                      3
+                    ],
+                    [
+                      16,
+                      32,
+                      8,
+                      16
+                    ],
+                    [
+                      3,
+                      3,
+                      66,
+                      0
+                    ],
+                    [
+                      2,
+                      2,
+                      20,
+                      48
+                    ]
+                  ],
+                  "correct_count": 205,
+                  "raw_nll": 0.733709361036281
+                },
+                "P": {
+                  "acc": 0.7465277777777778,
+                  "confusion": [
+                    [
+                      55,
+                      2,
+                      10,
+                      5
+                    ],
+                    [
+                      12,
+                      41,
+                      12,
+                      7
+                    ],
+                    [
+                      2,
+                      3,
+                      67,
+                      0
+                    ],
+                    [
+                      1,
+                      3,
+                      16,
+                      52
+                    ]
+                  ],
+                  "correct_count": 215,
+                  "raw_nll": 0.714624619080083
+                }
+              },
+              "p_changes_vs_reference": {
+                "B0": {
+                  "corrected_by_class": [
+                    29,
+                    5,
+                    11,
+                    1
+                  ],
+                  "regressed_by_class": [
+                    1,
+                    16,
+                    0,
+                    9
+                  ]
+                },
+                "C_H": {
+                  "corrected_by_class": [
+                    4,
+                    13,
+                    2,
+                    8
+                  ],
+                  "regressed_by_class": [
+                    8,
+                    4,
+                    1,
+                    4
+                  ]
+                }
+              }
+            },
+            "T": {
+              "class_counts": [
+                72,
+                72,
+                72,
+                72
+              ],
+              "metrics": {
+                "B0": {
+                  "acc": 0.7048611111111112,
+                  "confusion": [
+                    [
+                      39,
+                      10,
+                      12,
+                      11
+                    ],
+                    [
+                      5,
+                      45,
+                      12,
+                      10
+                    ],
+                    [
+                      4,
+                      5,
+                      57,
+                      6
+                    ],
+                    [
+                      1,
+                      3,
+                      6,
+                      62
+                    ]
+                  ],
+                  "correct_count": 203,
+                  "raw_nll": 0.8092891522812329
+                },
+                "C_H": {
+                  "acc": 0.6458333333333334,
+                  "confusion": [
+                    [
+                      54,
+                      2,
+                      16,
+                      0
+                    ],
+                    [
+                      13,
+                      31,
+                      20,
+                      8
+                    ],
+                    [
+                      9,
+                      1,
+                      59,
+                      3
+                    ],
+                    [
+                      3,
+                      3,
+                      24,
+                      42
+                    ]
+                  ],
+                  "correct_count": 186,
+                  "raw_nll": 0.9568470787818651
+                },
+                "P": {
+                  "acc": 0.6666666666666666,
+                  "confusion": [
+                    [
+                      44,
+                      1,
+                      21,
+                      6
+                    ],
+                    [
+                      11,
+                      30,
+                      22,
+                      9
+                    ],
+                    [
+                      0,
+                      2,
+                      68,
+                      2
+                    ],
+                    [
+                      0,
+                      1,
+                      21,
+                      50
+                    ]
+                  ],
+                  "correct_count": 192,
+                  "raw_nll": 0.918697437810398
+                }
+              },
+              "p_changes_vs_reference": {
+                "B0": {
+                  "corrected_by_class": [
+                    14,
+                    1,
+                    12,
+                    3
+                  ],
+                  "regressed_by_class": [
+                    9,
+                    16,
+                    1,
+                    15
+                  ]
+                },
+                "C_H": {
+                  "corrected_by_class": [
+                    2,
+                    5,
+                    10,
+                    13
+                  ],
+                  "regressed_by_class": [
+                    12,
+                    6,
+                    1,
+                    5
+                  ]
+                }
+              }
+            }
+          },
+          "subject": {
+            "acc": {
+              "B0": 0.6909722222222222,
+              "C_H": 0.6788194444444444,
+              "P": 0.7065972222222222
+            },
+            "raw_nll": {
+              "B0": 0.8027796249113894,
+              "C_H": 0.8452782199090731,
+              "P": 0.8166610284452405
+            }
+          }
+        },
+        "context_0_seed_1_A03": {
+          "fit_task_ids": {
+            "B0": "B0_s1_t0",
+            "C_H": "C_H_s1_t0",
+            "P": "P_s1_t0"
+          },
+          "person_index": 2,
+          "sessions": {
+            "E": {
+              "class_counts": [
+                72,
+                72,
+                72,
+                72
+              ],
+              "metrics": {
+                "B0": {
+                  "acc": 0.7291666666666666,
+                  "confusion": [
+                    [
+                      49,
+                      0,
+                      18,
+                      5
+                    ],
+                    [
+                      3,
+                      33,
+                      29,
+                      7
+                    ],
+                    [
+                      1,
+                      1,
+                      68,
+                      2
+                    ],
+                    [
+                      0,
+                      0,
+                      12,
+                      60
+                    ]
+                  ],
+                  "correct_count": 210,
+                  "raw_nll": 0.7625869660424475
+                },
+                "C_H": {
+                  "acc": 0.6909722222222222,
+                  "confusion": [
+                    [
+                      50,
+                      0,
+                      12,
+                      10
+                    ],
+                    [
+                      14,
+                      26,
+                      18,
+                      14
+                    ],
+                    [
+                      1,
+                      1,
+                      63,
+                      7
+                    ],
+                    [
+                      0,
+                      1,
+                      11,
+                      60
+                    ]
+                  ],
+                  "correct_count": 199,
+                  "raw_nll": 0.8267120303522747
+                },
+                "P": {
+                  "acc": 0.7256944444444444,
+                  "confusion": [
+                    [
+                      35,
+                      6,
+                      16,
+                      15
+                    ],
+                    [
+                      5,
+                      54,
+                      7,
+                      6
+                    ],
+                    [
+                      0,
+                      6,
+                      63,
+                      3
+                    ],
+                    [
+                      2,
+                      1,
+                      12,
+                      57
+                    ]
+                  ],
+                  "correct_count": 209,
+                  "raw_nll": 0.7841993743649954
+                }
+              },
+              "p_changes_vs_reference": {
+                "B0": {
+                  "corrected_by_class": [
+                    4,
+                    23,
+                    0,
+                    1
+                  ],
+                  "regressed_by_class": [
+                    18,
+                    2,
+                    5,
+                    4
+                  ]
+                },
+                "C_H": {
+                  "corrected_by_class": [
+                    5,
+                    28,
+                    5,
+                    4
+                  ],
+                  "regressed_by_class": [
+                    20,
+                    0,
+                    5,
+                    7
+                  ]
+                }
+              }
+            },
+            "T": {
+              "class_counts": [
+                72,
+                72,
+                72,
+                72
+              ],
+              "metrics": {
+                "B0": {
+                  "acc": 0.6423611111111112,
+                  "confusion": [
+                    [
+                      40,
+                      3,
+                      25,
+                      4
+                    ],
+                    [
+                      4,
+                      23,
+                      32,
+                      13
+                    ],
+                    [
+                      4,
+                      1,
+                      65,
+                      2
+                    ],
+                    [
+                      1,
+                      0,
+                      14,
+                      57
+                    ]
+                  ],
+                  "correct_count": 185,
+                  "raw_nll": 0.9326620975026158
+                },
+                "C_H": {
+                  "acc": 0.6666666666666666,
+                  "confusion": [
+                    [
+                      51,
+                      0,
+                      14,
+                      7
+                    ],
+                    [
+                      18,
+                      25,
+                      14,
+                      15
+                    ],
+                    [
+                      10,
+                      0,
+                      56,
+                      6
+                    ],
+                    [
+                      3,
+                      0,
+                      9,
+                      60
+                    ]
+                  ],
+                  "correct_count": 192,
+                  "raw_nll": 0.9060032567554477
+                },
+                "P": {
+                  "acc": 0.6701388888888888,
+                  "confusion": [
+                    [
+                      32,
+                      6,
+                      20,
+                      14
+                    ],
+                    [
+                      4,
+                      42,
+                      13,
+                      13
+                    ],
+                    [
+                      1,
+                      6,
+                      61,
+                      4
+                    ],
+                    [
+                      1,
+                      2,
+                      11,
+                      58
+                    ]
+                  ],
+                  "correct_count": 193,
+                  "raw_nll": 0.8673733302864571
+                }
+              },
+              "p_changes_vs_reference": {
+                "B0": {
+                  "corrected_by_class": [
+                    5,
+                    20,
+                    4,
+                    6
+                  ],
+                  "regressed_by_class": [
+                    13,
+                    1,
+                    8,
+                    5
+                  ]
+                },
+                "C_H": {
+                  "corrected_by_class": [
+                    4,
+                    17,
+                    13,
+                    4
+                  ],
+                  "regressed_by_class": [
+                    23,
+                    0,
+                    8,
+                    6
+                  ]
+                }
+              }
+            }
+          },
+          "subject": {
+            "acc": {
+              "B0": 0.6857638888888888,
+              "C_H": 0.6788194444444444,
+              "P": 0.6979166666666666
+            },
+            "raw_nll": {
+              "B0": 0.8476245317725316,
+              "C_H": 0.8663576435538611,
+              "P": 0.8257863523257263
+            }
+          }
+        },
+        "context_1_seed_0_A04": {
+          "fit_task_ids": {
+            "B0": "B0_s0_t1",
+            "C_H": "C_H_s0_t1",
+            "P": "P_s0_t1"
+          },
+          "person_index": 3,
+          "sessions": {
+            "E": {
+              "class_counts": [
+                72,
+                72,
+                72,
+                72
+              ],
+              "metrics": {
+                "B0": {
+                  "acc": 0.3993055555555556,
+                  "confusion": [
+                    [
+                      9,
+                      17,
+                      44,
+                      2
+                    ],
+                    [
+                      2,
+                      26,
+                      44,
+                      0
+                    ],
+                    [
+                      1,
+                      5,
+                      64,
+                      2
+                    ],
+                    [
+                      6,
+                      18,
+                      32,
+                      16
+                    ]
+                  ],
+                  "correct_count": 115,
+                  "raw_nll": 1.9624164548465903
+                },
+                "C_H": {
+                  "acc": 0.4513888888888889,
+                  "confusion": [
+                    [
+                      25,
+                      3,
+                      43,
+                      1
+                    ],
+                    [
+                      6,
+                      18,
+                      46,
+                      2
+                    ],
+                    [
+                      3,
+                      2,
+                      65,
+                      2
+                    ],
+                    [
+                      11,
+                      7,
+                      32,
+                      22
+                    ]
+                  ],
+                  "correct_count": 130,
+                  "raw_nll": 1.5911379947781745
+                },
+                "P": {
+                  "acc": 0.4236111111111111,
+                  "confusion": [
+                    [
+                      18,
+                      6,
+                      46,
+                      2
+                    ],
+                    [
+                      3,
+                      27,
+                      41,
+                      1
+                    ],
+                    [
+                      4,
+                      5,
+                      62,
+                      1
+                    ],
+                    [
+                      8,
+                      17,
+                      32,
+                      15
+                    ]
+                  ],
+                  "correct_count": 122,
+                  "raw_nll": 1.5016708997385007
+                }
+              },
+              "p_changes_vs_reference": {
+                "B0": {
+                  "corrected_by_class": [
+                    10,
+                    8,
+                    2,
+                    6
+                  ],
+                  "regressed_by_class": [
+                    1,
+                    7,
+                    4,
+                    7
+                  ]
+                },
+                "C_H": {
+                  "corrected_by_class": [
+                    2,
+                    12,
+                    3,
+                    5
+                  ],
+                  "regressed_by_class": [
+                    9,
+                    3,
+                    6,
+                    12
+                  ]
+                }
+              }
+            },
+            "T": {
+              "class_counts": [
+                72,
+                72,
+                72,
+                72
+              ],
+              "metrics": {
+                "B0": {
+                  "acc": 0.4513888888888889,
+                  "confusion": [
+                    [
+                      16,
+                      18,
+                      30,
+                      8
+                    ],
+                    [
+                      1,
+                      37,
+                      31,
+                      3
+                    ],
+                    [
+                      1,
+                      7,
+                      64,
+                      0
+                    ],
+                    [
+                      0,
+                      26,
+                      33,
+                      13
+                    ]
+                  ],
+                  "correct_count": 130,
+                  "raw_nll": 2.1117725407123147
+                },
+                "C_H": {
+                  "acc": 0.4479166666666667,
+                  "confusion": [
+                    [
+                      27,
+                      6,
+                      36,
+                      3
+                    ],
+                    [
+                      1,
+                      21,
+                      45,
+                      5
+                    ],
+                    [
+                      4,
+                      3,
+                      62,
+                      3
+                    ],
+                    [
+                      3,
+                      14,
+                      36,
+                      19
+                    ]
+                  ],
+                  "correct_count": 129,
+                  "raw_nll": 1.725704911532418
+                },
+                "P": {
+                  "acc": 0.3993055555555556,
+                  "confusion": [
+                    [
+                      13,
+                      16,
+                      40,
+                      3
+                    ],
+                    [
+                      1,
+                      25,
+                      45,
+                      1
+                    ],
+                    [
+                      3,
+                      5,
+                      62,
+                      2
+                    ],
+                    [
+                      3,
+                      21,
+                      33,
+                      15
+                    ]
+                  ],
+                  "correct_count": 115,
+                  "raw_nll": 1.6995582587166527
+                }
+              },
+              "p_changes_vs_reference": {
+                "B0": {
+                  "corrected_by_class": [
+                    2,
+                    0,
+                    1,
+                    5
+                  ],
+                  "regressed_by_class": [
+                    5,
+                    12,
+                    3,
+                    3
+                  ]
+                },
+                "C_H": {
+                  "corrected_by_class": [
+                    0,
+                    7,
+                    1,
+                    2
+                  ],
+                  "regressed_by_class": [
+                    14,
+                    3,
+                    1,
+                    6
+                  ]
+                }
+              }
+            }
+          },
+          "subject": {
+            "acc": {
+              "B0": 0.4253472222222222,
+              "C_H": 0.4496527777777778,
+              "P": 0.4114583333333333
+            },
+            "raw_nll": {
+              "B0": 2.0370944977794525,
+              "C_H": 1.658421453155296,
+              "P": 1.6006145792275768
+            }
+          }
+        },
+        "context_1_seed_1_A04": {
+          "fit_task_ids": {
+            "B0": "B0_s1_t1",
+            "C_H": "C_H_s1_t1",
+            "P": "P_s1_t1"
+          },
+          "person_index": 3,
+          "sessions": {
+            "E": {
+              "class_counts": [
+                72,
+                72,
+                72,
+                72
+              ],
+              "metrics": {
+                "B0": {
+                  "acc": 0.4583333333333333,
+                  "confusion": [
+                    [
+                      17,
+                      33,
+                      19,
+                      3
+                    ],
+                    [
+                      2,
+                      54,
+                      15,
+                      1
+                    ],
+                    [
+                      3,
+                      19,
+                      44,
+                      6
+                    ],
+                    [
+                      6,
+                      32,
+                      17,
+                      17
+                    ]
+                  ],
+                  "correct_count": 132,
+                  "raw_nll": 1.460448994057676
+                },
+                "C_H": {
+                  "acc": 0.4861111111111111,
+                  "confusion": [
+                    [
+                      29,
+                      6,
+                      29,
+                      8
+                    ],
+                    [
+                      8,
+                      30,
+                      29,
+                      5
+                    ],
+                    [
+                      6,
+                      8,
+                      52,
+                      6
+                    ],
+                    [
+                      8,
+                      17,
+                      18,
+                      29
+                    ]
+                  ],
+                  "correct_count": 140,
+                  "raw_nll": 1.4874384945480523
+                },
+                "P": {
+                  "acc": 0.25,
+                  "confusion": [
+                    [
+                      0,
+                      0,
+                      0,
+                      72
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      72
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      72
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      72
+                    ]
+                  ],
+                  "correct_count": 72,
+                  "raw_nll": 1.7256839425957087
+                }
+              },
+              "p_changes_vs_reference": {
+                "B0": {
+                  "corrected_by_class": [
+                    0,
+                    0,
+                    0,
+                    55
+                  ],
+                  "regressed_by_class": [
+                    17,
+                    54,
+                    44,
+                    0
+                  ]
+                },
+                "C_H": {
+                  "corrected_by_class": [
+                    0,
+                    0,
+                    0,
+                    43
+                  ],
+                  "regressed_by_class": [
+                    29,
+                    30,
+                    52,
+                    0
+                  ]
+                }
+              }
+            },
+            "T": {
+              "class_counts": [
+                72,
+                72,
+                72,
+                72
+              ],
+              "metrics": {
+                "B0": {
+                  "acc": 0.4548611111111111,
+                  "confusion": [
+                    [
+                      13,
+                      28,
+                      24,
+                      7
+                    ],
+                    [
+                      1,
+                      53,
+                      15,
+                      3
+                    ],
+                    [
+                      3,
+                      19,
+                      48,
+                      2
+                    ],
+                    [
+                      1,
+                      37,
+                      17,
+                      17
+                    ]
+                  ],
+                  "correct_count": 131,
+                  "raw_nll": 1.788452596582153
+                },
+                "C_H": {
+                  "acc": 0.4409722222222222,
+                  "confusion": [
+                    [
+                      22,
+                      14,
+                      24,
+                      12
+                    ],
+                    [
+                      5,
+                      22,
+                      28,
+                      17
+                    ],
+                    [
+                      4,
+                      8,
+                      56,
+                      4
+                    ],
+                    [
+                      3,
+                      24,
+                      18,
+                      27
+                    ]
+                  ],
+                  "correct_count": 127,
+                  "raw_nll": 1.6143111567502948
+                },
+                "P": {
+                  "acc": 0.25,
+                  "confusion": [
+                    [
+                      0,
+                      0,
+                      0,
+                      72
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      72
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      72
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      72
+                    ]
+                  ],
+                  "correct_count": 72,
+                  "raw_nll": 1.7259716753216163
+                }
+              },
+              "p_changes_vs_reference": {
+                "B0": {
+                  "corrected_by_class": [
+                    0,
+                    0,
+                    0,
+                    55
+                  ],
+                  "regressed_by_class": [
+                    13,
+                    53,
+                    48,
+                    0
+                  ]
+                },
+                "C_H": {
+                  "corrected_by_class": [
+                    0,
+                    0,
+                    0,
+                    45
+                  ],
+                  "regressed_by_class": [
+                    22,
+                    22,
+                    56,
+                    0
+                  ]
+                }
+              }
+            }
+          },
+          "subject": {
+            "acc": {
+              "B0": 0.4565972222222222,
+              "C_H": 0.4635416666666667,
+              "P": 0.25
+            },
+            "raw_nll": {
+              "B0": 1.6244507953199143,
+              "C_H": 1.5508748256491736,
+              "P": 1.7258278089586625
+            }
+          }
+        },
+        "context_2_seed_0_A05": {
+          "fit_task_ids": {
+            "B0": "B0_s0_t2",
+            "C_H": "C_H_s0_t2",
+            "P": "P_s0_t2"
+          },
+          "person_index": 4,
+          "sessions": {
+            "E": {
+              "class_counts": [
+                72,
+                72,
+                72,
+                72
+              ],
+              "metrics": {
+                "B0": {
+                  "acc": 0.46875,
+                  "confusion": [
+                    [
+                      70,
+                      2,
+                      0,
+                      0
+                    ],
+                    [
+                      18,
+                      52,
+                      1,
+                      1
+                    ],
+                    [
+                      43,
+                      16,
+                      13,
+                      0
+                    ],
+                    [
+                      46,
+                      26,
+                      0,
+                      0
+                    ]
+                  ],
+                  "correct_count": 135,
+                  "raw_nll": 1.8684282135857495
+                },
+                "C_H": {
+                  "acc": 0.40625,
+                  "confusion": [
+                    [
+                      56,
+                      15,
+                      0,
+                      1
+                    ],
+                    [
+                      12,
+                      59,
+                      1,
+                      0
+                    ],
+                    [
+                      45,
+                      25,
+                      2,
+                      0
+                    ],
+                    [
+                      35,
+                      37,
+                      0,
+                      0
+                    ]
+                  ],
+                  "correct_count": 117,
+                  "raw_nll": 1.6750749918612124
+                },
+                "P": {
+                  "acc": 0.4479166666666667,
+                  "confusion": [
+                    [
+                      53,
+                      18,
+                      0,
+                      1
+                    ],
+                    [
+                      2,
+                      69,
+                      1,
+                      0
+                    ],
+                    [
+                      22,
+                      44,
+                      5,
+                      1
+                    ],
+                    [
+                      11,
+                      59,
+                      0,
+                      2
+                    ]
+                  ],
+                  "correct_count": 129,
+                  "raw_nll": 1.603553741526504
+                }
+              },
+              "p_changes_vs_reference": {
+                "B0": {
+                  "corrected_by_class": [
+                    0,
+                    17,
+                    0,
+                    2
+                  ],
+                  "regressed_by_class": [
+                    17,
+                    0,
+                    8,
+                    0
+                  ]
+                },
+                "C_H": {
+                  "corrected_by_class": [
+                    8,
+                    10,
+                    5,
+                    2
+                  ],
+                  "regressed_by_class": [
+                    11,
+                    0,
+                    2,
+                    0
+                  ]
+                }
+              }
+            },
+            "T": {
+              "class_counts": [
+                72,
+                72,
+                72,
+                72
+              ],
+              "metrics": {
+                "B0": {
+                  "acc": 0.4583333333333333,
+                  "confusion": [
+                    [
+                      68,
+                      2,
+                      2,
+                      0
+                    ],
+                    [
+                      20,
+                      50,
+                      1,
+                      1
+                    ],
+                    [
+                      53,
+                      6,
+                      13,
+                      0
+                    ],
+                    [
+                      55,
+                      15,
+                      1,
+                      1
+                    ]
+                  ],
+                  "correct_count": 132,
+                  "raw_nll": 1.8524839096312944
+                },
+                "C_H": {
+                  "acc": 0.4201388888888889,
+                  "confusion": [
+                    [
+                      60,
+                      11,
+                      1,
+                      0
+                    ],
+                    [
+                      16,
+                      55,
+                      1,
+                      0
+                    ],
+                    [
+                      45,
+                      21,
+                      6,
+                      0
+                    ],
+                    [
+                      31,
+                      40,
+                      1,
+                      0
+                    ]
+                  ],
+                  "correct_count": 121,
+                  "raw_nll": 1.663190508518687
+                },
+                "P": {
+                  "acc": 0.4618055555555556,
+                  "confusion": [
+                    [
+                      54,
+                      16,
+                      1,
+                      1
+                    ],
+                    [
+                      4,
+                      66,
+                      2,
+                      0
+                    ],
+                    [
+                      20,
+                      43,
+                      9,
+                      0
+                    ],
+                    [
+                      11,
+                      56,
+                      1,
+                      4
+                    ]
+                  ],
+                  "correct_count": 133,
+                  "raw_nll": 1.6237235552555724
+                }
+              },
+              "p_changes_vs_reference": {
+                "B0": {
+                  "corrected_by_class": [
+                    0,
+                    16,
+                    3,
+                    3
+                  ],
+                  "regressed_by_class": [
+                    14,
+                    0,
+                    7,
+                    0
+                  ]
+                },
+                "C_H": {
+                  "corrected_by_class": [
+                    4,
+                    13,
+                    6,
+                    4
+                  ],
+                  "regressed_by_class": [
+                    10,
+                    2,
+                    3,
+                    0
+                  ]
+                }
+              }
+            }
+          },
+          "subject": {
+            "acc": {
+              "B0": 0.4635416666666667,
+              "C_H": 0.4131944444444444,
+              "P": 0.4548611111111111
+            },
+            "raw_nll": {
+              "B0": 1.860456061608522,
+              "C_H": 1.6691327501899498,
+              "P": 1.613638648391038
+            }
+          }
+        },
+        "context_2_seed_1_A05": {
+          "fit_task_ids": {
+            "B0": "B0_s1_t2",
+            "C_H": "C_H_s1_t2",
+            "P": "P_s1_t2"
+          },
+          "person_index": 4,
+          "sessions": {
+            "E": {
+              "class_counts": [
+                72,
+                72,
+                72,
+                72
+              ],
+              "metrics": {
+                "B0": {
+                  "acc": 0.4791666666666667,
+                  "confusion": [
+                    [
+                      63,
+                      9,
+                      0,
+                      0
+                    ],
+                    [
+                      6,
+                      62,
+                      0,
+                      4
+                    ],
+                    [
+                      36,
+                      31,
+                      2,
+                      3
+                    ],
+                    [
+                      18,
+                      43,
+                      0,
+                      11
+                    ]
+                  ],
+                  "correct_count": 138,
+                  "raw_nll": 1.779955302221281
+                },
+                "C_H": {
+                  "acc": 0.4583333333333333,
+                  "confusion": [
+                    [
+                      60,
+                      12,
+                      0,
+                      0
+                    ],
+                    [
+                      5,
+                      67,
+                      0,
+                      0
+                    ],
+                    [
+                      39,
+                      28,
+                      5,
+                      0
+                    ],
+                    [
+                      26,
+                      46,
+                      0,
+                      0
+                    ]
+                  ],
+                  "correct_count": 132,
+                  "raw_nll": 1.7479805195442897
+                },
+                "P": {
+                  "acc": 0.4166666666666667,
+                  "confusion": [
+                    [
+                      66,
+                      5,
+                      0,
+                      1
+                    ],
+                    [
+                      22,
+                      49,
+                      0,
+                      1
+                    ],
+                    [
+                      57,
+                      14,
+                      0,
+                      1
+                    ],
+                    [
+                      38,
+                      29,
+                      0,
+                      5
+                    ]
+                  ],
+                  "correct_count": 120,
+                  "raw_nll": 2.0505505812493805
+                }
+              },
+              "p_changes_vs_reference": {
+                "B0": {
+                  "corrected_by_class": [
+                    6,
+                    4,
+                    0,
+                    2
+                  ],
+                  "regressed_by_class": [
+                    3,
+                    17,
+                    2,
+                    8
+                  ]
+                },
+                "C_H": {
+                  "corrected_by_class": [
+                    6,
+                    0,
+                    0,
+                    5
+                  ],
+                  "regressed_by_class": [
+                    0,
+                    18,
+                    5,
+                    0
+                  ]
+                }
+              }
+            },
+            "T": {
+              "class_counts": [
+                72,
+                72,
+                72,
+                72
+              ],
+              "metrics": {
+                "B0": {
+                  "acc": 0.4652777777777778,
+                  "confusion": [
+                    [
+                      60,
+                      12,
+                      0,
+                      0
+                    ],
+                    [
+                      4,
+                      67,
+                      0,
+                      1
+                    ],
+                    [
+                      37,
+                      31,
+                      4,
+                      0
+                    ],
+                    [
+                      24,
+                      45,
+                      0,
+                      3
+                    ]
+                  ],
+                  "correct_count": 134,
+                  "raw_nll": 1.785077559410387
+                },
+                "C_H": {
+                  "acc": 0.4895833333333333,
+                  "confusion": [
+                    [
+                      65,
+                      7,
+                      0,
+                      0
+                    ],
+                    [
+                      5,
+                      67,
+                      0,
+                      0
+                    ],
+                    [
+                      39,
+                      25,
+                      8,
+                      0
+                    ],
+                    [
+                      22,
+                      49,
+                      0,
+                      1
+                    ]
+                  ],
+                  "correct_count": 141,
+                  "raw_nll": 1.7303129908962862
+                },
+                "P": {
+                  "acc": 0.46875,
+                  "confusion": [
+                    [
+                      64,
+                      7,
+                      0,
+                      1
+                    ],
+                    [
+                      9,
+                      63,
+                      0,
+                      0
+                    ],
+                    [
+                      51,
+                      18,
+                      3,
+                      0
+                    ],
+                    [
+                      31,
+                      36,
+                      0,
+                      5
+                    ]
+                  ],
+                  "correct_count": 135,
+                  "raw_nll": 1.873455973166961
+                }
+              },
+              "p_changes_vs_reference": {
+                "B0": {
+                  "corrected_by_class": [
+                    7,
+                    3,
+                    2,
+                    3
+                  ],
+                  "regressed_by_class": [
+                    3,
+                    7,
+                    3,
+                    1
+                  ]
+                },
+                "C_H": {
+                  "corrected_by_class": [
+                    2,
+                    1,
+                    1,
+                    5
+                  ],
+                  "regressed_by_class": [
+                    3,
+                    5,
+                    6,
+                    1
+                  ]
+                }
+              }
+            }
+          },
+          "subject": {
+            "acc": {
+              "B0": 0.4722222222222222,
+              "C_H": 0.4739583333333333,
+              "P": 0.4427083333333333
+            },
+            "raw_nll": {
+              "B0": 1.7825164308158339,
+              "C_H": 1.739146755220288,
+              "P": 1.9620032772081708
+            }
+          }
+        },
+        "context_3_seed_0_A06": {
+          "fit_task_ids": {
+            "B0": "B0_s0_t3",
+            "C_H": "C_H_s0_t3",
+            "P": "P_s0_t3"
+          },
+          "person_index": 5,
+          "sessions": {
+            "E": {
+              "class_counts": [
+                72,
+                72,
+                72,
+                72
+              ],
+              "metrics": {
+                "B0": {
+                  "acc": 0.4409722222222222,
+                  "confusion": [
+                    [
+                      2,
+                      6,
+                      28,
+                      36
+                    ],
+                    [
+                      3,
+                      13,
+                      24,
+                      32
+                    ],
+                    [
+                      0,
+                      1,
+                      57,
+                      14
+                    ],
+                    [
+                      1,
+                      2,
+                      14,
+                      55
+                    ]
+                  ],
+                  "correct_count": 127,
+                  "raw_nll": 2.5648202959660247
+                },
+                "C_H": {
+                  "acc": 0.4270833333333333,
+                  "confusion": [
+                    [
+                      2,
+                      18,
+                      33,
+                      19
+                    ],
+                    [
+                      2,
+                      30,
+                      24,
+                      16
+                    ],
+                    [
+                      0,
+                      5,
+                      54,
+                      13
+                    ],
+                    [
+                      0,
+                      16,
+                      19,
+                      37
+                    ]
+                  ],
+                  "correct_count": 123,
+                  "raw_nll": 2.4883976522332443
+                },
+                "P": {
+                  "acc": 0.3993055555555556,
+                  "confusion": [
+                    [
+                      2,
+                      11,
+                      28,
+                      31
+                    ],
+                    [
+                      2,
+                      17,
+                      31,
+                      22
+                    ],
+                    [
+                      0,
+                      3,
+                      49,
+                      20
+                    ],
+                    [
+                      0,
+                      11,
+                      14,
+                      47
+                    ]
+                  ],
+                  "correct_count": 115,
+                  "raw_nll": 2.6688420373253403
+                }
+              },
+              "p_changes_vs_reference": {
+                "B0": {
+                  "corrected_by_class": [
+                    1,
+                    7,
+                    3,
+                    4
+                  ],
+                  "regressed_by_class": [
+                    1,
+                    3,
+                    11,
+                    12
+                  ]
+                },
+                "C_H": {
+                  "corrected_by_class": [
+                    1,
+                    3,
+                    5,
+                    12
+                  ],
+                  "regressed_by_class": [
+                    1,
+                    16,
+                    10,
+                    2
+                  ]
+                }
+              }
+            },
+            "T": {
+              "class_counts": [
+                72,
+                72,
+                72,
+                72
+              ],
+              "metrics": {
+                "B0": {
+                  "acc": 0.4444444444444444,
+                  "confusion": [
+                    [
+                      4,
+                      3,
+                      24,
+                      41
+                    ],
+                    [
+                      0,
+                      6,
+                      36,
+                      30
+                    ],
+                    [
+                      0,
+                      0,
+                      61,
+                      11
+                    ],
+                    [
+                      1,
+                      4,
+                      10,
+                      57
+                    ]
+                  ],
+                  "correct_count": 128,
+                  "raw_nll": 2.682257142630953
+                },
+                "C_H": {
+                  "acc": 0.4375,
+                  "confusion": [
+                    [
+                      2,
+                      13,
+                      32,
+                      25
+                    ],
+                    [
+                      0,
+                      16,
+                      34,
+                      22
+                    ],
+                    [
+                      0,
+                      3,
+                      60,
+                      9
+                    ],
+                    [
+                      1,
+                      8,
+                      15,
+                      48
+                    ]
+                  ],
+                  "correct_count": 126,
+                  "raw_nll": 2.7811433701474817
+                },
+                "P": {
+                  "acc": 0.4305555555555556,
+                  "confusion": [
+                    [
+                      2,
+                      8,
+                      33,
+                      29
+                    ],
+                    [
+                      0,
+                      12,
+                      29,
+                      31
+                    ],
+                    [
+                      0,
+                      2,
+                      59,
+                      11
+                    ],
+                    [
+                      0,
+                      7,
+                      14,
+                      51
+                    ]
+                  ],
+                  "correct_count": 124,
+                  "raw_nll": 2.753413053298588
+                }
+              },
+              "p_changes_vs_reference": {
+                "B0": {
+                  "corrected_by_class": [
+                    0,
+                    7,
+                    3,
+                    7
+                  ],
+                  "regressed_by_class": [
+                    2,
+                    1,
+                    5,
+                    13
+                  ]
+                },
+                "C_H": {
+                  "corrected_by_class": [
+                    0,
+                    2,
+                    4,
+                    9
+                  ],
+                  "regressed_by_class": [
+                    0,
+                    6,
+                    5,
+                    6
+                  ]
+                }
+              }
+            }
+          },
+          "subject": {
+            "acc": {
+              "B0": 0.4427083333333333,
+              "C_H": 0.4322916666666667,
+              "P": 0.4149305555555556
+            },
+            "raw_nll": {
+              "B0": 2.623538719298489,
+              "C_H": 2.634770511190363,
+              "P": 2.711127545311964
+            }
+          }
+        },
+        "context_3_seed_1_A06": {
+          "fit_task_ids": {
+            "B0": "B0_s1_t3",
+            "C_H": "C_H_s1_t3",
+            "P": "P_s1_t3"
+          },
+          "person_index": 5,
+          "sessions": {
+            "E": {
+              "class_counts": [
+                72,
+                72,
+                72,
+                72
+              ],
+              "metrics": {
+                "B0": {
+                  "acc": 0.3854166666666667,
+                  "confusion": [
+                    [
+                      6,
+                      6,
+                      30,
+                      30
+                    ],
+                    [
+                      3,
+                      12,
+                      33,
+                      24
+                    ],
+                    [
+                      1,
+                      2,
+                      42,
+                      27
+                    ],
+                    [
+                      1,
+                      1,
+                      19,
+                      51
+                    ]
+                  ],
+                  "correct_count": 111,
+                  "raw_nll": 2.64589150640801
+                },
+                "C_H": {
+                  "acc": 0.4027777777777778,
+                  "confusion": [
+                    [
+                      7,
+                      3,
+                      40,
+                      22
+                    ],
+                    [
+                      2,
+                      10,
+                      37,
+                      23
+                    ],
+                    [
+                      0,
+                      1,
+                      50,
+                      21
+                    ],
+                    [
+                      2,
+                      1,
+                      20,
+                      49
+                    ]
+                  ],
+                  "correct_count": 116,
+                  "raw_nll": 2.227019636674927
+                },
+                "P": {
+                  "acc": 0.3576388888888889,
+                  "confusion": [
+                    [
+                      2,
+                      3,
+                      29,
+                      38
+                    ],
+                    [
+                      3,
+                      9,
+                      32,
+                      28
+                    ],
+                    [
+                      0,
+                      0,
+                      45,
+                      27
+                    ],
+                    [
+                      4,
+                      1,
+                      20,
+                      47
+                    ]
+                  ],
+                  "correct_count": 103,
+                  "raw_nll": 2.49229111452979
+                }
+              },
+              "p_changes_vs_reference": {
+                "B0": {
+                  "corrected_by_class": [
+                    0,
+                    4,
+                    9,
+                    3
+                  ],
+                  "regressed_by_class": [
+                    4,
+                    7,
+                    6,
+                    7
+                  ]
+                },
+                "C_H": {
+                  "corrected_by_class": [
+                    0,
+                    5,
+                    6,
+                    8
+                  ],
+                  "regressed_by_class": [
+                    5,
+                    6,
+                    11,
+                    10
+                  ]
+                }
+              }
+            },
+            "T": {
+              "class_counts": [
+                72,
+                72,
+                72,
+                72
+              ],
+              "metrics": {
+                "B0": {
+                  "acc": 0.3958333333333333,
+                  "confusion": [
+                    [
+                      4,
+                      4,
+                      27,
+                      37
+                    ],
+                    [
+                      0,
+                      6,
+                      39,
+                      27
+                    ],
+                    [
+                      0,
+                      1,
+                      50,
+                      21
+                    ],
+                    [
+                      1,
+                      1,
+                      16,
+                      54
+                    ]
+                  ],
+                  "correct_count": 114,
+                  "raw_nll": 2.7115060119002723
+                },
+                "C_H": {
+                  "acc": 0.4444444444444444,
+                  "confusion": [
+                    [
+                      4,
+                      4,
+                      41,
+                      23
+                    ],
+                    [
+                      1,
+                      5,
+                      49,
+                      17
+                    ],
+                    [
+                      0,
+                      0,
+                      64,
+                      8
+                    ],
+                    [
+                      2,
+                      1,
+                      14,
+                      55
+                    ]
+                  ],
+                  "correct_count": 128,
+                  "raw_nll": 2.4399579786806447
+                },
+                "P": {
+                  "acc": 0.4097222222222222,
+                  "confusion": [
+                    [
+                      2,
+                      4,
+                      23,
+                      43
+                    ],
+                    [
+                      0,
+                      5,
+                      38,
+                      29
+                    ],
+                    [
+                      0,
+                      0,
+                      59,
+                      13
+                    ],
+                    [
+                      1,
+                      2,
+                      17,
+                      52
+                    ]
+                  ],
+                  "correct_count": 118,
+                  "raw_nll": 2.5918661836669923
+                }
+              },
+              "p_changes_vs_reference": {
+                "B0": {
+                  "corrected_by_class": [
+                    0,
+                    1,
+                    10,
+                    5
+                  ],
+                  "regressed_by_class": [
+                    2,
+                    2,
+                    1,
+                    7
+                  ]
+                },
+                "C_H": {
+                  "corrected_by_class": [
+                    0,
+                    1,
+                    2,
+                    4
+                  ],
+                  "regressed_by_class": [
+                    2,
+                    1,
+                    7,
+                    7
+                  ]
+                }
+              }
+            }
+          },
+          "subject": {
+            "acc": {
+              "B0": 0.390625,
+              "C_H": 0.4236111111111111,
+              "P": 0.3836805555555556
+            },
+            "raw_nll": {
+              "B0": 2.678698759154141,
+              "C_H": 2.333488807677786,
+              "P": 2.542078649098391
+            }
+          }
+        },
+        "context_4_seed_0_A07": {
+          "fit_task_ids": {
+            "B0": "B0_s0_t4",
+            "C_H": "C_H_s0_t4",
+            "P": "P_s0_t4"
+          },
+          "person_index": 6,
+          "sessions": {
+            "E": {
+              "class_counts": [
+                72,
+                72,
+                72,
+                72
+              ],
+              "metrics": {
+                "B0": {
+                  "acc": 0.5416666666666666,
+                  "confusion": [
+                    [
+                      43,
+                      20,
+                      4,
+                      5
+                    ],
+                    [
+                      14,
+                      51,
+                      1,
+                      6
+                    ],
+                    [
+                      23,
+                      31,
+                      16,
+                      2
+                    ],
+                    [
+                      5,
+                      20,
+                      1,
+                      46
+                    ]
+                  ],
+                  "correct_count": 156,
+                  "raw_nll": 1.1411551308366175
+                },
+                "C_H": {
+                  "acc": 0.4618055555555556,
+                  "confusion": [
+                    [
+                      42,
+                      17,
+                      13,
+                      0
+                    ],
+                    [
+                      21,
+                      41,
+                      5,
+                      5
+                    ],
+                    [
+                      29,
+                      21,
+                      22,
+                      0
+                    ],
+                    [
+                      10,
+                      29,
+                      5,
+                      28
+                    ]
+                  ],
+                  "correct_count": 133,
+                  "raw_nll": 1.2500419280719315
+                },
+                "P": {
+                  "acc": 0.6111111111111112,
+                  "confusion": [
+                    [
+                      60,
+                      2,
+                      5,
+                      5
+                    ],
+                    [
+                      18,
+                      39,
+                      4,
+                      11
+                    ],
+                    [
+                      33,
+                      10,
+                      27,
+                      2
+                    ],
+                    [
+                      11,
+                      9,
+                      2,
+                      50
+                    ]
+                  ],
+                  "correct_count": 176,
+                  "raw_nll": 0.9396407966235216
+                }
+              },
+              "p_changes_vs_reference": {
+                "B0": {
+                  "corrected_by_class": [
+                    19,
+                    6,
+                    12,
+                    8
+                  ],
+                  "regressed_by_class": [
+                    2,
+                    18,
+                    1,
+                    4
+                  ]
+                },
+                "C_H": {
+                  "corrected_by_class": [
+                    19,
+                    10,
+                    9,
+                    23
+                  ],
+                  "regressed_by_class": [
+                    1,
+                    12,
+                    4,
+                    1
+                  ]
+                }
+              }
+            },
+            "T": {
+              "class_counts": [
+                72,
+                72,
+                72,
+                72
+              ],
+              "metrics": {
+                "B0": {
+                  "acc": 0.53125,
+                  "confusion": [
+                    [
+                      45,
+                      22,
+                      1,
+                      4
+                    ],
+                    [
+                      10,
+                      55,
+                      0,
+                      7
+                    ],
+                    [
+                      28,
+                      25,
+                      18,
+                      1
+                    ],
+                    [
+                      7,
+                      29,
+                      1,
+                      35
+                    ]
+                  ],
+                  "correct_count": 153,
+                  "raw_nll": 1.1493555522311976
+                },
+                "C_H": {
+                  "acc": 0.5208333333333334,
+                  "confusion": [
+                    [
+                      50,
+                      17,
+                      3,
+                      2
+                    ],
+                    [
+                      16,
+                      50,
+                      0,
+                      6
+                    ],
+                    [
+                      34,
+                      15,
+                      22,
+                      1
+                    ],
+                    [
+                      13,
+                      27,
+                      4,
+                      28
+                    ]
+                  ],
+                  "correct_count": 150,
+                  "raw_nll": 1.1876203783725687
+                },
+                "P": {
+                  "acc": 0.6354166666666666,
+                  "confusion": [
+                    [
+                      58,
+                      9,
+                      0,
+                      5
+                    ],
+                    [
+                      10,
+                      52,
+                      1,
+                      9
+                    ],
+                    [
+                      27,
+                      11,
+                      31,
+                      3
+                    ],
+                    [
+                      8,
+                      19,
+                      3,
+                      42
+                    ]
+                  ],
+                  "correct_count": 183,
+                  "raw_nll": 0.9078850177272311
+                }
+              },
+              "p_changes_vs_reference": {
+                "B0": {
+                  "corrected_by_class": [
+                    15,
+                    6,
+                    14,
+                    13
+                  ],
+                  "regressed_by_class": [
+                    2,
+                    9,
+                    1,
+                    6
+                  ]
+                },
+                "C_H": {
+                  "corrected_by_class": [
+                    14,
+                    8,
+                    13,
+                    16
+                  ],
+                  "regressed_by_class": [
+                    6,
+                    6,
+                    4,
+                    2
+                  ]
+                }
+              }
+            }
+          },
+          "subject": {
+            "acc": {
+              "B0": 0.5364583333333334,
+              "C_H": 0.4913194444444444,
+              "P": 0.6232638888888888
+            },
+            "raw_nll": {
+              "B0": 1.1452553415339075,
+              "C_H": 1.2188311532222502,
+              "P": 0.9237629071753763
+            }
+          }
+        },
+        "context_4_seed_1_A07": {
+          "fit_task_ids": {
+            "B0": "B0_s1_t4",
+            "C_H": "C_H_s1_t4",
+            "P": "P_s1_t4"
+          },
+          "person_index": 6,
+          "sessions": {
+            "E": {
+              "class_counts": [
+                72,
+                72,
+                72,
+                72
+              ],
+              "metrics": {
+                "B0": {
+                  "acc": 0.5486111111111112,
+                  "confusion": [
+                    [
+                      60,
+                      4,
+                      3,
+                      5
+                    ],
+                    [
+                      34,
+                      26,
+                      1,
+                      11
+                    ],
+                    [
+                      40,
+                      7,
+                      22,
+                      3
+                    ],
+                    [
+                      13,
+                      9,
+                      0,
+                      50
+                    ]
+                  ],
+                  "correct_count": 158,
+                  "raw_nll": 1.1285043984668146
+                },
+                "C_H": {
+                  "acc": 0.5868055555555556,
+                  "confusion": [
+                    [
+                      52,
+                      12,
+                      4,
+                      4
+                    ],
+                    [
+                      24,
+                      38,
+                      6,
+                      4
+                    ],
+                    [
+                      27,
+                      11,
+                      34,
+                      0
+                    ],
+                    [
+                      8,
+                      16,
+                      3,
+                      45
+                    ]
+                  ],
+                  "correct_count": 169,
+                  "raw_nll": 1.0338242431652391
+                },
+                "P": {
+                  "acc": 0.5208333333333334,
+                  "confusion": [
+                    [
+                      41,
+                      4,
+                      6,
+                      21
+                    ],
+                    [
+                      21,
+                      23,
+                      4,
+                      24
+                    ],
+                    [
+                      29,
+                      10,
+                      26,
+                      7
+                    ],
+                    [
+                      5,
+                      2,
+                      5,
+                      60
+                    ]
+                  ],
+                  "correct_count": 150,
+                  "raw_nll": 1.1768523438205716
+                }
+              },
+              "p_changes_vs_reference": {
+                "B0": {
+                  "corrected_by_class": [
+                    1,
+                    10,
+                    6,
+                    12
+                  ],
+                  "regressed_by_class": [
+                    20,
+                    13,
+                    2,
+                    2
+                  ]
+                },
+                "C_H": {
+                  "corrected_by_class": [
+                    6,
+                    1,
+                    2,
+                    16
+                  ],
+                  "regressed_by_class": [
+                    17,
+                    16,
+                    10,
+                    1
+                  ]
+                }
+              }
+            },
+            "T": {
+              "class_counts": [
+                72,
+                72,
+                72,
+                72
+              ],
+              "metrics": {
+                "B0": {
+                  "acc": 0.5138888888888888,
+                  "confusion": [
+                    [
+                      60,
+                      5,
+                      0,
+                      7
+                    ],
+                    [
+                      24,
+                      36,
+                      1,
+                      11
+                    ],
+                    [
+                      49,
+                      9,
+                      10,
+                      4
+                    ],
+                    [
+                      16,
+                      13,
+                      1,
+                      42
+                    ]
+                  ],
+                  "correct_count": 148,
+                  "raw_nll": 1.214805308135364
+                },
+                "C_H": {
+                  "acc": 0.5381944444444444,
+                  "confusion": [
+                    [
+                      48,
+                      20,
+                      2,
+                      2
+                    ],
+                    [
+                      14,
+                      52,
+                      1,
+                      5
+                    ],
+                    [
+                      33,
+                      15,
+                      23,
+                      1
+                    ],
+                    [
+                      11,
+                      28,
+                      1,
+                      32
+                    ]
+                  ],
+                  "correct_count": 155,
+                  "raw_nll": 1.111994253031205
+                },
+                "P": {
+                  "acc": 0.53125,
+                  "confusion": [
+                    [
+                      51,
+                      5,
+                      1,
+                      15
+                    ],
+                    [
+                      17,
+                      28,
+                      2,
+                      25
+                    ],
+                    [
+                      39,
+                      3,
+                      23,
+                      7
+                    ],
+                    [
+                      10,
+                      9,
+                      2,
+                      51
+                    ]
+                  ],
+                  "correct_count": 153,
+                  "raw_nll": 1.1237885138708412
+                }
+              },
+              "p_changes_vs_reference": {
+                "B0": {
+                  "corrected_by_class": [
+                    3,
+                    6,
+                    15,
+                    12
+                  ],
+                  "regressed_by_class": [
+                    12,
+                    14,
+                    2,
+                    3
+                  ]
+                },
+                "C_H": {
+                  "corrected_by_class": [
+                    15,
+                    1,
+                    5,
+                    22
+                  ],
+                  "regressed_by_class": [
+                    12,
+                    25,
+                    5,
+                    3
+                  ]
+                }
+              }
+            }
+          },
+          "subject": {
+            "acc": {
+              "B0": 0.53125,
+              "C_H": 0.5625,
+              "P": 0.5260416666666666
+            },
+            "raw_nll": {
+              "B0": 1.1716548533010893,
+              "C_H": 1.072909248098222,
+              "P": 1.1503204288457063
+            }
+          }
+        },
+        "context_5_seed_0_A08": {
+          "fit_task_ids": {
+            "B0": "B0_s0_t5",
+            "C_H": "C_H_s0_t5",
+            "P": "P_s0_t5"
+          },
+          "person_index": 7,
+          "sessions": {
+            "E": {
+              "class_counts": [
+                72,
+                72,
+                72,
+                72
+              ],
+              "metrics": {
+                "B0": {
+                  "acc": 0.5763888888888888,
+                  "confusion": [
+                    [
+                      36,
+                      6,
+                      16,
+                      14
+                    ],
+                    [
+                      1,
+                      42,
+                      7,
+                      22
+                    ],
+                    [
+                      4,
+                      14,
+                      29,
+                      25
+                    ],
+                    [
+                      2,
+                      8,
+                      3,
+                      59
+                    ]
+                  ],
+                  "correct_count": 166,
+                  "raw_nll": 1.0590670910108173
+                },
+                "C_H": {
+                  "acc": 0.5729166666666666,
+                  "confusion": [
+                    [
+                      39,
+                      7,
+                      9,
+                      17
+                    ],
+                    [
+                      0,
+                      56,
+                      3,
+                      13
+                    ],
+                    [
+                      3,
+                      30,
+                      18,
+                      21
+                    ],
+                    [
+                      3,
+                      13,
+                      4,
+                      52
+                    ]
+                  ],
+                  "correct_count": 165,
+                  "raw_nll": 1.084176490836748
+                },
+                "P": {
+                  "acc": 0.6076388888888888,
+                  "confusion": [
+                    [
+                      33,
+                      5,
+                      27,
+                      7
+                    ],
+                    [
+                      0,
+                      40,
+                      12,
+                      20
+                    ],
+                    [
+                      5,
+                      8,
+                      42,
+                      17
+                    ],
+                    [
+                      0,
+                      8,
+                      4,
+                      60
+                    ]
+                  ],
+                  "correct_count": 175,
+                  "raw_nll": 1.0269885072259264
+                }
+              },
+              "p_changes_vs_reference": {
+                "B0": {
+                  "corrected_by_class": [
+                    5,
+                    5,
+                    20,
+                    4
+                  ],
+                  "regressed_by_class": [
+                    8,
+                    7,
+                    7,
+                    3
+                  ]
+                },
+                "C_H": {
+                  "corrected_by_class": [
+                    4,
+                    1,
+                    27,
+                    10
+                  ],
+                  "regressed_by_class": [
+                    10,
+                    17,
+                    3,
+                    2
+                  ]
+                }
+              }
+            },
+            "T": {
+              "class_counts": [
+                72,
+                72,
+                72,
+                72
+              ],
+              "metrics": {
+                "B0": {
+                  "acc": 0.6354166666666666,
+                  "confusion": [
+                    [
+                      34,
+                      1,
+                      16,
+                      21
+                    ],
+                    [
+                      2,
+                      51,
+                      10,
+                      9
+                    ],
+                    [
+                      5,
+                      15,
+                      34,
+                      18
+                    ],
+                    [
+                      2,
+                      3,
+                      3,
+                      64
+                    ]
+                  ],
+                  "correct_count": 183,
+                  "raw_nll": 0.9470363489305712
+                },
+                "C_H": {
+                  "acc": 0.6076388888888888,
+                  "confusion": [
+                    [
+                      33,
+                      13,
+                      9,
+                      17
+                    ],
+                    [
+                      0,
+                      64,
+                      3,
+                      5
+                    ],
+                    [
+                      8,
+                      30,
+                      22,
+                      12
+                    ],
+                    [
+                      2,
+                      10,
+                      4,
+                      56
+                    ]
+                  ],
+                  "correct_count": 175,
+                  "raw_nll": 1.0466539438497078
+                },
+                "P": {
+                  "acc": 0.6805555555555556,
+                  "confusion": [
+                    [
+                      37,
+                      3,
+                      22,
+                      10
+                    ],
+                    [
+                      4,
+                      56,
+                      6,
+                      6
+                    ],
+                    [
+                      6,
+                      15,
+                      39,
+                      12
+                    ],
+                    [
+                      0,
+                      5,
+                      3,
+                      64
+                    ]
+                  ],
+                  "correct_count": 196,
+                  "raw_nll": 0.8441947578660052
+                }
+              },
+              "p_changes_vs_reference": {
+                "B0": {
+                  "corrected_by_class": [
+                    9,
+                    11,
+                    14,
+                    4
+                  ],
+                  "regressed_by_class": [
+                    6,
+                    6,
+                    9,
+                    4
+                  ]
+                },
+                "C_H": {
+                  "corrected_by_class": [
+                    9,
+                    3,
+                    18,
+                    10
+                  ],
+                  "regressed_by_class": [
+                    5,
+                    11,
+                    1,
+                    2
+                  ]
+                }
+              }
+            }
+          },
+          "subject": {
+            "acc": {
+              "B0": 0.6059027777777778,
+              "C_H": 0.5902777777777778,
+              "P": 0.6440972222222222
+            },
+            "raw_nll": {
+              "B0": 1.0030517199706943,
+              "C_H": 1.0654152173432279,
+              "P": 0.9355916325459658
+            }
+          }
+        },
+        "context_5_seed_1_A08": {
+          "fit_task_ids": {
+            "B0": "B0_s1_t5",
+            "C_H": "C_H_s1_t5",
+            "P": "P_s1_t5"
+          },
+          "person_index": 7,
+          "sessions": {
+            "E": {
+              "class_counts": [
+                72,
+                72,
+                72,
+                72
+              ],
+              "metrics": {
+                "B0": {
+                  "acc": 0.6284722222222222,
+                  "confusion": [
+                    [
+                      42,
+                      11,
+                      17,
+                      2
+                    ],
+                    [
+                      0,
+                      63,
+                      2,
+                      7
+                    ],
+                    [
+                      4,
+                      18,
+                      39,
+                      11
+                    ],
+                    [
+                      0,
+                      21,
+                      14,
+                      37
+                    ]
+                  ],
+                  "correct_count": 181,
+                  "raw_nll": 0.9187053599592596
+                },
+                "C_H": {
+                  "acc": 0.5729166666666666,
+                  "confusion": [
+                    [
+                      25,
+                      7,
+                      28,
+                      12
+                    ],
+                    [
+                      0,
+                      61,
+                      5,
+                      6
+                    ],
+                    [
+                      0,
+                      24,
+                      31,
+                      17
+                    ],
+                    [
+                      0,
+                      18,
+                      6,
+                      48
+                    ]
+                  ],
+                  "correct_count": 165,
+                  "raw_nll": 1.2080738523403975
+                },
+                "P": {
+                  "acc": 0.6736111111111112,
+                  "confusion": [
+                    [
+                      59,
+                      3,
+                      9,
+                      1
+                    ],
+                    [
+                      0,
+                      62,
+                      4,
+                      6
+                    ],
+                    [
+                      8,
+                      26,
+                      30,
+                      8
+                    ],
+                    [
+                      2,
+                      22,
+                      5,
+                      43
+                    ]
+                  ],
+                  "correct_count": 194,
+                  "raw_nll": 0.858079834252063
+                }
+              },
+              "p_changes_vs_reference": {
+                "B0": {
+                  "corrected_by_class": [
+                    17,
+                    3,
+                    9,
+                    10
+                  ],
+                  "regressed_by_class": [
+                    0,
+                    4,
+                    18,
+                    4
+                  ]
+                },
+                "C_H": {
+                  "corrected_by_class": [
+                    34,
+                    3,
+                    10,
+                    7
+                  ],
+                  "regressed_by_class": [
+                    0,
+                    2,
+                    11,
+                    12
+                  ]
+                }
+              }
+            },
+            "T": {
+              "class_counts": [
+                72,
+                72,
+                72,
+                72
+              ],
+              "metrics": {
+                "B0": {
+                  "acc": 0.7048611111111112,
+                  "confusion": [
+                    [
+                      52,
+                      5,
+                      9,
+                      6
+                    ],
+                    [
+                      0,
+                      66,
+                      4,
+                      2
+                    ],
+                    [
+                      6,
+                      23,
+                      35,
+                      8
+                    ],
+                    [
+                      1,
+                      13,
+                      8,
+                      50
+                    ]
+                  ],
+                  "correct_count": 203,
+                  "raw_nll": 0.791640177991469
+                },
+                "C_H": {
+                  "acc": 0.6180555555555556,
+                  "confusion": [
+                    [
+                      13,
+                      11,
+                      24,
+                      24
+                    ],
+                    [
+                      0,
+                      61,
+                      4,
+                      7
+                    ],
+                    [
+                      0,
+                      18,
+                      44,
+                      10
+                    ],
+                    [
+                      0,
+                      10,
+                      2,
+                      60
+                    ]
+                  ],
+                  "correct_count": 178,
+                  "raw_nll": 1.2462824390864118
+                },
+                "P": {
+                  "acc": 0.7430555555555556,
+                  "confusion": [
+                    [
+                      57,
+                      3,
+                      9,
+                      3
+                    ],
+                    [
+                      2,
+                      62,
+                      3,
+                      5
+                    ],
+                    [
+                      7,
+                      13,
+                      45,
+                      7
+                    ],
+                    [
+                      2,
+                      12,
+                      8,
+                      50
+                    ]
+                  ],
+                  "correct_count": 214,
+                  "raw_nll": 0.6765320805671954
+                }
+              },
+              "p_changes_vs_reference": {
+                "B0": {
+                  "corrected_by_class": [
+                    9,
+                    4,
+                    19,
+                    6
+                  ],
+                  "regressed_by_class": [
+                    4,
+                    8,
+                    9,
+                    6
+                  ]
+                },
+                "C_H": {
+                  "corrected_by_class": [
+                    44,
+                    6,
+                    11,
+                    6
+                  ],
+                  "regressed_by_class": [
+                    0,
+                    5,
+                    10,
+                    16
+                  ]
+                }
+              }
+            }
+          },
+          "subject": {
+            "acc": {
+              "B0": 0.6666666666666666,
+              "C_H": 0.5954861111111112,
+              "P": 0.7083333333333334
+            },
+            "raw_nll": {
+              "B0": 0.8551727689753643,
+              "C_H": 1.2271781457134048,
+              "P": 0.7673059574096293
+            }
+          }
+        },
+        "context_6_seed_0_A09": {
+          "fit_task_ids": {
+            "B0": "B0_s0_t6",
+            "C_H": "C_H_s0_t6",
+            "P": "P_s0_t6"
+          },
+          "person_index": 8,
+          "sessions": {
+            "E": {
+              "class_counts": [
+                72,
+                72,
+                72,
+                72
+              ],
+              "metrics": {
+                "B0": {
+                  "acc": 0.4965277777777778,
+                  "confusion": [
+                    [
+                      42,
+                      19,
+                      10,
+                      1
+                    ],
+                    [
+                      3,
+                      48,
+                      19,
+                      2
+                    ],
+                    [
+                      8,
+                      18,
+                      38,
+                      8
+                    ],
+                    [
+                      8,
+                      13,
+                      36,
+                      15
+                    ]
+                  ],
+                  "correct_count": 143,
+                  "raw_nll": 1.4917346735677002
+                },
+                "C_H": {
+                  "acc": 0.4861111111111111,
+                  "confusion": [
+                    [
+                      28,
+                      40,
+                      4,
+                      0
+                    ],
+                    [
+                      0,
+                      51,
+                      17,
+                      4
+                    ],
+                    [
+                      2,
+                      21,
+                      37,
+                      12
+                    ],
+                    [
+                      4,
+                      7,
+                      37,
+                      24
+                    ]
+                  ],
+                  "correct_count": 140,
+                  "raw_nll": 1.4661165950409722
+                },
+                "P": {
+                  "acc": 0.5138888888888888,
+                  "confusion": [
+                    [
+                      40,
+                      22,
+                      10,
+                      0
+                    ],
+                    [
+                      7,
+                      48,
+                      15,
+                      2
+                    ],
+                    [
+                      11,
+                      15,
+                      34,
+                      12
+                    ],
+                    [
+                      13,
+                      10,
+                      23,
+                      26
+                    ]
+                  ],
+                  "correct_count": 148,
+                  "raw_nll": 1.4346677512333805
+                }
+              },
+              "p_changes_vs_reference": {
+                "B0": {
+                  "corrected_by_class": [
+                    10,
+                    6,
+                    8,
+                    12
+                  ],
+                  "regressed_by_class": [
+                    12,
+                    6,
+                    12,
+                    1
+                  ]
+                },
+                "C_H": {
+                  "corrected_by_class": [
+                    16,
+                    4,
+                    8,
+                    5
+                  ],
+                  "regressed_by_class": [
+                    4,
+                    7,
+                    11,
+                    3
+                  ]
+                }
+              }
+            },
+            "T": {
+              "class_counts": [
+                72,
+                72,
+                72,
+                72
+              ],
+              "metrics": {
+                "B0": {
+                  "acc": 0.5381944444444444,
+                  "confusion": [
+                    [
+                      36,
+                      10,
+                      23,
+                      3
+                    ],
+                    [
+                      3,
+                      43,
+                      26,
+                      0
+                    ],
+                    [
+                      7,
+                      12,
+                      44,
+                      9
+                    ],
+                    [
+                      2,
+                      8,
+                      30,
+                      32
+                    ]
+                  ],
+                  "correct_count": 155,
+                  "raw_nll": 1.2870441062924831
+                },
+                "C_H": {
+                  "acc": 0.5138888888888888,
+                  "confusion": [
+                    [
+                      21,
+                      18,
+                      28,
+                      5
+                    ],
+                    [
+                      1,
+                      40,
+                      28,
+                      3
+                    ],
+                    [
+                      1,
+                      13,
+                      36,
+                      22
+                    ],
+                    [
+                      2,
+                      4,
+                      15,
+                      51
+                    ]
+                  ],
+                  "correct_count": 148,
+                  "raw_nll": 1.1522431771042558
+                },
+                "P": {
+                  "acc": 0.6319444444444444,
+                  "confusion": [
+                    [
+                      41,
+                      11,
+                      15,
+                      5
+                    ],
+                    [
+                      1,
+                      44,
+                      22,
+                      5
+                    ],
+                    [
+                      1,
+                      10,
+                      46,
+                      15
+                    ],
+                    [
+                      2,
+                      4,
+                      15,
+                      51
+                    ]
+                  ],
+                  "correct_count": 182,
+                  "raw_nll": 1.022976657666081
+                }
+              },
+              "p_changes_vs_reference": {
+                "B0": {
+                  "corrected_by_class": [
+                    11,
+                    8,
+                    10,
+                    19
+                  ],
+                  "regressed_by_class": [
+                    6,
+                    7,
+                    8,
+                    0
+                  ]
+                },
+                "C_H": {
+                  "corrected_by_class": [
+                    22,
+                    10,
+                    14,
+                    9
+                  ],
+                  "regressed_by_class": [
+                    2,
+                    6,
+                    4,
+                    9
+                  ]
+                }
+              }
+            }
+          },
+          "subject": {
+            "acc": {
+              "B0": 0.5173611111111112,
+              "C_H": 0.5,
+              "P": 0.5729166666666666
+            },
+            "raw_nll": {
+              "B0": 1.3893893899300918,
+              "C_H": 1.309179886072614,
+              "P": 1.2288222044497308
+            }
+          }
+        },
+        "context_6_seed_1_A09": {
+          "fit_task_ids": {
+            "B0": "B0_s1_t6",
+            "C_H": "C_H_s1_t6",
+            "P": "P_s1_t6"
+          },
+          "person_index": 8,
+          "sessions": {
+            "E": {
+              "class_counts": [
+                72,
+                72,
+                72,
+                72
+              ],
+              "metrics": {
+                "B0": {
+                  "acc": 0.5,
+                  "confusion": [
+                    [
+                      54,
+                      11,
+                      6,
+                      1
+                    ],
+                    [
+                      7,
+                      41,
+                      22,
+                      2
+                    ],
+                    [
+                      19,
+                      9,
+                      35,
+                      9
+                    ],
+                    [
+                      13,
+                      4,
+                      41,
+                      14
+                    ]
+                  ],
+                  "correct_count": 144,
+                  "raw_nll": 1.5983098461277387
+                },
+                "C_H": {
+                  "acc": 0.5416666666666666,
+                  "confusion": [
+                    [
+                      40,
+                      23,
+                      8,
+                      1
+                    ],
+                    [
+                      1,
+                      45,
+                      25,
+                      1
+                    ],
+                    [
+                      3,
+                      12,
+                      49,
+                      8
+                    ],
+                    [
+                      0,
+                      6,
+                      44,
+                      22
+                    ]
+                  ],
+                  "correct_count": 156,
+                  "raw_nll": 1.3275851818630677
+                },
+                "P": {
+                  "acc": 0.5069444444444444,
+                  "confusion": [
+                    [
+                      48,
+                      19,
+                      4,
+                      1
+                    ],
+                    [
+                      8,
+                      49,
+                      13,
+                      2
+                    ],
+                    [
+                      15,
+                      14,
+                      31,
+                      12
+                    ],
+                    [
+                      9,
+                      10,
+                      35,
+                      18
+                    ]
+                  ],
+                  "correct_count": 146,
+                  "raw_nll": 1.6226695773324873
+                }
+              },
+              "p_changes_vs_reference": {
+                "B0": {
+                  "corrected_by_class": [
+                    2,
+                    8,
+                    7,
+                    5
+                  ],
+                  "regressed_by_class": [
+                    8,
+                    0,
+                    11,
+                    1
+                  ]
+                },
+                "C_H": {
+                  "corrected_by_class": [
+                    12,
+                    6,
+                    4,
+                    3
+                  ],
+                  "regressed_by_class": [
+                    4,
+                    2,
+                    22,
+                    7
+                  ]
+                }
+              }
+            },
+            "T": {
+              "class_counts": [
+                72,
+                72,
+                72,
+                72
+              ],
+              "metrics": {
+                "B0": {
+                  "acc": 0.5798611111111112,
+                  "confusion": [
+                    [
+                      53,
+                      4,
+                      14,
+                      1
+                    ],
+                    [
+                      2,
+                      35,
+                      30,
+                      5
+                    ],
+                    [
+                      6,
+                      5,
+                      46,
+                      15
+                    ],
+                    [
+                      4,
+                      5,
+                      30,
+                      33
+                    ]
+                  ],
+                  "correct_count": 167,
+                  "raw_nll": 1.1007953044809495
+                },
+                "C_H": {
+                  "acc": 0.5520833333333334,
+                  "confusion": [
+                    [
+                      35,
+                      17,
+                      19,
+                      1
+                    ],
+                    [
+                      0,
+                      41,
+                      25,
+                      6
+                    ],
+                    [
+                      1,
+                      16,
+                      48,
+                      7
+                    ],
+                    [
+                      0,
+                      3,
+                      34,
+                      35
+                    ]
+                  ],
+                  "correct_count": 159,
+                  "raw_nll": 1.153010849004171
+                },
+                "P": {
+                  "acc": 0.5451388888888888,
+                  "confusion": [
+                    [
+                      39,
+                      10,
+                      17,
+                      6
+                    ],
+                    [
+                      3,
+                      50,
+                      17,
+                      2
+                    ],
+                    [
+                      8,
+                      13,
+                      36,
+                      15
+                    ],
+                    [
+                      2,
+                      11,
+                      27,
+                      32
+                    ]
+                  ],
+                  "correct_count": 157,
+                  "raw_nll": 1.269666487368086
+                }
+              },
+              "p_changes_vs_reference": {
+                "B0": {
+                  "corrected_by_class": [
+                    4,
+                    15,
+                    7,
+                    9
+                  ],
+                  "regressed_by_class": [
+                    18,
+                    0,
+                    17,
+                    10
+                  ]
+                },
+                "C_H": {
+                  "corrected_by_class": [
+                    12,
+                    12,
+                    8,
+                    12
+                  ],
+                  "regressed_by_class": [
+                    8,
+                    3,
+                    20,
+                    15
+                  ]
+                }
+              }
+            }
+          },
+          "subject": {
+            "acc": {
+              "B0": 0.5399305555555556,
+              "C_H": 0.546875,
+              "P": 0.5260416666666666
+            },
+            "raw_nll": {
+              "B0": 1.3495525753043442,
+              "C_H": 1.2402980154336194,
+              "P": 1.4461680323502866
+            }
+          }
+        },
+        "context_7_seed_0_A01": {
+          "fit_task_ids": {
+            "B0": "B0_s0_t7",
+            "C_H": "C_H_s0_t7",
+            "P": "P_s0_t7"
+          },
+          "person_index": 0,
+          "sessions": {
+            "E": {
+              "class_counts": [
+                72,
+                72,
+                72,
+                72
+              ],
+              "metrics": {
+                "B0": {
+                  "acc": 0.6875,
+                  "confusion": [
+                    [
+                      48,
+                      6,
+                      8,
+                      10
+                    ],
+                    [
+                      6,
+                      60,
+                      2,
+                      4
+                    ],
+                    [
+                      4,
+                      15,
+                      41,
+                      12
+                    ],
+                    [
+                      5,
+                      6,
+                      12,
+                      49
+                    ]
+                  ],
+                  "correct_count": 198,
+                  "raw_nll": 0.8573463732652874
+                },
+                "C_H": {
+                  "acc": 0.5,
+                  "confusion": [
+                    [
+                      23,
+                      6,
+                      14,
+                      29
+                    ],
+                    [
+                      7,
+                      37,
+                      13,
+                      15
+                    ],
+                    [
+                      5,
+                      10,
+                      24,
+                      33
+                    ],
+                    [
+                      5,
+                      0,
+                      7,
+                      60
+                    ]
+                  ],
+                  "correct_count": 144,
+                  "raw_nll": 1.173346772547655
+                },
+                "P": {
+                  "acc": 0.5555555555555556,
+                  "confusion": [
+                    [
+                      25,
+                      3,
+                      20,
+                      24
+                    ],
+                    [
+                      12,
+                      35,
+                      18,
+                      7
+                    ],
+                    [
+                      5,
+                      2,
+                      42,
+                      23
+                    ],
+                    [
+                      4,
+                      0,
+                      10,
+                      58
+                    ]
+                  ],
+                  "correct_count": 160,
+                  "raw_nll": 1.07185158607201
+                }
+              },
+              "p_changes_vs_reference": {
+                "B0": {
+                  "corrected_by_class": [
+                    3,
+                    1,
+                    10,
+                    12
+                  ],
+                  "regressed_by_class": [
+                    26,
+                    26,
+                    9,
+                    3
+                  ]
+                },
+                "C_H": {
+                  "corrected_by_class": [
+                    9,
+                    7,
+                    18,
+                    5
+                  ],
+                  "regressed_by_class": [
+                    7,
+                    9,
+                    0,
+                    7
+                  ]
+                }
+              }
+            },
+            "T": {
+              "class_counts": [
+                72,
+                72,
+                72,
+                72
+              ],
+              "metrics": {
+                "B0": {
+                  "acc": 0.6423611111111112,
+                  "confusion": [
+                    [
+                      49,
+                      11,
+                      7,
+                      5
+                    ],
+                    [
+                      18,
+                      40,
+                      3,
+                      11
+                    ],
+                    [
+                      8,
+                      5,
+                      43,
+                      16
+                    ],
+                    [
+                      5,
+                      1,
+                      13,
+                      53
+                    ]
+                  ],
+                  "correct_count": 185,
+                  "raw_nll": 0.9304850834021366
+                },
+                "C_H": {
+                  "acc": 0.4965277777777778,
+                  "confusion": [
+                    [
+                      33,
+                      2,
+                      17,
+                      20
+                    ],
+                    [
+                      15,
+                      29,
+                      14,
+                      14
+                    ],
+                    [
+                      4,
+                      4,
+                      23,
+                      41
+                    ],
+                    [
+                      7,
+                      1,
+                      6,
+                      58
+                    ]
+                  ],
+                  "correct_count": 143,
+                  "raw_nll": 1.1868140568057093
+                },
+                "P": {
+                  "acc": 0.4930555555555556,
+                  "confusion": [
+                    [
+                      27,
+                      6,
+                      24,
+                      15
+                    ],
+                    [
+                      13,
+                      25,
+                      23,
+                      11
+                    ],
+                    [
+                      6,
+                      3,
+                      36,
+                      27
+                    ],
+                    [
+                      4,
+                      0,
+                      14,
+                      54
+                    ]
+                  ],
+                  "correct_count": 142,
+                  "raw_nll": 1.1942983305424413
+                }
+              },
+              "p_changes_vs_reference": {
+                "B0": {
+                  "corrected_by_class": [
+                    3,
+                    5,
+                    6,
+                    8
+                  ],
+                  "regressed_by_class": [
+                    25,
+                    20,
+                    13,
+                    7
+                  ]
+                },
+                "C_H": {
+                  "corrected_by_class": [
+                    7,
+                    5,
+                    13,
+                    7
+                  ],
+                  "regressed_by_class": [
+                    13,
+                    9,
+                    0,
+                    11
+                  ]
+                }
+              }
+            }
+          },
+          "subject": {
+            "acc": {
+              "B0": 0.6649305555555556,
+              "C_H": 0.4982638888888889,
+              "P": 0.5243055555555556
+            },
+            "raw_nll": {
+              "B0": 0.893915728333712,
+              "C_H": 1.1800804146766821,
+              "P": 1.1330749583072257
+            }
+          }
+        },
+        "context_7_seed_1_A01": {
+          "fit_task_ids": {
+            "B0": "B0_s1_t7",
+            "C_H": "C_H_s1_t7",
+            "P": "P_s1_t7"
+          },
+          "person_index": 0,
+          "sessions": {
+            "E": {
+              "class_counts": [
+                72,
+                72,
+                72,
+                72
+              ],
+              "metrics": {
+                "B0": {
+                  "acc": 0.5486111111111112,
+                  "confusion": [
+                    [
+                      24,
+                      14,
+                      7,
+                      27
+                    ],
+                    [
+                      12,
+                      45,
+                      2,
+                      13
+                    ],
+                    [
+                      2,
+                      11,
+                      33,
+                      26
+                    ],
+                    [
+                      8,
+                      2,
+                      6,
+                      56
+                    ]
+                  ],
+                  "correct_count": 158,
+                  "raw_nll": 1.1647827758636167
+                },
+                "C_H": {
+                  "acc": 0.5659722222222222,
+                  "confusion": [
+                    [
+                      27,
+                      7,
+                      19,
+                      19
+                    ],
+                    [
+                      12,
+                      37,
+                      15,
+                      8
+                    ],
+                    [
+                      3,
+                      3,
+                      34,
+                      32
+                    ],
+                    [
+                      4,
+                      0,
+                      3,
+                      65
+                    ]
+                  ],
+                  "correct_count": 163,
+                  "raw_nll": 1.0971314328988495
+                },
+                "P": {
+                  "acc": 0.6006944444444444,
+                  "confusion": [
+                    [
+                      27,
+                      14,
+                      3,
+                      28
+                    ],
+                    [
+                      3,
+                      57,
+                      1,
+                      11
+                    ],
+                    [
+                      5,
+                      14,
+                      27,
+                      26
+                    ],
+                    [
+                      2,
+                      5,
+                      3,
+                      62
+                    ]
+                  ],
+                  "correct_count": 173,
+                  "raw_nll": 1.2031896135475408
+                }
+              },
+              "p_changes_vs_reference": {
+                "B0": {
+                  "corrected_by_class": [
+                    11,
+                    12,
+                    4,
+                    9
+                  ],
+                  "regressed_by_class": [
+                    8,
+                    0,
+                    10,
+                    3
+                  ]
+                },
+                "C_H": {
+                  "corrected_by_class": [
+                    18,
+                    24,
+                    8,
+                    5
+                  ],
+                  "regressed_by_class": [
+                    18,
+                    4,
+                    15,
+                    8
+                  ]
+                }
+              }
+            },
+            "T": {
+              "class_counts": [
+                72,
+                72,
+                72,
+                72
+              ],
+              "metrics": {
+                "B0": {
+                  "acc": 0.5659722222222222,
+                  "confusion": [
+                    [
+                      39,
+                      10,
+                      8,
+                      15
+                    ],
+                    [
+                      18,
+                      29,
+                      3,
+                      22
+                    ],
+                    [
+                      6,
+                      8,
+                      36,
+                      22
+                    ],
+                    [
+                      2,
+                      0,
+                      11,
+                      59
+                    ]
+                  ],
+                  "correct_count": 163,
+                  "raw_nll": 1.128062005257101
+                },
+                "C_H": {
+                  "acc": 0.5173611111111112,
+                  "confusion": [
+                    [
+                      26,
+                      11,
+                      21,
+                      14
+                    ],
+                    [
+                      12,
+                      35,
+                      16,
+                      9
+                    ],
+                    [
+                      6,
+                      1,
+                      28,
+                      37
+                    ],
+                    [
+                      2,
+                      0,
+                      10,
+                      60
+                    ]
+                  ],
+                  "correct_count": 149,
+                  "raw_nll": 1.1981672187132715
+                },
+                "P": {
+                  "acc": 0.6631944444444444,
+                  "confusion": [
+                    [
+                      42,
+                      14,
+                      2,
+                      14
+                    ],
+                    [
+                      6,
+                      56,
+                      0,
+                      10
+                    ],
+                    [
+                      4,
+                      14,
+                      26,
+                      28
+                    ],
+                    [
+                      1,
+                      1,
+                      3,
+                      67
+                    ]
+                  ],
+                  "correct_count": 191,
+                  "raw_nll": 1.0735979913101918
+                }
+              },
+              "p_changes_vs_reference": {
+                "B0": {
+                  "corrected_by_class": [
+                    9,
+                    28,
+                    3,
+                    8
+                  ],
+                  "regressed_by_class": [
+                    6,
+                    1,
+                    13,
+                    0
+                  ]
+                },
+                "C_H": {
+                  "corrected_by_class": [
+                    23,
+                    28,
+                    10,
+                    9
+                  ],
+                  "regressed_by_class": [
+                    7,
+                    7,
+                    12,
+                    2
+                  ]
+                }
+              }
+            }
+          },
+          "subject": {
+            "acc": {
+              "B0": 0.5572916666666666,
+              "C_H": 0.5416666666666666,
+              "P": 0.6319444444444444
+            },
+            "raw_nll": {
+              "B0": 1.146422390560359,
+              "C_H": 1.1476493258060605,
+              "P": 1.1383938024288662
+            }
+          }
+        },
+        "context_8_seed_0_A02": {
+          "fit_task_ids": {
+            "B0": "B0_s0_t8",
+            "C_H": "C_H_s0_t8",
+            "P": "P_s0_t8"
+          },
+          "person_index": 1,
+          "sessions": {
+            "E": {
+              "class_counts": [
+                72,
+                72,
+                72,
+                72
+              ],
+              "metrics": {
+                "B0": {
+                  "acc": 0.3333333333333333,
+                  "confusion": [
+                    [
+                      42,
+                      26,
+                      3,
+                      1
+                    ],
+                    [
+                      32,
+                      37,
+                      3,
+                      0
+                    ],
+                    [
+                      35,
+                      19,
+                      17,
+                      1
+                    ],
+                    [
+                      48,
+                      20,
+                      4,
+                      0
+                    ]
+                  ],
+                  "correct_count": 96,
+                  "raw_nll": 1.8935310043192226
+                },
+                "C_H": {
+                  "acc": 0.3506944444444444,
+                  "confusion": [
+                    [
+                      13,
+                      11,
+                      46,
+                      2
+                    ],
+                    [
+                      6,
+                      20,
+                      45,
+                      1
+                    ],
+                    [
+                      7,
+                      2,
+                      62,
+                      1
+                    ],
+                    [
+                      12,
+                      18,
+                      36,
+                      6
+                    ]
+                  ],
+                  "correct_count": 101,
+                  "raw_nll": 2.344518967972538
+                },
+                "P": {
+                  "acc": 0.40625,
+                  "confusion": [
+                    [
+                      42,
+                      5,
+                      24,
+                      1
+                    ],
+                    [
+                      25,
+                      17,
+                      30,
+                      0
+                    ],
+                    [
+                      13,
+                      3,
+                      54,
+                      2
+                    ],
+                    [
+                      35,
+                      8,
+                      25,
+                      4
+                    ]
+                  ],
+                  "correct_count": 117,
+                  "raw_nll": 1.9438538032138837
+                }
+              },
+              "p_changes_vs_reference": {
+                "B0": {
+                  "corrected_by_class": [
+                    13,
+                    7,
+                    37,
+                    4
+                  ],
+                  "regressed_by_class": [
+                    13,
+                    27,
+                    0,
+                    0
+                  ]
+                },
+                "C_H": {
+                  "corrected_by_class": [
+                    30,
+                    6,
+                    0,
+                    3
+                  ],
+                  "regressed_by_class": [
+                    1,
+                    9,
+                    8,
+                    5
+                  ]
+                }
+              }
+            },
+            "T": {
+              "class_counts": [
+                72,
+                72,
+                72,
+                72
+              ],
+              "metrics": {
+                "B0": {
+                  "acc": 0.3194444444444444,
+                  "confusion": [
+                    [
+                      59,
+                      11,
+                      2,
+                      0
+                    ],
+                    [
+                      47,
+                      24,
+                      1,
+                      0
+                    ],
+                    [
+                      48,
+                      13,
+                      9,
+                      2
+                    ],
+                    [
+                      57,
+                      13,
+                      2,
+                      0
+                    ]
+                  ],
+                  "correct_count": 92,
+                  "raw_nll": 1.8998888815085861
+                },
+                "C_H": {
+                  "acc": 0.3680555555555556,
+                  "confusion": [
+                    [
+                      19,
+                      9,
+                      44,
+                      0
+                    ],
+                    [
+                      7,
+                      22,
+                      43,
+                      0
+                    ],
+                    [
+                      6,
+                      3,
+                      63,
+                      0
+                    ],
+                    [
+                      14,
+                      25,
+                      31,
+                      2
+                    ]
+                  ],
+                  "correct_count": 106,
+                  "raw_nll": 2.2014515397184473
+                },
+                "P": {
+                  "acc": 0.4201388888888889,
+                  "confusion": [
+                    [
+                      40,
+                      5,
+                      27,
+                      0
+                    ],
+                    [
+                      27,
+                      20,
+                      24,
+                      1
+                    ],
+                    [
+                      16,
+                      4,
+                      51,
+                      1
+                    ],
+                    [
+                      28,
+                      15,
+                      19,
+                      10
+                    ]
+                  ],
+                  "correct_count": 121,
+                  "raw_nll": 1.7508315434766375
+                }
+              },
+              "p_changes_vs_reference": {
+                "B0": {
+                  "corrected_by_class": [
+                    3,
+                    10,
+                    42,
+                    10
+                  ],
+                  "regressed_by_class": [
+                    22,
+                    14,
+                    0,
+                    0
+                  ]
+                },
+                "C_H": {
+                  "corrected_by_class": [
+                    22,
+                    10,
+                    0,
+                    8
+                  ],
+                  "regressed_by_class": [
+                    1,
+                    12,
+                    12,
+                    0
+                  ]
+                }
+              }
+            }
+          },
+          "subject": {
+            "acc": {
+              "B0": 0.3263888888888889,
+              "C_H": 0.359375,
+              "P": 0.4131944444444444
+            },
+            "raw_nll": {
+              "B0": 1.8967099429139043,
+              "C_H": 2.2729852538454924,
+              "P": 1.8473426733452607
+            }
+          }
+        },
+        "context_8_seed_1_A02": {
+          "fit_task_ids": {
+            "B0": "B0_s1_t8",
+            "C_H": "C_H_s1_t8",
+            "P": "P_s1_t8"
+          },
+          "person_index": 1,
+          "sessions": {
+            "E": {
+              "class_counts": [
+                72,
+                72,
+                72,
+                72
+              ],
+              "metrics": {
+                "B0": {
+                  "acc": 0.4444444444444444,
+                  "confusion": [
+                    [
+                      52,
+                      8,
+                      12,
+                      0
+                    ],
+                    [
+                      28,
+                      28,
+                      15,
+                      1
+                    ],
+                    [
+                      24,
+                      5,
+                      42,
+                      1
+                    ],
+                    [
+                      42,
+                      17,
+                      7,
+                      6
+                    ]
+                  ],
+                  "correct_count": 128,
+                  "raw_nll": 1.8455262628088644
+                },
+                "C_H": {
+                  "acc": 0.3125,
+                  "confusion": [
+                    [
+                      57,
+                      7,
+                      8,
+                      0
+                    ],
+                    [
+                      52,
+                      13,
+                      7,
+                      0
+                    ],
+                    [
+                      49,
+                      6,
+                      17,
+                      0
+                    ],
+                    [
+                      50,
+                      15,
+                      4,
+                      3
+                    ]
+                  ],
+                  "correct_count": 90,
+                  "raw_nll": 2.132149453842046
+                },
+                "P": {
+                  "acc": 0.4097222222222222,
+                  "confusion": [
+                    [
+                      42,
+                      16,
+                      14,
+                      0
+                    ],
+                    [
+                      16,
+                      40,
+                      16,
+                      0
+                    ],
+                    [
+                      25,
+                      15,
+                      32,
+                      0
+                    ],
+                    [
+                      24,
+                      38,
+                      6,
+                      4
+                    ]
+                  ],
+                  "correct_count": 118,
+                  "raw_nll": 1.8249971886685812
+                }
+              },
+              "p_changes_vs_reference": {
+                "B0": {
+                  "corrected_by_class": [
+                    3,
+                    17,
+                    5,
+                    1
+                  ],
+                  "regressed_by_class": [
+                    13,
+                    5,
+                    15,
+                    3
+                  ]
+                },
+                "C_H": {
+                  "corrected_by_class": [
+                    2,
+                    29,
+                    17,
+                    1
+                  ],
+                  "regressed_by_class": [
+                    17,
+                    2,
+                    2,
+                    0
+                  ]
+                }
+              }
+            },
+            "T": {
+              "class_counts": [
+                72,
+                72,
+                72,
+                72
+              ],
+              "metrics": {
+                "B0": {
+                  "acc": 0.4444444444444444,
+                  "confusion": [
+                    [
+                      47,
+                      4,
+                      21,
+                      0
+                    ],
+                    [
+                      31,
+                      26,
+                      13,
+                      2
+                    ],
+                    [
+                      19,
+                      3,
+                      49,
+                      1
+                    ],
+                    [
+                      31,
+                      22,
+                      13,
+                      6
+                    ]
+                  ],
+                  "correct_count": 128,
+                  "raw_nll": 1.5464530379576025
+                },
+                "C_H": {
+                  "acc": 0.3576388888888889,
+                  "confusion": [
+                    [
+                      54,
+                      3,
+                      15,
+                      0
+                    ],
+                    [
+                      40,
+                      22,
+                      9,
+                      1
+                    ],
+                    [
+                      43,
+                      6,
+                      23,
+                      0
+                    ],
+                    [
+                      41,
+                      18,
+                      9,
+                      4
+                    ]
+                  ],
+                  "correct_count": 103,
+                  "raw_nll": 1.819494341435634
+                },
+                "P": {
+                  "acc": 0.3993055555555556,
+                  "confusion": [
+                    [
+                      40,
+                      15,
+                      17,
+                      0
+                    ],
+                    [
+                      21,
+                      43,
+                      8,
+                      0
+                    ],
+                    [
+                      20,
+                      23,
+                      29,
+                      0
+                    ],
+                    [
+                      19,
+                      46,
+                      4,
+                      3
+                    ]
+                  ],
+                  "correct_count": 115,
+                  "raw_nll": 1.8211824978630302
+                }
+              },
+              "p_changes_vs_reference": {
+                "B0": {
+                  "corrected_by_class": [
+                    4,
+                    18,
+                    1,
+                    0
+                  ],
+                  "regressed_by_class": [
+                    11,
+                    1,
+                    21,
+                    3
+                  ]
+                },
+                "C_H": {
+                  "corrected_by_class": [
+                    2,
+                    23,
+                    9,
+                    1
+                  ],
+                  "regressed_by_class": [
+                    16,
+                    2,
+                    3,
+                    2
+                  ]
+                }
+              }
+            }
+          },
+          "subject": {
+            "acc": {
+              "B0": 0.4444444444444444,
+              "C_H": 0.3350694444444444,
+              "P": 0.4045138888888889
+            },
+            "raw_nll": {
+              "B0": 1.6959896503832335,
+              "C_H": 1.97582189763884,
+              "P": 1.8230898432658056
+            }
+          }
+        }
+      }
+    },
+    "screen_disposition": "NO_SIGNAL",
+    "source": {
+      "analysis_receipt_sha256": "85972cb904f7484bfe3d2100e744f51cc97368eb8211c26732db21bdbc0e706a",
+      "artifact_manifest_sha256": "b169753aebf0c21c03c7e4a87a0ed18b8074cf545e5e522897efa7e0241572dd",
+      "contract_sha256": "f0501bec74d06a8009a243977092525731f496f03e0c7c294462afef7956c2e5",
+      "full_payload_local": false,
+      "intake_scope": "analysis_v1",
+      "run_id": "2026-12-09_dsainet_tokenizer_pair_differential_r1-full-w1",
+      "transaction_id": "2026-12-09_dsainet_tokenizer_pair_differential_r1-tx",
+      "transfer_bytes": 5063355,
+      "verified": true
+    },
+    "transaction_id": "2026-12-09_dsainet_tokenizer_pair_differential_r1-tx"
+  }
+}

@@ -1,8 +1,8 @@
 # lzx-dsainet-ai4s 讨论资料入口
 
 仓库：https://github.com/oldlady21/lzx-dsainet-ai4s-context
-导出时间（UTC）：2026-12-09T12:48:34.548842+00:00
-快照身份：`fdd07a66c3d99bfc94aa04b1093f17f36bacb104e73a9955dd2fd6efee87d79b`
+导出时间（UTC）：2026-12-10T11:02:14.634419+00:00
+快照身份：`a340e374dbe2837b2cc97959960d06dc9d2f439f319cdef2fcdb703b1bf6defc`
 
 这是本地已保存文件的公开讨论副本。来源与公开文件 SHA-256、脱敏计数、未公开引用见 [SYNC_MANIFEST.json](SYNC_MANIFEST.json)。
 机器字段已机械脱敏；保留原研究身份、冻结边界、预算、证据状态和历史。它不替代本地权威记录，不授予执行/恢复/改协议权限。
@@ -17,14 +17,14 @@
 {
   "dsainet": {
     "source_path": "ai4s/programs/dsainet/research/STATE.yaml",
-    "source_sha256": "22d2cb13bb02beba46cdb4cf85a24f024b6f7add87f9524551aadc36a6e6b403",
+    "source_sha256": "ce86577d320b9adf2e6111617ecfc77339c8f264856054744bf0556f4adfa0b9",
     "source_public_url": "https://github.com/oldlady21/lzx-dsainet-ai4s-context/blob/main/ai4s/programs/dsainet/research/STATE.yaml",
     "source_in_this_repository": true,
-    "source_updated_at": "2026-12-09T10:29:46.993315+00:00",
+    "source_updated_at": "2026-12-10T07:22:16.369927+00:00",
     "status": "WAITING_REMOTE",
     "paused": false,
     "active_run": {
-      "round_id": "dsainet-tokenizer-pair-differential-r1",
+      "round_id": "dsainet-persistent-spatial-slots-r1",
       "dispatch_status": "REMOTE_ACCEPTED"
     },
     "active_operation": null
@@ -56,23 +56,28 @@
 - [ai4s/PROMPT_INDEX.yaml](<ai4s/PROMPT_INDEX.yaml>)
 - [ai4s/README.md](<ai4s/README.md>)
 - [ai4s/programs/dsainet/PROGRAM.yaml](<ai4s/programs/dsainet/PROGRAM.yaml>)
-- [ai4s/programs/dsainet/PROJECT_PROMPT_v4.3.md](<ai4s/programs/dsainet/PROJECT_PROMPT_v4.3.md>)
+- [ai4s/programs/dsainet/PROJECT_PROMPT_v4.4.md](<ai4s/programs/dsainet/PROJECT_PROMPT_v4.4.md>)
+- [ai4s/programs/dsainet/baseline_reuse/README.md](<ai4s/programs/dsainet/baseline_reuse/README.md>)
+- [ai4s/programs/dsainet/development_co/PROTOCOL.md](<ai4s/programs/dsainet/development_co/PROTOCOL.md>)
+- [ai4s/programs/dsainet/development_utility/README.md](<ai4s/programs/dsainet/development_utility/README.md>)
 - [ai4s/programs/dsainet/research/CLAIM_LEDGER.yaml](<ai4s/programs/dsainet/research/CLAIM_LEDGER.yaml>)
 - [ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md](<ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md>)
 - [ai4s/programs/dsainet/research/EVIDENCE_INDEX.yaml](<ai4s/programs/dsainet/research/EVIDENCE_INDEX.yaml>)
 - [ai4s/programs/dsainet/research/P0_CUE_LINEAGE_CLOSURE_20261101.md](<ai4s/programs/dsainet/research/P0_CUE_LINEAGE_CLOSURE_20261101.md>)
 - [ai4s/programs/dsainet/research/STATE.yaml](<ai4s/programs/dsainet/research/STATE.yaml>)
+- [ai4s/programs/dsainet/research/development_protocol_20261208/PROTOCOL.md](<ai4s/programs/dsainet/research/development_protocol_20261208/PROTOCOL.md>)
 - [ai4s/programs/dsainet/research/ds07-r1-science1-readerfix1.yaml](<ai4s/programs/dsainet/research/ds07-r1-science1-readerfix1.yaml>)
 - [ai4s/programs/dsainet/research/ds07-r1/REVIEW_DISPOSITION.md](<ai4s/programs/dsainet/research/ds07-r1/REVIEW_DISPOSITION.md>)
-- [ai4s/programs/dsainet/research/ds07-r1/repair1/STATUS_REPORT_20261102.md](<ai4s/programs/dsainet/research/ds07-r1/repair1/STATUS_REPORT_20261102.md>)
 - [ai4s/programs/dsainet/research/ds07-r1/research_brief.md](<ai4s/programs/dsainet/research/ds07-r1/research_brief.md>)
-- [ai4s/programs/dsainet/research/ds07-r1/science_preparation/readerfix1/LAUNCH_STATUS_REPORT.md](<ai4s/programs/dsainet/research/ds07-r1/science_preparation/readerfix1/LAUNCH_STATUS_REPORT.md>)
+- [ai4s/programs/dsainet/research/dsainet-inter-ffn-cross-gate-r1_decision.yaml](<ai4s/programs/dsainet/research/dsainet-inter-ffn-cross-gate-r1_decision.yaml>)
+- [ai4s/programs/dsainet/research/dsainet-token-pyramid-r1_decision.yaml](<ai4s/programs/dsainet/research/dsainet-token-pyramid-r1_decision.yaml>)
+- [ai4s/programs/dsainet/research/dsainet-tokenizer-pair-differential-r1_decision.yaml](<ai4s/programs/dsainet/research/dsainet-tokenizer-pair-differential-r1_decision.yaml>)
 - [ai4s/programs/dsainet/research/p0-ord-ec-r1/closeout_analysis/DECISION.json](<ai4s/programs/dsainet/research/p0-ord-ec-r1/closeout_analysis/DECISION.json>)
 - [ai4s/programs/dsainet/research/p0-ord-ec-r1/closeout_analysis/REPORT_ZH.md](<ai4s/programs/dsainet/research/p0-ord-ec-r1/closeout_analysis/REPORT_ZH.md>)
 - [ai4s/prompts/EVALUATION_EVIDENCE.md](<ai4s/prompts/EVALUATION_EVIDENCE.md>)
 - [ai4s/prompts/EXTERNAL_REVIEW.md](<ai4s/prompts/EXTERNAL_REVIEW.md>)
-- [ai4s/prompts/LEVEL1_RESEARCH_v4.1.md](<ai4s/prompts/LEVEL1_RESEARCH_v4.1.md>)
-- [ai4s/prompts/LEVEL2_EXECUTION_v4.1.md](<ai4s/prompts/LEVEL2_EXECUTION_v4.1.md>)
+- [ai4s/prompts/LEVEL1_RESEARCH_v4.2.md](<ai4s/prompts/LEVEL1_RESEARCH_v4.2.md>)
+- [ai4s/prompts/LEVEL2_EXECUTION_v4.2.md](<ai4s/prompts/LEVEL2_EXECUTION_v4.2.md>)
 - [ai4s/prompts/MIEEG_AI4S_SKILL_ROUTER.md](<ai4s/prompts/MIEEG_AI4S_SKILL_ROUTER.md>)
 - [ai4s/prompts/TRANSACTION_RUNTIME.md](<ai4s/prompts/TRANSACTION_RUNTIME.md>)
 - [docs/notes/DSAINET_BASELINE_EVIDENCE_MAP_2026-08-26.md](<docs/notes/DSAINET_BASELINE_EVIDENCE_MAP_2026-08-26.md>)
@@ -85,7 +90,7 @@
 ## 未公开范围
 
 - 论文PDF、*-paper.md原文读取稿/全文翻译及DOCX继续作为网页项目稳定附件，未纳入公开同步。
-- 文献本地总账、库存、待核版本、入库日志、迁移回执和检索数据库均留在本地。母库仅提供公开检索指南、分类和研究问题索引。
+- 文献本地总账、库存、待核版本、入库日志、迁移回执和检索数据库均留在本地。母库提供公开检索指南、分类、研究问题索引和主线选读。
 - boundary.py有多个同名实例，未确认截图文件身份，未纳入。
 - 不自动递归补齐引用；未公开引用见每库SYNC_MANIFEST.json。
 - 不上传凭据、SSH配置、数据集、checkpoint、原始预测、机器日志或完整实验目录。

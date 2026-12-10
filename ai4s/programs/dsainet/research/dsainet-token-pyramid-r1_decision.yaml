@@ -1,0 +1,635 @@
+{
+  "analysis_input_sha256": "9706f2892583a87d239c43e18a11d99cd19e30b24df1971f7e80927fb936e094",
+  "decision": {
+    "decision": "NO_SIGNAL",
+    "disposition": "NO_SIGNAL",
+    "round_id": "dsainet-token-pyramid-r1"
+  },
+  "recorded_at": "2026-12-10T07:08:54.361376+00:00",
+  "round_result": {
+    "executor_id": "lab10",
+    "intake_verified": true,
+    "interpretation_boundary": "Whole-method utility on nine exposed development subjects. Component attribution requires a separate comparison.",
+    "metric_unit": "accuracy_pp",
+    "research_stage": "DSAINET_NINE_FOLD_UTILITY",
+    "round_id": "dsainet-token-pyramid-r1",
+    "run_id": "2026-12-10_dsainet_token_pyramid_r1-full-w1",
+    "screen_analysis": {
+      "barrier": {
+        "fit_count": 36,
+        "schema": "ai4s-dsainet-fit-barrier-v1",
+        "sha256": "0314ed9f74ef9d59eb573888e4bff246e592d8cd9a307623f84326567eaec9ff"
+      },
+      "disposition": "NO_SIGNAL",
+      "frozen_limits": {
+        "baseline_min_seed_acc_percent_exclusive": 25.0,
+        "harm_threshold_pp": 5,
+        "max_people_at_or_beyond_harm_threshold": 1,
+        "max_people_at_or_beyond_severe_threshold": 0,
+        "mean_p_minus_b0_acc_pp": 1.0,
+        "severe_harm_threshold_pp": 10
+      },
+      "gates": {
+        "b0_capability_pass": true,
+        "each_seed_direction_pass": false,
+        "individual_risk_pass": false,
+        "mean_accuracy_pass": false
+      },
+      "intake": {
+        "analysis_receipt_sha256": "4e508d7e23e8af3f8f01f2e4e34a94ab915e81a0d477baf8289935a055487c2b",
+        "artifact_manifest_sha256": "94775e62c345c9d80bf9a7e9fe260869145472fe4077daa677a9acee255a6222",
+        "contract_sha256": "fc58e57c201ba288928a75e9e80c70d2ab6131387848add999fa6c53238222ca",
+        "full_payload_local": false,
+        "intake_scope": "analysis_v1",
+        "run_id": "2026-12-10_dsainet_token_pyramid_r1-full-w1",
+        "transaction_id": "2026-12-10_dsainet_token_pyramid_r1-tx",
+        "transfer_bytes": 3528424,
+        "verified": true
+      },
+      "interpretation": "complete_method_utility",
+      "mechanism_attribution": false,
+      "overall_p_minus_b0_accuracy_pp": -2.7102623456790123,
+      "round_id": "dsainet-token-pyramid-r1",
+      "run_id": "2026-12-10_dsainet_token_pyramid_r1-full-w1",
+      "schema": "dsainet-nine-fold-utility-analysis-v1",
+      "seed_b0_accuracy_percent": {
+        "0": 51.92901234567901,
+        "1": 52.719907407407405
+      },
+      "seed_p_minus_b0_accuracy_pp": {
+        "0": -2.5848765432098766,
+        "1": -2.8356481481481484
+      },
+      "subject_p_minus_b0_accuracy_pp": {
+        "A01": -3.3854166666666665,
+        "A02": 2.6909722222222223,
+        "A03": -7.8125,
+        "A04": -1.7361111111111112,
+        "A05": -1.6493055555555556,
+        "A06": -0.8680555555555556,
+        "A07": -1.8229166666666667,
+        "A08": 1.6493055555555556,
+        "A09": -11.458333333333334
+      },
+      "task_counts": {
+        "audit": 36,
+        "fit": 36
+      },
+      "units": {
+        "s0_A01": {
+          "B0": {
+            "audit_task_id": "B0_s0_t7_audit",
+            "correct": 383,
+            "sessions": {
+              "E": {
+                "correct": 198,
+                "raw_nll": 0.8573463732652874
+              },
+              "T": {
+                "correct": 185,
+                "raw_nll": 0.9304850834021366
+              }
+            }
+          },
+          "P": {
+            "audit_task_id": "P_s0_t7_audit",
+            "correct": 324,
+            "sessions": {
+              "E": {
+                "correct": 167,
+                "raw_nll": 1.1657439254042667
+              },
+              "T": {
+                "correct": 157,
+                "raw_nll": 1.2176299897720864
+              }
+            }
+          }
+        },
+        "s0_A02": {
+          "B0": {
+            "audit_task_id": "B0_s0_t8_audit",
+            "correct": 188,
+            "sessions": {
+              "E": {
+                "correct": 96,
+                "raw_nll": 1.8935310043192226
+              },
+              "T": {
+                "correct": 92,
+                "raw_nll": 1.8998888815085861
+              }
+            }
+          },
+          "P": {
+            "audit_task_id": "P_s0_t8_audit",
+            "correct": 237,
+            "sessions": {
+              "E": {
+                "correct": 122,
+                "raw_nll": 1.8086890586412574
+              },
+              "T": {
+                "correct": 115,
+                "raw_nll": 1.6536109504433916
+              }
+            }
+          }
+        },
+        "s0_A03": {
+          "B0": {
+            "audit_task_id": "B0_s0_t0_audit",
+            "correct": 398,
+            "sessions": {
+              "E": {
+                "correct": 195,
+                "raw_nll": 0.796270097541546
+              },
+              "T": {
+                "correct": 203,
+                "raw_nll": 0.8092891522812329
+              }
+            }
+          },
+          "P": {
+            "audit_task_id": "P_s0_t0_audit",
+            "correct": 352,
+            "sessions": {
+              "E": {
+                "correct": 180,
+                "raw_nll": 1.0303694862906894
+              },
+              "T": {
+                "correct": 172,
+                "raw_nll": 1.0106197493567732
+              }
+            }
+          }
+        },
+        "s0_A04": {
+          "B0": {
+            "audit_task_id": "B0_s0_t1_audit",
+            "correct": 245,
+            "sessions": {
+              "E": {
+                "correct": 115,
+                "raw_nll": 1.9624164548465903
+              },
+              "T": {
+                "correct": 130,
+                "raw_nll": 2.1117725407123147
+              }
+            }
+          },
+          "P": {
+            "audit_task_id": "P_s0_t1_audit",
+            "correct": 263,
+            "sessions": {
+              "E": {
+                "correct": 130,
+                "raw_nll": 1.3502067412996857
+              },
+              "T": {
+                "correct": 133,
+                "raw_nll": 1.5061281939815818
+              }
+            }
+          }
+        },
+        "s0_A05": {
+          "B0": {
+            "audit_task_id": "B0_s0_t2_audit",
+            "correct": 267,
+            "sessions": {
+              "E": {
+                "correct": 135,
+                "raw_nll": 1.8684282135857495
+              },
+              "T": {
+                "correct": 132,
+                "raw_nll": 1.8524839096312944
+              }
+            }
+          },
+          "P": {
+            "audit_task_id": "P_s0_t2_audit",
+            "correct": 278,
+            "sessions": {
+              "E": {
+                "correct": 136,
+                "raw_nll": 1.4506939193823674
+              },
+              "T": {
+                "correct": 142,
+                "raw_nll": 1.7167526030358018
+              }
+            }
+          }
+        },
+        "s0_A06": {
+          "B0": {
+            "audit_task_id": "B0_s0_t3_audit",
+            "correct": 255,
+            "sessions": {
+              "E": {
+                "correct": 127,
+                "raw_nll": 2.5648202959660247
+              },
+              "T": {
+                "correct": 128,
+                "raw_nll": 2.682257142630953
+              }
+            }
+          },
+          "P": {
+            "audit_task_id": "P_s0_t3_audit",
+            "correct": 230,
+            "sessions": {
+              "E": {
+                "correct": 112,
+                "raw_nll": 2.106482165923916
+              },
+              "T": {
+                "correct": 118,
+                "raw_nll": 2.3313702503332197
+              }
+            }
+          }
+        },
+        "s0_A07": {
+          "B0": {
+            "audit_task_id": "B0_s0_t4_audit",
+            "correct": 309,
+            "sessions": {
+              "E": {
+                "correct": 156,
+                "raw_nll": 1.1411551308366175
+              },
+              "T": {
+                "correct": 153,
+                "raw_nll": 1.1493555522311976
+              }
+            }
+          },
+          "P": {
+            "audit_task_id": "P_s0_t4_audit",
+            "correct": 293,
+            "sessions": {
+              "E": {
+                "correct": 152,
+                "raw_nll": 1.287557540874972
+              },
+              "T": {
+                "correct": 141,
+                "raw_nll": 1.2601376905539121
+              }
+            }
+          }
+        },
+        "s0_A08": {
+          "B0": {
+            "audit_task_id": "B0_s0_t5_audit",
+            "correct": 349,
+            "sessions": {
+              "E": {
+                "correct": 166,
+                "raw_nll": 1.0590670910108173
+              },
+              "T": {
+                "correct": 183,
+                "raw_nll": 0.9470363489305712
+              }
+            }
+          },
+          "P": {
+            "audit_task_id": "P_s0_t5_audit",
+            "correct": 370,
+            "sessions": {
+              "E": {
+                "correct": 176,
+                "raw_nll": 1.2132232499499045
+              },
+              "T": {
+                "correct": 194,
+                "raw_nll": 1.0804130603930027
+              }
+            }
+          }
+        },
+        "s0_A09": {
+          "B0": {
+            "audit_task_id": "B0_s0_t6_audit",
+            "correct": 298,
+            "sessions": {
+              "E": {
+                "correct": 143,
+                "raw_nll": 1.4917346735677002
+              },
+              "T": {
+                "correct": 155,
+                "raw_nll": 1.2870441062924831
+              }
+            }
+          },
+          "P": {
+            "audit_task_id": "P_s0_t6_audit",
+            "correct": 211,
+            "sessions": {
+              "E": {
+                "correct": 101,
+                "raw_nll": 1.943580372672068
+              },
+              "T": {
+                "correct": 110,
+                "raw_nll": 1.861819081298355
+              }
+            }
+          }
+        },
+        "s1_A01": {
+          "B0": {
+            "audit_task_id": "B0_s1_t7_audit",
+            "correct": 321,
+            "sessions": {
+              "E": {
+                "correct": 158,
+                "raw_nll": 1.1647827758636167
+              },
+              "T": {
+                "correct": 163,
+                "raw_nll": 1.128062005257101
+              }
+            }
+          },
+          "P": {
+            "audit_task_id": "P_s1_t7_audit",
+            "correct": 341,
+            "sessions": {
+              "E": {
+                "correct": 178,
+                "raw_nll": 1.0462144168627086
+              },
+              "T": {
+                "correct": 163,
+                "raw_nll": 1.0741506753514238
+              }
+            }
+          }
+        },
+        "s1_A02": {
+          "B0": {
+            "audit_task_id": "B0_s1_t8_audit",
+            "correct": 256,
+            "sessions": {
+              "E": {
+                "correct": 128,
+                "raw_nll": 1.8455262628088644
+              },
+              "T": {
+                "correct": 128,
+                "raw_nll": 1.5464530379576025
+              }
+            }
+          },
+          "P": {
+            "audit_task_id": "P_s1_t8_audit",
+            "correct": 238,
+            "sessions": {
+              "E": {
+                "correct": 108,
+                "raw_nll": 2.206817743365432
+              },
+              "T": {
+                "correct": 130,
+                "raw_nll": 1.8055728373349487
+              }
+            }
+          }
+        },
+        "s1_A03": {
+          "B0": {
+            "audit_task_id": "B0_s1_t0_audit",
+            "correct": 395,
+            "sessions": {
+              "E": {
+                "correct": 210,
+                "raw_nll": 0.7625869660424475
+              },
+              "T": {
+                "correct": 185,
+                "raw_nll": 0.9326620975026158
+              }
+            }
+          },
+          "P": {
+            "audit_task_id": "P_s1_t0_audit",
+            "correct": 351,
+            "sessions": {
+              "E": {
+                "correct": 178,
+                "raw_nll": 1.0821653348559575
+              },
+              "T": {
+                "correct": 173,
+                "raw_nll": 1.1194143076081917
+              }
+            }
+          }
+        },
+        "s1_A04": {
+          "B0": {
+            "audit_task_id": "B0_s1_t1_audit",
+            "correct": 263,
+            "sessions": {
+              "E": {
+                "correct": 132,
+                "raw_nll": 1.460448994057676
+              },
+              "T": {
+                "correct": 131,
+                "raw_nll": 1.788452596582153
+              }
+            }
+          },
+          "P": {
+            "audit_task_id": "P_s1_t1_audit",
+            "correct": 225,
+            "sessions": {
+              "E": {
+                "correct": 107,
+                "raw_nll": 1.7062754275529122
+              },
+              "T": {
+                "correct": 118,
+                "raw_nll": 1.6801305894919527
+              }
+            }
+          }
+        },
+        "s1_A05": {
+          "B0": {
+            "audit_task_id": "B0_s1_t2_audit",
+            "correct": 272,
+            "sessions": {
+              "E": {
+                "correct": 138,
+                "raw_nll": 1.779955302221281
+              },
+              "T": {
+                "correct": 134,
+                "raw_nll": 1.785077559410387
+              }
+            }
+          },
+          "P": {
+            "audit_task_id": "P_s1_t2_audit",
+            "correct": 242,
+            "sessions": {
+              "E": {
+                "correct": 116,
+                "raw_nll": 1.6741914792069448
+              },
+              "T": {
+                "correct": 126,
+                "raw_nll": 1.6730314071732408
+              }
+            }
+          }
+        },
+        "s1_A06": {
+          "B0": {
+            "audit_task_id": "B0_s1_t3_audit",
+            "correct": 225,
+            "sessions": {
+              "E": {
+                "correct": 111,
+                "raw_nll": 2.64589150640801
+              },
+              "T": {
+                "correct": 114,
+                "raw_nll": 2.7115060119002723
+              }
+            }
+          },
+          "P": {
+            "audit_task_id": "P_s1_t3_audit",
+            "correct": 240,
+            "sessions": {
+              "E": {
+                "correct": 122,
+                "raw_nll": 2.184939001554831
+              },
+              "T": {
+                "correct": 118,
+                "raw_nll": 2.3137653162280816
+              }
+            }
+          }
+        },
+        "s1_A07": {
+          "B0": {
+            "audit_task_id": "B0_s1_t4_audit",
+            "correct": 306,
+            "sessions": {
+              "E": {
+                "correct": 158,
+                "raw_nll": 1.1285043984668146
+              },
+              "T": {
+                "correct": 148,
+                "raw_nll": 1.214805308135364
+              }
+            }
+          },
+          "P": {
+            "audit_task_id": "P_s1_t4_audit",
+            "correct": 301,
+            "sessions": {
+              "E": {
+                "correct": 159,
+                "raw_nll": 1.164505450172513
+              },
+              "T": {
+                "correct": 142,
+                "raw_nll": 1.1966897917478503
+              }
+            }
+          }
+        },
+        "s1_A08": {
+          "B0": {
+            "audit_task_id": "B0_s1_t5_audit",
+            "correct": 384,
+            "sessions": {
+              "E": {
+                "correct": 181,
+                "raw_nll": 0.9187053599592596
+              },
+              "T": {
+                "correct": 203,
+                "raw_nll": 0.791640177991469
+              }
+            }
+          },
+          "P": {
+            "audit_task_id": "P_s1_t5_audit",
+            "correct": 382,
+            "sessions": {
+              "E": {
+                "correct": 189,
+                "raw_nll": 0.9566200782061581
+              },
+              "T": {
+                "correct": 193,
+                "raw_nll": 0.9625797238063084
+              }
+            }
+          }
+        },
+        "s1_A09": {
+          "B0": {
+            "audit_task_id": "B0_s1_t6_audit",
+            "correct": 311,
+            "sessions": {
+              "E": {
+                "correct": 144,
+                "raw_nll": 1.5983098461277387
+              },
+              "T": {
+                "correct": 167,
+                "raw_nll": 1.1007953044809495
+              }
+            }
+          },
+          "P": {
+            "audit_task_id": "P_s1_t6_audit",
+            "correct": 266,
+            "sessions": {
+              "E": {
+                "correct": 130,
+                "raw_nll": 1.605326762812348
+              },
+              "T": {
+                "correct": 136,
+                "raw_nll": 1.5092572752713929
+              }
+            }
+          }
+        }
+      }
+    },
+    "screen_disposition": "NO_SIGNAL",
+    "source": {
+      "analysis_receipt_sha256": "4e508d7e23e8af3f8f01f2e4e34a94ab915e81a0d477baf8289935a055487c2b",
+      "artifact_manifest_sha256": "94775e62c345c9d80bf9a7e9fe260869145472fe4077daa677a9acee255a6222",
+      "contract_sha256": "fc58e57c201ba288928a75e9e80c70d2ab6131387848add999fa6c53238222ca",
+      "full_payload_local": false,
+      "intake_scope": "analysis_v1",
+      "run_id": "2026-12-10_dsainet_token_pyramid_r1-full-w1",
+      "transaction_id": "2026-12-10_dsainet_token_pyramid_r1-tx",
+      "transfer_bytes": 3528424,
+      "verified": true
+    },
+    "transaction_id": "2026-12-10_dsainet_token_pyramid_r1-tx"
+  }
+}
