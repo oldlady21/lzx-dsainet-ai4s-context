@@ -22,3 +22,9 @@ draft 的专用字段如下。
 - `source_screen.cost_plan` 包含 `fit_memory_commitment_mib`、`memory_estimate_basis`、`planned_unit_seconds`、`sustained_gpu_lanes`、`closeout_seconds`（包含审计过程采样等待）。另提供 `source_screen.pre_cuda_wait_seconds`、`node_timeout_seconds.smoke/screen` 与 `execution.transaction_timeout_seconds`。预算基于实际候选的生产形状、同类历史耗时及可持续并发，恢复余量沿共享规则。生产 smoke 仍校验完整进程显存、实际前反向和估算时限。
 
 准备器输出草案。实际授权下按 Program 原流程冻结，再调用共享 `prepare_transaction_bundle.py` 组包。随后按现行登记、预检与派发规则执行。进入 screen 后沿共享 Lab10 容量策略运行拟合和审计。控制器通过精确 `DSAINET_NINE_FOLD_UTILITY` 分支从已验收回收件复算。判决输入仅允许 Run、合同关联身份和验收字段。首轮 B0 采用同期训练。
+
+## 消费经登记的源侧配方
+
+如果本轮承接源侧开发，在草案顶层填 `source_recipe_run_id`，并令 `authorization_transition.source_decision_record` 和 `source_evidence_ids` 绑定该源判决与 Evidence ID。两轮沿用同一科学问题、候选工厂及依赖、cue4 资产和源侧划分。草案可省略 `recipes.P`，有显式值时须与源侧选中值完全一致。
+
+准备、冻结及组包核对正式源判决，并由原来源 Bundle 从已验收 intake 复算选择；只有 `RECIPE_SELECTED` 可交接。新合同固定来源和配方的哈希，下游拟合、审计及判读使用该精确合同。源配置仅用 001 的全局开发子集选择，被试在各折角色有交叉，后续仍是已暴露整法效用证据。此入口固定全局一套配方；逐折内层选择须另行设计。

@@ -1,8 +1,8 @@
 # lzx-dsainet-ai4s 讨论资料入口
 
 仓库：https://github.com/oldlady21/lzx-dsainet-ai4s-context
-导出时间（UTC）：2026-12-10T11:02:14.634419+00:00
-快照身份：`a340e374dbe2837b2cc97959960d06dc9d2f439f319cdef2fcdb703b1bf6defc`
+导出时间（UTC）：2026-12-15T09:52:08.095093+00:00
+快照身份：`a6e2d10e9c4da6f5cc04e61539d54c95e8c36d6ebb232bdc787e1112733c9e5c`
 
 这是本地已保存文件的公开讨论副本。来源与公开文件 SHA-256、脱敏计数、未公开引用见 [SYNC_MANIFEST.json](SYNC_MANIFEST.json)。
 机器字段已机械脱敏；保留原研究身份、冻结边界、预算、证据状态和历史。它不替代本地权威记录，不授予执行/恢复/改协议权限。
@@ -17,16 +17,13 @@
 {
   "dsainet": {
     "source_path": "ai4s/programs/dsainet/research/STATE.yaml",
-    "source_sha256": "ce86577d320b9adf2e6111617ecfc77339c8f264856054744bf0556f4adfa0b9",
+    "source_sha256": "eae07990a1ede1debb8af483d77019b13b1b7ba829786454aff97510e81d45f5",
     "source_public_url": "https://github.com/oldlady21/lzx-dsainet-ai4s-context/blob/main/ai4s/programs/dsainet/research/STATE.yaml",
     "source_in_this_repository": true,
-    "source_updated_at": "2026-12-10T07:22:16.369927+00:00",
-    "status": "WAITING_REMOTE",
-    "paused": false,
-    "active_run": {
-      "round_id": "dsainet-persistent-spatial-slots-r1",
-      "dispatch_status": "REMOTE_ACCEPTED"
-    },
+    "source_updated_at": "2026-12-15T09:30:04.467381+00:00",
+    "status": "COMPLETE_MAX_ROUNDS",
+    "paused": true,
+    "active_run": null,
     "active_operation": null
   }
 }
@@ -56,15 +53,18 @@
 - [ai4s/PROMPT_INDEX.yaml](<ai4s/PROMPT_INDEX.yaml>)
 - [ai4s/README.md](<ai4s/README.md>)
 - [ai4s/programs/dsainet/PROGRAM.yaml](<ai4s/programs/dsainet/PROGRAM.yaml>)
-- [ai4s/programs/dsainet/PROJECT_PROMPT_v4.4.md](<ai4s/programs/dsainet/PROJECT_PROMPT_v4.4.md>)
+- [ai4s/programs/dsainet/PROJECT_PROMPT_v4.7.md](<ai4s/programs/dsainet/PROJECT_PROMPT_v4.7.md>)
 - [ai4s/programs/dsainet/baseline_reuse/README.md](<ai4s/programs/dsainet/baseline_reuse/README.md>)
 - [ai4s/programs/dsainet/development_co/PROTOCOL.md](<ai4s/programs/dsainet/development_co/PROTOCOL.md>)
+- [ai4s/programs/dsainet/development_recipe/README.md](<ai4s/programs/dsainet/development_recipe/README.md>)
 - [ai4s/programs/dsainet/development_utility/README.md](<ai4s/programs/dsainet/development_utility/README.md>)
+- [ai4s/programs/dsainet/development_utility_v2/README.md](<ai4s/programs/dsainet/development_utility_v2/README.md>)
 - [ai4s/programs/dsainet/research/CLAIM_LEDGER.yaml](<ai4s/programs/dsainet/research/CLAIM_LEDGER.yaml>)
 - [ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md](<ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md>)
 - [ai4s/programs/dsainet/research/EVIDENCE_INDEX.yaml](<ai4s/programs/dsainet/research/EVIDENCE_INDEX.yaml>)
 - [ai4s/programs/dsainet/research/P0_CUE_LINEAGE_CLOSURE_20261101.md](<ai4s/programs/dsainet/research/P0_CUE_LINEAGE_CLOSURE_20261101.md>)
 - [ai4s/programs/dsainet/research/STATE.yaml](<ai4s/programs/dsainet/research/STATE.yaml>)
+- [ai4s/programs/dsainet/research/development_protocol_20261130/PROTOCOL.md](<ai4s/programs/dsainet/research/development_protocol_20261130/PROTOCOL.md>)
 - [ai4s/programs/dsainet/research/development_protocol_20261208/PROTOCOL.md](<ai4s/programs/dsainet/research/development_protocol_20261208/PROTOCOL.md>)
 - [ai4s/programs/dsainet/research/ds07-r1-science1-readerfix1.yaml](<ai4s/programs/dsainet/research/ds07-r1-science1-readerfix1.yaml>)
 - [ai4s/programs/dsainet/research/ds07-r1/REVIEW_DISPOSITION.md](<ai4s/programs/dsainet/research/ds07-r1/REVIEW_DISPOSITION.md>)
@@ -76,10 +76,11 @@
 - [ai4s/programs/dsainet/research/p0-ord-ec-r1/closeout_analysis/REPORT_ZH.md](<ai4s/programs/dsainet/research/p0-ord-ec-r1/closeout_analysis/REPORT_ZH.md>)
 - [ai4s/prompts/EVALUATION_EVIDENCE.md](<ai4s/prompts/EVALUATION_EVIDENCE.md>)
 - [ai4s/prompts/EXTERNAL_REVIEW.md](<ai4s/prompts/EXTERNAL_REVIEW.md>)
-- [ai4s/prompts/LEVEL1_RESEARCH_v4.2.md](<ai4s/prompts/LEVEL1_RESEARCH_v4.2.md>)
-- [ai4s/prompts/LEVEL2_EXECUTION_v4.2.md](<ai4s/prompts/LEVEL2_EXECUTION_v4.2.md>)
+- [ai4s/prompts/LEVEL1_RESEARCH_v4.3.md](<ai4s/prompts/LEVEL1_RESEARCH_v4.3.md>)
+- [ai4s/prompts/LEVEL2_EXECUTION_v4.5.md](<ai4s/prompts/LEVEL2_EXECUTION_v4.5.md>)
 - [ai4s/prompts/MIEEG_AI4S_SKILL_ROUTER.md](<ai4s/prompts/MIEEG_AI4S_SKILL_ROUTER.md>)
 - [ai4s/prompts/TRANSACTION_RUNTIME.md](<ai4s/prompts/TRANSACTION_RUNTIME.md>)
+- [ai4s/references/CONFIRMATION_COHORTS.md](<ai4s/references/CONFIRMATION_COHORTS.md>)
 - [docs/notes/DSAINET_BASELINE_EVIDENCE_MAP_2026-08-26.md](<docs/notes/DSAINET_BASELINE_EVIDENCE_MAP_2026-08-26.md>)
 - [docs/notes/SAFSS_CYCLE_HANDOFF_2026-08-26.md](<docs/notes/SAFSS_CYCLE_HANDOFF_2026-08-26.md>)
 - [experiments/UNIFIED_EVALUATION_PROTOCOL.md](<experiments/UNIFIED_EVALUATION_PROTOCOL.md>)
