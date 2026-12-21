@@ -2,107 +2,788 @@
   "active_local_experiment": null,
   "active_operation": null,
   "active_research": null,
-  "active_round": "dsainet-wave-axis-tokenizer-r1",
+  "active_round": "dsainet-spatial-response-split-r1",
   "active_run": {
-    "bundle_id": "2026-12-20_dsainet_wave_axis_tokenizer_r1_bundle",
+    "bundle_id": "2026-12-20_dsainet_spatial_response_split_r1_bundle",
     "dispatch_status": "REMOTE_ACCEPTED",
-    "estimated_training_hours": 29.0,
+    "estimated_training_hours": 72.0,
     "execution_mode": "user_managed",
     "executor_id": "lab10",
-    "planned_units": 49,
-    "recorded_at": "2026-12-20T09:03:27.305134+00:00",
-    "round_id": "dsainet-wave-axis-tokenizer-r1",
-    "run_prefix": "2026-12-20_dsainet_wave_axis_tokenizer_r1",
+    "planned_units": 121,
+    "recorded_at": "2026-12-20T11:18:05.903017+00:00",
+    "round_id": "dsainet-spatial-response-split-r1",
+    "run_prefix": "2026-12-20_dsainet_spatial_response_split_r1",
     "transaction_operations": [
       {
         "operation": "upload",
-        "recorded_at": "2026-12-20T09:05:42.297822+00:00",
+        "recorded_at": "2026-12-20T11:19:27.563593+00:00",
         "result": {
           "action": "UPLOADED",
           "monitor_powershell": "[REDACTED_MACHINE]",
-          "run_id": "2026-12-20_dsainet_wave_axis_tokenizer_r1-full-w1"
+          "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1"
         }
       },
       {
         "operation": "launch",
-        "recorded_at": "2026-12-20T09:05:49.908994+00:00",
+        "recorded_at": "2026-12-20T11:19:33.433495+00:00",
         "result": {
           "action": "SUBMISSION_SENT_NOT_VERIFIED",
           "monitor_powershell": "[REDACTED_MACHINE]",
-          "run_id": "2026-12-20_dsainet_wave_axis_tokenizer_r1-full-w1"
+          "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1"
         }
       },
       {
         "operation": "probe",
-        "recorded_at": "2026-12-20T09:06:00.676203+00:00",
+        "recorded_at": "2026-12-20T11:19:53.925158+00:00",
         "result": {
-          "action": "RECONCILE_SAME_NODE",
+          "action": "WAIT_FOR_RESOURCES",
           "node_id": "smoke",
-          "run_id": "2026-12-20_dsainet_wave_axis_tokenizer_r1-full-w1",
+          "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
           "status": "RUNNING",
           "timing": {
-            "contract_sha256": "f5a506e8f669c6a1c5aa6fad8e30f0583c4de14c298cb6a9749f76f78985cb33",
-            "execution_seconds": 7.961559772491455,
-            "queue_seconds": 0.9957921504974365,
+            "contract_sha256": "f8abc137efbf7aa69f62101de6789014be7f2958cfea18b2767e93aebf4b6436",
+            "execution_seconds": 4.105730295181274,
+            "queue_seconds": 12.73598051071167,
             "queue_time_policy": "exclude_resource_wait",
-            "run_id": "2026-12-20_dsainet_wave_axis_tokenizer_r1-full-w1",
-            "transaction_id": "2026-12-20_dsainet_wave_axis_tokenizer_r1-tx",
-            "waiting_for_resources": false,
-            "wall_seconds": 8.957351922988892
+            "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+            "transaction_id": "2026-12-20_dsainet_spatial_response_split_r1-tx",
+            "waiting_for_resources": true,
+            "wall_seconds": 16.841710805892944
           }
         }
       },
       {
         "operation": "probe",
-        "recorded_at": "2026-12-20T09:22:38.643227+00:00",
+        "recorded_at": "2026-12-20T11:21:39.764541+00:00",
+        "result": {
+          "action": "WAIT_FOR_RESOURCES",
+          "node_id": "screen",
+          "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+          "status": "RUNNING",
+          "timing": {
+            "contract_sha256": "f8abc137efbf7aa69f62101de6789014be7f2958cfea18b2767e93aebf4b6436",
+            "execution_seconds": 102.35315799713135,
+            "queue_seconds": 20.25312042236328,
+            "queue_time_policy": "exclude_resource_wait",
+            "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+            "transaction_id": "2026-12-20_dsainet_spatial_response_split_r1-tx",
+            "waiting_for_resources": true,
+            "wall_seconds": 122.60627841949463
+          }
+        }
+      },
+      {
+        "operation": "probe",
+        "recorded_at": "2026-12-20T11:44:05.631955+00:00",
         "result": {
           "action": "RECONCILE_SAME_NODE",
           "node_id": "screen",
-          "run_id": "2026-12-20_dsainet_wave_axis_tokenizer_r1-full-w1",
+          "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
           "status": "RUNNING",
           "timing": {
-            "contract_sha256": "f5a506e8f669c6a1c5aa6fad8e30f0583c4de14c298cb6a9749f76f78985cb33",
-            "execution_seconds": 1004.5837123394012,
-            "queue_seconds": 1.942453384399414,
+            "contract_sha256": "f8abc137efbf7aa69f62101de6789014be7f2958cfea18b2767e93aebf4b6436",
+            "execution_seconds": 1434.1594653129578,
+            "queue_seconds": 34.304741859436035,
             "queue_time_policy": "exclude_resource_wait",
-            "run_id": "2026-12-20_dsainet_wave_axis_tokenizer_r1-full-w1",
-            "transaction_id": "2026-12-20_dsainet_wave_axis_tokenizer_r1-tx",
+            "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+            "transaction_id": "2026-12-20_dsainet_spatial_response_split_r1-tx",
             "waiting_for_resources": false,
-            "wall_seconds": 1006.5261657238007
+            "wall_seconds": 1468.4642071723938
           }
         }
       },
       {
         "operation": "probe",
-        "recorded_at": "2026-12-20T09:27:03.207737+00:00",
+        "recorded_at": "2026-12-20T12:45:26.068775+00:00",
+        "result": {
+          "action": "RECONCILE_SAME_NODE",
+          "node_id": "screen",
+          "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+          "status": "RUNNING",
+          "timing": {
+            "contract_sha256": "f8abc137efbf7aa69f62101de6789014be7f2958cfea18b2767e93aebf4b6436",
+            "execution_seconds": 5112.078796863556,
+            "queue_seconds": 34.304741859436035,
+            "queue_time_policy": "exclude_resource_wait",
+            "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+            "transaction_id": "2026-12-20_dsainet_spatial_response_split_r1-tx",
+            "waiting_for_resources": false,
+            "wall_seconds": 5146.383538722992
+          }
+        }
+      },
+      {
+        "operation": "probe",
+        "recorded_at": "2026-12-20T13:45:22.422748+00:00",
+        "result": {
+          "action": "RECONCILE_SAME_NODE",
+          "node_id": "screen",
+          "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+          "status": "RUNNING",
+          "timing": {
+            "contract_sha256": "f8abc137efbf7aa69f62101de6789014be7f2958cfea18b2767e93aebf4b6436",
+            "execution_seconds": 8670.683336734772,
+            "queue_seconds": 72.95453381538391,
+            "queue_time_policy": "exclude_resource_wait",
+            "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+            "transaction_id": "2026-12-20_dsainet_spatial_response_split_r1-tx",
+            "waiting_for_resources": false,
+            "wall_seconds": 8743.637870550156
+          }
+        }
+      },
+      {
+        "operation": "probe",
+        "recorded_at": "2026-12-20T14:45:45.832272+00:00",
+        "result": {
+          "action": "RECONCILE_SAME_NODE",
+          "node_id": "screen",
+          "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+          "status": "RUNNING",
+          "timing": {
+            "contract_sha256": "f8abc137efbf7aa69f62101de6789014be7f2958cfea18b2767e93aebf4b6436",
+            "execution_seconds": 12255.910782337189,
+            "queue_seconds": 111.20654845237732,
+            "queue_time_policy": "exclude_resource_wait",
+            "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+            "transaction_id": "2026-12-20_dsainet_spatial_response_split_r1-tx",
+            "waiting_for_resources": false,
+            "wall_seconds": 12367.117330789566
+          }
+        }
+      },
+      {
+        "operation": "probe",
+        "recorded_at": "2026-12-20T15:45:56.910548+00:00",
+        "result": {
+          "action": "RECONCILE_SAME_NODE",
+          "node_id": "screen",
+          "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+          "status": "RUNNING",
+          "timing": {
+            "contract_sha256": "f8abc137efbf7aa69f62101de6789014be7f2958cfea18b2767e93aebf4b6436",
+            "execution_seconds": 15443.626934289932,
+            "queue_seconds": 534.6456611156464,
+            "queue_time_policy": "exclude_resource_wait",
+            "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+            "transaction_id": "2026-12-20_dsainet_spatial_response_split_r1-tx",
+            "waiting_for_resources": false,
+            "wall_seconds": 15978.272595405579
+          }
+        }
+      },
+      {
+        "operation": "probe",
+        "recorded_at": "2026-12-20T16:49:17.842338+00:00",
+        "result": {
+          "action": "RECONCILE_SAME_NODE",
+          "node_id": "screen",
+          "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+          "status": "RUNNING",
+          "timing": {
+            "contract_sha256": "f8abc137efbf7aa69f62101de6789014be7f2958cfea18b2767e93aebf4b6436",
+            "execution_seconds": 19244.69644355774,
+            "queue_seconds": 534.6456611156464,
+            "queue_time_policy": "exclude_resource_wait",
+            "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+            "transaction_id": "2026-12-20_dsainet_spatial_response_split_r1-tx",
+            "waiting_for_resources": false,
+            "wall_seconds": 19779.342104673386
+          }
+        }
+      },
+      {
+        "operation": "probe",
+        "recorded_at": "2026-12-20T17:16:24.602710+00:00",
+        "result": {
+          "action": "RECONCILE_SAME_NODE",
+          "node_id": "screen",
+          "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+          "status": "RUNNING",
+          "timing": {
+            "contract_sha256": "f8abc137efbf7aa69f62101de6789014be7f2958cfea18b2767e93aebf4b6436",
+            "execution_seconds": 20840.189425230026,
+            "queue_seconds": 565.9629898071289,
+            "queue_time_policy": "exclude_resource_wait",
+            "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+            "transaction_id": "2026-12-20_dsainet_spatial_response_split_r1-tx",
+            "waiting_for_resources": false,
+            "wall_seconds": 21406.152415037155
+          }
+        }
+      },
+      {
+        "operation": "probe",
+        "recorded_at": "2026-12-20T18:16:43.780882+00:00",
+        "result": {
+          "action": "WAIT_FOR_RESOURCES",
+          "node_id": "screen",
+          "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+          "status": "RUNNING",
+          "timing": {
+            "contract_sha256": "f8abc137efbf7aa69f62101de6789014be7f2958cfea18b2767e93aebf4b6436",
+            "execution_seconds": 23318.25443148613,
+            "queue_seconds": 1706.9510343074799,
+            "queue_time_policy": "exclude_resource_wait",
+            "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+            "transaction_id": "2026-12-20_dsainet_spatial_response_split_r1-tx",
+            "waiting_for_resources": true,
+            "wall_seconds": 25025.20546579361
+          }
+        }
+      },
+      {
+        "operation": "probe",
+        "recorded_at": "2026-12-20T19:16:39.076390+00:00",
+        "result": {
+          "action": "RECONCILE_SAME_NODE",
+          "node_id": "screen",
+          "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+          "status": "RUNNING",
+          "timing": {
+            "contract_sha256": "f8abc137efbf7aa69f62101de6789014be7f2958cfea18b2767e93aebf4b6436",
+            "execution_seconds": 24716.452833890915,
+            "queue_seconds": 3904.35742020607,
+            "queue_time_policy": "exclude_resource_wait",
+            "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+            "transaction_id": "2026-12-20_dsainet_spatial_response_split_r1-tx",
+            "waiting_for_resources": false,
+            "wall_seconds": 28620.810254096985
+          }
+        }
+      },
+      {
+        "operation": "probe",
+        "recorded_at": "2026-12-20T20:16:45.736370+00:00",
+        "result": {
+          "action": "WAIT_FOR_RESOURCES",
+          "node_id": "screen",
+          "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+          "status": "RUNNING",
+          "timing": {
+            "contract_sha256": "f8abc137efbf7aa69f62101de6789014be7f2958cfea18b2767e93aebf4b6436",
+            "execution_seconds": 25816.645236968994,
+            "queue_seconds": 6410.621262550354,
+            "queue_time_policy": "exclude_resource_wait",
+            "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+            "transaction_id": "2026-12-20_dsainet_spatial_response_split_r1-tx",
+            "waiting_for_resources": true,
+            "wall_seconds": 32227.266499519348
+          }
+        }
+      },
+      {
+        "operation": "probe",
+        "recorded_at": "2026-12-20T21:16:32.364144+00:00",
+        "result": {
+          "action": "WAIT_FOR_RESOURCES",
+          "node_id": "screen",
+          "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+          "status": "RUNNING",
+          "timing": {
+            "contract_sha256": "f8abc137efbf7aa69f62101de6789014be7f2958cfea18b2767e93aebf4b6436",
+            "execution_seconds": 27132.583961725235,
+            "queue_seconds": 8681.67917585373,
+            "queue_time_policy": "exclude_resource_wait",
+            "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+            "transaction_id": "2026-12-20_dsainet_spatial_response_split_r1-tx",
+            "waiting_for_resources": true,
+            "wall_seconds": 35814.263137578964
+          }
+        }
+      },
+      {
+        "operation": "probe",
+        "recorded_at": "2026-12-20T22:16:26.930805+00:00",
+        "result": {
+          "action": "RECONCILE_SAME_NODE",
+          "node_id": "screen",
+          "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+          "status": "RUNNING",
+          "timing": {
+            "contract_sha256": "f8abc137efbf7aa69f62101de6789014be7f2958cfea18b2767e93aebf4b6436",
+            "execution_seconds": 28146.329881429672,
+            "queue_seconds": 11262.608004808426,
+            "queue_time_policy": "exclude_resource_wait",
+            "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+            "transaction_id": "2026-12-20_dsainet_spatial_response_split_r1-tx",
+            "waiting_for_resources": false,
+            "wall_seconds": 39408.9378862381
+          }
+        }
+      },
+      {
+        "operation": "probe",
+        "recorded_at": "2026-12-20T23:16:42.643607+00:00",
+        "result": {
+          "action": "WAIT_FOR_RESOURCES",
+          "node_id": "screen",
+          "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+          "status": "RUNNING",
+          "timing": {
+            "contract_sha256": "f8abc137efbf7aa69f62101de6789014be7f2958cfea18b2767e93aebf4b6436",
+            "execution_seconds": 30654.02098917961,
+            "queue_seconds": 12370.614435434341,
+            "queue_time_policy": "exclude_resource_wait",
+            "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+            "transaction_id": "2026-12-20_dsainet_spatial_response_split_r1-tx",
+            "waiting_for_resources": true,
+            "wall_seconds": 43024.63542461395
+          }
+        }
+      },
+      {
+        "operation": "probe",
+        "recorded_at": "2026-12-21T00:16:42.864707+00:00",
+        "result": {
+          "action": "WAIT_FOR_RESOURCES",
+          "node_id": "screen",
+          "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+          "status": "RUNNING",
+          "timing": {
+            "contract_sha256": "f8abc137efbf7aa69f62101de6789014be7f2958cfea18b2767e93aebf4b6436",
+            "execution_seconds": 30654.63739657402,
+            "queue_seconds": 15970.094908475876,
+            "queue_time_policy": "exclude_resource_wait",
+            "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+            "transaction_id": "2026-12-20_dsainet_spatial_response_split_r1-tx",
+            "waiting_for_resources": true,
+            "wall_seconds": 46624.732305049896
+          }
+        }
+      },
+      {
+        "operation": "probe",
+        "recorded_at": "2026-12-21T01:16:53.647367+00:00",
+        "result": {
+          "action": "RECONCILE_SAME_NODE",
+          "node_id": "screen",
+          "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+          "status": "RUNNING",
+          "timing": {
+            "contract_sha256": "f8abc137efbf7aa69f62101de6789014be7f2958cfea18b2767e93aebf4b6436",
+            "execution_seconds": 32974.168016672134,
+            "queue_seconds": 17261.496628284454,
+            "queue_time_policy": "exclude_resource_wait",
+            "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+            "transaction_id": "2026-12-20_dsainet_spatial_response_split_r1-tx",
+            "waiting_for_resources": false,
+            "wall_seconds": 50235.66464495659
+          }
+        }
+      },
+      {
+        "operation": "probe",
+        "recorded_at": "2026-12-21T02:16:47.584375+00:00",
+        "result": {
+          "action": "RECONCILE_SAME_NODE",
+          "node_id": "screen",
+          "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+          "status": "RUNNING",
+          "timing": {
+            "contract_sha256": "f8abc137efbf7aa69f62101de6789014be7f2958cfea18b2767e93aebf4b6436",
+            "execution_seconds": 36551.63001155853,
+            "queue_seconds": 17278.31380057335,
+            "queue_time_policy": "exclude_resource_wait",
+            "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+            "transaction_id": "2026-12-20_dsainet_spatial_response_split_r1-tx",
+            "waiting_for_resources": false,
+            "wall_seconds": 53829.94381213188
+          }
+        }
+      },
+      {
+        "operation": "probe",
+        "recorded_at": "2026-12-21T03:16:52.670268+00:00",
+        "result": {
+          "action": "RECONCILE_SAME_NODE",
+          "node_id": "screen",
+          "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+          "status": "RUNNING",
+          "timing": {
+            "contract_sha256": "f8abc137efbf7aa69f62101de6789014be7f2958cfea18b2767e93aebf4b6436",
+            "execution_seconds": 40156.73754930496,
+            "queue_seconds": 17278.31380057335,
+            "queue_time_policy": "exclude_resource_wait",
+            "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+            "transaction_id": "2026-12-20_dsainet_spatial_response_split_r1-tx",
+            "waiting_for_resources": false,
+            "wall_seconds": 57435.05134987831
+          }
+        }
+      },
+      {
+        "operation": "probe",
+        "recorded_at": "2026-12-21T04:36:04.393639+00:00",
+        "result": {
+          "action": "WAIT_FOR_RESOURCES",
+          "node_id": "screen",
+          "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+          "status": "RUNNING",
+          "timing": {
+            "contract_sha256": "f8abc137efbf7aa69f62101de6789014be7f2958cfea18b2767e93aebf4b6436",
+            "execution_seconds": 43255.12909388542,
+            "queue_seconds": 18929.92220711708,
+            "queue_time_policy": "exclude_resource_wait",
+            "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+            "transaction_id": "2026-12-20_dsainet_spatial_response_split_r1-tx",
+            "waiting_for_resources": true,
+            "wall_seconds": 62185.0513010025
+          }
+        }
+      },
+      {
+        "operation": "probe",
+        "recorded_at": "2026-12-21T05:35:43.849057+00:00",
+        "result": {
+          "action": "RECONCILE_SAME_NODE",
+          "node_id": "screen",
+          "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+          "status": "RUNNING",
+          "timing": {
+            "contract_sha256": "f8abc137efbf7aa69f62101de6789014be7f2958cfea18b2767e93aebf4b6436",
+            "execution_seconds": 46553.53139734268,
+            "queue_seconds": 19211.041870117188,
+            "queue_time_policy": "exclude_resource_wait",
+            "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+            "transaction_id": "2026-12-20_dsainet_spatial_response_split_r1-tx",
+            "waiting_for_resources": false,
+            "wall_seconds": 65764.57326745987
+          }
+        }
+      },
+      {
+        "operation": "probe",
+        "recorded_at": "2026-12-21T06:35:34.478934+00:00",
+        "result": {
+          "action": "RECONCILE_SAME_NODE",
+          "node_id": "screen",
+          "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+          "status": "RUNNING",
+          "timing": {
+            "contract_sha256": "f8abc137efbf7aa69f62101de6789014be7f2958cfea18b2767e93aebf4b6436",
+            "execution_seconds": 50144.31974983215,
+            "queue_seconds": 19211.041870117188,
+            "queue_time_policy": "exclude_resource_wait",
+            "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+            "transaction_id": "2026-12-20_dsainet_spatial_response_split_r1-tx",
+            "waiting_for_resources": false,
+            "wall_seconds": 69355.36161994934
+          }
+        }
+      },
+      {
+        "operation": "probe",
+        "recorded_at": "2026-12-21T07:34:51.171416+00:00",
+        "result": {
+          "action": "RECONCILE_SAME_NODE",
+          "node_id": "screen",
+          "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+          "status": "RUNNING",
+          "timing": {
+            "contract_sha256": "f8abc137efbf7aa69f62101de6789014be7f2958cfea18b2767e93aebf4b6436",
+            "execution_seconds": 53701.06851911545,
+            "queue_seconds": 19211.041870117188,
+            "queue_time_policy": "exclude_resource_wait",
+            "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+            "transaction_id": "2026-12-20_dsainet_spatial_response_split_r1-tx",
+            "waiting_for_resources": false,
+            "wall_seconds": 72912.11038923264
+          }
+        }
+      },
+      {
+        "operation": "probe",
+        "recorded_at": "2026-12-21T08:19:55.623478+00:00",
+        "result": {
+          "action": "RECONCILE_SAME_NODE",
+          "node_id": "screen",
+          "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+          "status": "RUNNING",
+          "timing": {
+            "contract_sha256": "f8abc137efbf7aa69f62101de6789014be7f2958cfea18b2767e93aebf4b6436",
+            "execution_seconds": 56365.83544254303,
+            "queue_seconds": 19250.786648750305,
+            "queue_time_policy": "exclude_resource_wait",
+            "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+            "transaction_id": "2026-12-20_dsainet_spatial_response_split_r1-tx",
+            "waiting_for_resources": false,
+            "wall_seconds": 75616.62209129333
+          }
+        }
+      },
+      {
+        "operation": "probe",
+        "recorded_at": "2026-12-21T09:01:33.417304+00:00",
+        "result": {
+          "action": "RECONCILE_SAME_NODE",
+          "node_id": "screen",
+          "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+          "status": "RUNNING",
+          "timing": {
+            "contract_sha256": "f8abc137efbf7aa69f62101de6789014be7f2958cfea18b2767e93aebf4b6436",
+            "execution_seconds": 58825.74340748787,
+            "queue_seconds": 19288.737333536148,
+            "queue_time_policy": "exclude_resource_wait",
+            "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+            "transaction_id": "2026-12-20_dsainet_spatial_response_split_r1-tx",
+            "waiting_for_resources": false,
+            "wall_seconds": 78114.48074102402
+          }
+        }
+      },
+      {
+        "operation": "probe",
+        "recorded_at": "2026-12-21T09:36:33.272052+00:00",
+        "result": {
+          "action": "RECONCILE_SAME_NODE",
+          "node_id": "screen",
+          "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+          "status": "RUNNING",
+          "timing": {
+            "contract_sha256": "f8abc137efbf7aa69f62101de6789014be7f2958cfea18b2767e93aebf4b6436",
+            "execution_seconds": 60903.423407793045,
+            "queue_seconds": 19310.925628900528,
+            "queue_time_policy": "exclude_resource_wait",
+            "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+            "transaction_id": "2026-12-20_dsainet_spatial_response_split_r1-tx",
+            "waiting_for_resources": false,
+            "wall_seconds": 80214.34903669357
+          }
+        }
+      },
+      {
+        "operation": "probe",
+        "recorded_at": "2026-12-21T10:08:24.578644+00:00",
+        "result": {
+          "action": "RECONCILE_SAME_NODE",
+          "node_id": "screen",
+          "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+          "status": "RUNNING",
+          "timing": {
+            "contract_sha256": "f8abc137efbf7aa69f62101de6789014be7f2958cfea18b2767e93aebf4b6436",
+            "execution_seconds": 62772.99176859856,
+            "queue_seconds": 19352.77317595482,
+            "queue_time_policy": "exclude_resource_wait",
+            "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+            "transaction_id": "2026-12-20_dsainet_spatial_response_split_r1-tx",
+            "waiting_for_resources": false,
+            "wall_seconds": 82125.76494455338
+          }
+        }
+      },
+      {
+        "operation": "probe",
+        "recorded_at": "2026-12-21T10:22:10.801662+00:00",
+        "result": {
+          "action": "RECONCILE_SAME_NODE",
+          "node_id": "screen",
+          "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+          "status": "RUNNING",
+          "timing": {
+            "contract_sha256": "f8abc137efbf7aa69f62101de6789014be7f2958cfea18b2767e93aebf4b6436",
+            "execution_seconds": 63599.23724389076,
+            "queue_seconds": 19352.77317595482,
+            "queue_time_policy": "exclude_resource_wait",
+            "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+            "transaction_id": "2026-12-20_dsainet_spatial_response_split_r1-tx",
+            "waiting_for_resources": false,
+            "wall_seconds": 82952.01041984558
+          }
+        }
+      },
+      {
+        "operation": "probe",
+        "recorded_at": "2026-12-21T10:31:23.186384+00:00",
+        "result": {
+          "action": "RECONCILE_SAME_NODE",
+          "node_id": "screen",
+          "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+          "status": "FAILED",
+          "timing": {
+            "contract_sha256": "f8abc137efbf7aa69f62101de6789014be7f2958cfea18b2767e93aebf4b6436",
+            "execution_seconds": 63680.78253531456,
+            "queue_seconds": 19352.77317595482,
+            "queue_time_policy": "exclude_resource_wait",
+            "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+            "transaction_id": "2026-12-20_dsainet_spatial_response_split_r1-tx",
+            "waiting_for_resources": false,
+            "wall_seconds": 83033.55571126938
+          }
+        }
+      },
+      {
+        "operation": "probe",
+        "recorded_at": "2026-12-21T10:36:49.362187+00:00",
+        "result": {
+          "action": "RECONCILE_SAME_NODE",
+          "node_id": "screen",
+          "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+          "status": "FAILED",
+          "timing": {
+            "contract_sha256": "f8abc137efbf7aa69f62101de6789014be7f2958cfea18b2767e93aebf4b6436",
+            "execution_seconds": 63680.78253531456,
+            "queue_seconds": 19352.77317595482,
+            "queue_time_policy": "exclude_resource_wait",
+            "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+            "transaction_id": "2026-12-20_dsainet_spatial_response_split_r1-tx",
+            "waiting_for_resources": false,
+            "wall_seconds": 83033.55571126938
+          }
+        }
+      },
+      {
+        "operation": "probe",
+        "recorded_at": "2026-12-21T10:37:13.006807+00:00",
+        "result": {
+          "action": "WAIT_FOR_RESOURCES",
+          "node_id": "screen",
+          "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+          "status": "RUNNING",
+          "timing": {
+            "contract_sha256": "f8abc137efbf7aa69f62101de6789014be7f2958cfea18b2767e93aebf4b6436",
+            "execution_seconds": 64482.3762114048,
+            "queue_seconds": 19371.873471021652,
+            "queue_time_policy": "exclude_resource_wait",
+            "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+            "transaction_id": "2026-12-20_dsainet_spatial_response_split_r1-tx",
+            "waiting_for_resources": true,
+            "wall_seconds": 83854.24968242645
+          }
+        }
+      },
+      {
+        "operation": "probe",
+        "recorded_at": "2026-12-21T10:41:43.814738+00:00",
+        "result": {
+          "action": "RECONCILE_SAME_NODE",
+          "node_id": "screen",
+          "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+          "status": "RUNNING",
+          "timing": {
+            "contract_sha256": "f8abc137efbf7aa69f62101de6789014be7f2958cfea18b2767e93aebf4b6436",
+            "execution_seconds": 64736.66552948952,
+            "queue_seconds": 19388.407389879227,
+            "queue_time_policy": "exclude_resource_wait",
+            "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+            "transaction_id": "2026-12-20_dsainet_spatial_response_split_r1-tx",
+            "waiting_for_resources": false,
+            "wall_seconds": 84125.07291936874
+          }
+        }
+      },
+      {
+        "operation": "probe",
+        "recorded_at": "2026-12-21T11:02:22.353814+00:00",
+        "result": {
+          "action": "RECONCILE_SAME_NODE",
+          "node_id": "screen",
+          "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+          "status": "RUNNING",
+          "timing": {
+            "contract_sha256": "f8abc137efbf7aa69f62101de6789014be7f2958cfea18b2767e93aebf4b6436",
+            "execution_seconds": 65939.06997513771,
+            "queue_seconds": 19424.49750328064,
+            "queue_time_policy": "exclude_resource_wait",
+            "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+            "transaction_id": "2026-12-20_dsainet_spatial_response_split_r1-tx",
+            "waiting_for_resources": false,
+            "wall_seconds": 85363.56747841835
+          }
+        }
+      },
+      {
+        "operation": "probe",
+        "recorded_at": "2026-12-21T11:27:13.816846+00:00",
+        "result": {
+          "action": "RECONCILE_SAME_NODE",
+          "node_id": "screen",
+          "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+          "status": "RUNNING",
+          "timing": {
+            "contract_sha256": "f8abc137efbf7aa69f62101de6789014be7f2958cfea18b2767e93aebf4b6436",
+            "execution_seconds": 67430.58502674103,
+            "queue_seconds": 19424.49750328064,
+            "queue_time_policy": "exclude_resource_wait",
+            "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+            "transaction_id": "2026-12-20_dsainet_spatial_response_split_r1-tx",
+            "waiting_for_resources": false,
+            "wall_seconds": 86855.08253002167
+          }
+        }
+      },
+      {
+        "operation": "probe",
+        "recorded_at": "2026-12-21T11:40:37.001439+00:00",
+        "result": {
+          "action": "WAIT_FOR_RESOURCES",
+          "node_id": "screen",
+          "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+          "status": "RUNNING",
+          "timing": {
+            "contract_sha256": "f8abc137efbf7aa69f62101de6789014be7f2958cfea18b2767e93aebf4b6436",
+            "execution_seconds": 68143.53429412842,
+            "queue_seconds": 19514.740869998932,
+            "queue_time_policy": "exclude_resource_wait",
+            "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+            "transaction_id": "2026-12-20_dsainet_spatial_response_split_r1-tx",
+            "waiting_for_resources": true,
+            "wall_seconds": 87658.27516412735
+          }
+        }
+      },
+      {
+        "operation": "probe",
+        "recorded_at": "2026-12-21T11:55:54.240767+00:00",
+        "result": {
+          "action": "RECONCILE_SAME_NODE",
+          "node_id": "screen",
+          "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+          "status": "RUNNING",
+          "timing": {
+            "contract_sha256": "f8abc137efbf7aa69f62101de6789014be7f2958cfea18b2767e93aebf4b6436",
+            "execution_seconds": 68731.60027313232,
+            "queue_seconds": 19843.93002796173,
+            "queue_time_policy": "exclude_resource_wait",
+            "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+            "transaction_id": "2026-12-20_dsainet_spatial_response_split_r1-tx",
+            "waiting_for_resources": false,
+            "wall_seconds": 88575.53030109406
+          }
+        }
+      },
+      {
+        "operation": "probe",
+        "recorded_at": "2026-12-21T12:21:29.346137+00:00",
         "result": {
           "action": "FETCH_VERIFY_INTAKE",
-          "run_id": "2026-12-20_dsainet_wave_axis_tokenizer_r1-full-w1",
+          "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
           "scientific_stop_boundary": "NEXT_SCIENTIFIC_DECISION",
           "timing": {
-            "contract_sha256": "f5a506e8f669c6a1c5aa6fad8e30f0583c4de14c298cb6a9749f76f78985cb33",
-            "execution_seconds": 1128.2412691116333,
-            "queue_seconds": 4.1227569580078125,
+            "contract_sha256": "f8abc137efbf7aa69f62101de6789014be7f2958cfea18b2767e93aebf4b6436",
+            "execution_seconds": 69815.90908646584,
+            "queue_seconds": 20248.49651670456,
             "queue_time_policy": "exclude_resource_wait",
-            "run_id": "2026-12-20_dsainet_wave_axis_tokenizer_r1-full-w1",
-            "transaction_id": "2026-12-20_dsainet_wave_axis_tokenizer_r1-tx",
+            "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+            "stopped_gap_charged_seconds": 798.5113205909729,
+            "transaction_id": "2026-12-20_dsainet_spatial_response_split_r1-tx",
             "waiting_for_resources": false,
-            "wall_seconds": 1132.364026069641
+            "wall_seconds": 90064.4056031704
           }
         }
       },
       {
         "operation": "fetch",
-        "recorded_at": "2026-12-20T09:28:57.765060+00:00",
+        "recorded_at": "2026-12-21T12:24:53.762018+00:00",
         "result": {
-          "analysis_receipt_sha256": "cafffc45d42785b5d67b1a5f2773547321f6c774316b4af68ecac039e61083cb",
-          "artifact_manifest_sha256": "30ee51fd4f86e327ead277c509dc807c2e7036fb86f9195152d106c67fe5b963",
-          "contract_sha256": "f5a506e8f669c6a1c5aa6fad8e30f0583c4de14c298cb6a9749f76f78985cb33",
+          "analysis_receipt_sha256": "b38d1c58175cbe46bbb95f714ffa169b5ad3682e7b65ec81f64a482d41fb6dc9",
+          "artifact_manifest_sha256": "2f743228e1a6c246cb3ea6fb3873171fb6d06be416564a2ed6b775dec08653a5",
+          "contract_sha256": "f8abc137efbf7aa69f62101de6789014be7f2958cfea18b2767e93aebf4b6436",
           "full_payload_local": false,
           "intake_scope": "analysis_v1",
-          "run_id": "2026-12-20_dsainet_wave_axis_tokenizer_r1-full-w1",
-          "transaction_id": "2026-12-20_dsainet_wave_axis_tokenizer_r1-tx",
-          "transfer_bytes": 3247500,
+          "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+          "transaction_id": "2026-12-20_dsainet_spatial_response_split_r1-tx",
+          "transfer_bytes": 16708878,
           "verified": true
         }
       }
@@ -4853,6 +5534,33 @@
       },
       "closing_status": "COMPLETE_MAX_ROUNDS",
       "closure_reason": "User explicitly restored autonomous continuous screening, technical recovery and per-study budgeting. One independent DSAINet structural candidate for ordinary development, same single selector and vetted partial B0. Pause on credible positive, preserve closed family boundaries."
+    },
+    {
+      "campaign_id": "dsainet-wave-axis-tokenizer-r1-20261220",
+      "closed_at": "2026-12-20T11:12:30.832814+00:00",
+      "closing_decision": {
+        "decision": "NO_SIGNAL",
+        "disposition": "NO_SIGNAL",
+        "prediction_review_status": "NO_EXACT_ALERT",
+        "round_id": "dsainet-wave-axis-tokenizer-r1"
+      },
+      "closing_round": "dsainet-wave-axis-tokenizer-r1",
+      "closing_run": {
+        "analysis_receipt_sha256": "cafffc45d42785b5d67b1a5f2773547321f6c774316b4af68ecac039e61083cb",
+        "artifact_manifest_sha256": "30ee51fd4f86e327ead277c509dc807c2e7036fb86f9195152d106c67fe5b963",
+        "contract_sha256": "f5a506e8f669c6a1c5aa6fad8e30f0583c4de14c298cb6a9749f76f78985cb33",
+        "full_payload_local": false,
+        "intake_path": "results/logs/remote/2026-12-20_dsainet_wave_axis_tokenizer_r1-full-w1",
+        "intake_scope": "analysis_v1",
+        "run_id": "2026-12-20_dsainet_wave_axis_tokenizer_r1-full-w1",
+        "run_status": "complete",
+        "transaction_id": "2026-12-20_dsainet_wave_axis_tokenizer_r1-tx",
+        "transfer_bytes": 3247500,
+        "verified": true,
+        "verified_at": null
+      },
+      "closing_status": "COMPLETE_MAX_ROUNDS",
+      "closure_reason": "User explicitly restored autonomous continuous screening, technical recovery and per-study budgeting. One independent DSAINet structural candidate for the existing exposed PN 109 fixed ten-fold development protocol, full contemporaneous B0 P C, same single selector and protections. Pause on credible positive, preserve closed family boundaries."
     }
   ],
   "automatic_follow_up": false,
@@ -4952,8 +5660,8 @@
     "allowed_transitions": [
       "SCREEN_NEW"
     ],
-    "authorization_reason": "User explicitly restored autonomous continuous screening, technical recovery and per-study budgeting. One independent DSAINet structural candidate for ordinary development, same single selector and vetted partial B0. Pause on credible positive, preserve closed family boundaries.",
-    "campaign_id": "dsainet-wave-axis-tokenizer-r1-20261220",
+    "authorization_reason": "User explicitly restored autonomous continuous screening, technical recovery and per-study budgeting. One independent DSAINet structural candidate for the existing exposed PN 109 fixed ten-fold development protocol, full contemporaneous B0 P C, same single selector and protections. Pause on credible positive, preserve closed family boundaries.",
+    "campaign_id": "dsainet-spatial-response-split-r1-20261220",
     "continuation_policy_version": "evidence_to_design_v1",
     "decision_policy": "stop_at_positive",
     "execution_authorization": {
@@ -4967,37 +5675,37 @@
       "allowed_transitions": [
         "SCREEN_NEW"
       ],
-      "authorization_ref": "ai4s/programs/dsainet/research/wave_axis_tokenizer_20261220/AUTHORIZATION.md",
-      "campaign_id": "dsainet-wave-axis-tokenizer-r1-20261220",
+      "authorization_ref": "ai4s/programs/dsainet/research/spatial_response_split_20261220/AUTHORIZATION.md",
+      "campaign_id": "dsainet-spatial-response-split-r1-20261220",
       "executor_id": "lab10",
-      "recorded_at": "2026-12-20T09:00:13.585357+00:00",
+      "recorded_at": "2026-12-20T11:12:38.840754+00:00",
       "research_scope": {
         "allow_new_module": true,
         "allowed_module_ids": [
-          "dsainet.wave-axis-tokenizer.r1"
+          "dsainet.spatial-response-split.r1"
         ],
         "allowed_stages": [
-          "DSAINET_NINE_FOLD_UTILITY_V2"
+          "DSAINET_SPATIAL_RESPONSE_V1"
         ],
-        "data_scope_id": "bnci001-cue4-exposed-nine-contexts-fit5-select2-audit1-excluded1",
-        "question_id": "wave-and-axis-encoding-before-temporal-averaging"
+        "data_scope_id": "physionet-mi-109-exposed-fixed10-source-rotation",
+        "question_id": "read-spatial-correction-as-adjustable-waveform-and-amplitude"
       },
-      "source_sha256": "61e23d9851960ce69a97319a645f8510484dc816bc161e53630d0b72bb48ab66"
+      "source_sha256": "c99ae7130a05b5362c2d58152ff1e3d9ff8d128cb1ee8a036e03624c6c21498c"
     },
     "governance_chain_id": "dsainet-transaction-v4.7",
     "invalid_behavior": "fail_closed_without_advancing",
     "positive_signal_behavior": "pause_for_human_review",
     "purpose": "user-authorized bounded AI4S campaign",
     "queue_accounting": {
-      "2026-12-20_dsainet_wave_axis_tokenizer_r1-full-w1": {
-        "contract_sha256": "f5a506e8f669c6a1c5aa6fad8e30f0583c4de14c298cb6a9749f76f78985cb33",
-        "queue_seconds": 4.1227569580078125,
-        "run_id": "2026-12-20_dsainet_wave_axis_tokenizer_r1-full-w1",
-        "transaction_id": "2026-12-20_dsainet_wave_axis_tokenizer_r1-tx"
+      "2026-12-20_dsainet_spatial_response_split_r1-full-w1": {
+        "contract_sha256": "f8abc137efbf7aa69f62101de6789014be7f2958cfea18b2767e93aebf4b6436",
+        "queue_seconds": 20248.49651670456,
+        "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
+        "transaction_id": "2026-12-20_dsainet_spatial_response_split_r1-tx"
       }
     },
     "round_decisions": [],
-    "started_at": "2026-12-20T09:00:02.711029+00:00"
+    "started_at": "2026-12-20T11:12:30.832814+00:00"
   },
   "capacity_calibration_recovery": {
     "added_budget_seconds": 0,
@@ -19706,6 +20414,122 @@
           }
         ]
       }
+    },
+    {
+      "decision": {
+        "decision": "NO_SIGNAL",
+        "disposition": "NO_SIGNAL",
+        "prediction_review_status": "NO_EXACT_ALERT",
+        "round_id": "dsainet-wave-axis-tokenizer-r1"
+      },
+      "decision_record": "ai4s/programs/dsainet/research/dsainet-wave-axis-tokenizer-r1_decision.yaml",
+      "evidence_id": "AI4S-DSAINET-dsainet-wave-axis-tokenizer-r1",
+      "round_id": "dsainet-wave-axis-tokenizer-r1",
+      "run": {
+        "bundle_id": "2026-12-20_dsainet_wave_axis_tokenizer_r1_bundle",
+        "dispatch_status": "REMOTE_ACCEPTED",
+        "estimated_training_hours": 29.0,
+        "execution_mode": "user_managed",
+        "executor_id": "lab10",
+        "planned_units": 49,
+        "recorded_at": "2026-12-20T09:03:27.305134+00:00",
+        "round_id": "dsainet-wave-axis-tokenizer-r1",
+        "run_prefix": "2026-12-20_dsainet_wave_axis_tokenizer_r1",
+        "transaction_operations": [
+          {
+            "operation": "upload",
+            "recorded_at": "2026-12-20T09:05:42.297822+00:00",
+            "result": {
+              "action": "UPLOADED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-12-20_dsainet_wave_axis_tokenizer_r1-full-w1"
+            }
+          },
+          {
+            "operation": "launch",
+            "recorded_at": "2026-12-20T09:05:49.908994+00:00",
+            "result": {
+              "action": "SUBMISSION_SENT_NOT_VERIFIED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-12-20_dsainet_wave_axis_tokenizer_r1-full-w1"
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-12-20T09:06:00.676203+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "smoke",
+              "run_id": "2026-12-20_dsainet_wave_axis_tokenizer_r1-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "f5a506e8f669c6a1c5aa6fad8e30f0583c4de14c298cb6a9749f76f78985cb33",
+                "execution_seconds": 7.961559772491455,
+                "queue_seconds": 0.9957921504974365,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-12-20_dsainet_wave_axis_tokenizer_r1-full-w1",
+                "transaction_id": "2026-12-20_dsainet_wave_axis_tokenizer_r1-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 8.957351922988892
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-12-20T09:22:38.643227+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "screen",
+              "run_id": "2026-12-20_dsainet_wave_axis_tokenizer_r1-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "f5a506e8f669c6a1c5aa6fad8e30f0583c4de14c298cb6a9749f76f78985cb33",
+                "execution_seconds": 1004.5837123394012,
+                "queue_seconds": 1.942453384399414,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-12-20_dsainet_wave_axis_tokenizer_r1-full-w1",
+                "transaction_id": "2026-12-20_dsainet_wave_axis_tokenizer_r1-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 1006.5261657238007
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-12-20T09:27:03.207737+00:00",
+            "result": {
+              "action": "FETCH_VERIFY_INTAKE",
+              "run_id": "2026-12-20_dsainet_wave_axis_tokenizer_r1-full-w1",
+              "scientific_stop_boundary": "NEXT_SCIENTIFIC_DECISION",
+              "timing": {
+                "contract_sha256": "f5a506e8f669c6a1c5aa6fad8e30f0583c4de14c298cb6a9749f76f78985cb33",
+                "execution_seconds": 1128.2412691116333,
+                "queue_seconds": 4.1227569580078125,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-12-20_dsainet_wave_axis_tokenizer_r1-full-w1",
+                "transaction_id": "2026-12-20_dsainet_wave_axis_tokenizer_r1-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 1132.364026069641
+              }
+            }
+          },
+          {
+            "operation": "fetch",
+            "recorded_at": "2026-12-20T09:28:57.765060+00:00",
+            "result": {
+              "analysis_receipt_sha256": "cafffc45d42785b5d67b1a5f2773547321f6c774316b4af68ecac039e61083cb",
+              "artifact_manifest_sha256": "30ee51fd4f86e327ead277c509dc807c2e7036fb86f9195152d106c67fe5b963",
+              "contract_sha256": "f5a506e8f669c6a1c5aa6fad8e30f0583c4de14c298cb6a9749f76f78985cb33",
+              "full_payload_local": false,
+              "intake_scope": "analysis_v1",
+              "run_id": "2026-12-20_dsainet_wave_axis_tokenizer_r1-full-w1",
+              "transaction_id": "2026-12-20_dsainet_wave_axis_tokenizer_r1-tx",
+              "transfer_bytes": 3247500,
+              "verified": true
+            }
+          }
+        ]
+      }
     }
   ],
   "continuation_history": [
@@ -33388,7 +34212,7 @@
     "decision": "NO_SIGNAL",
     "disposition": "NO_SIGNAL",
     "prediction_review_status": "NO_EXACT_ALERT",
-    "round_id": "dsainet-query-set-attention-r1"
+    "round_id": "dsainet-wave-axis-tokenizer-r1"
   },
   "last_ds07_activation": {
     "authorization_id": "DS07-R1-SCIENCE1-266H-20261102",
@@ -34917,8 +35741,8 @@
     "standard_verified_intake": false
   },
   "last_round_evidence": {
-    "decision_record": "ai4s/programs/dsainet/research/dsainet-query-set-attention-r1_decision.yaml",
-    "evidence_id": "AI4S-DSAINET-dsainet-query-set-attention-r1",
+    "decision_record": "ai4s/programs/dsainet/research/dsainet-wave-axis-tokenizer-r1_decision.yaml",
+    "evidence_id": "AI4S-DSAINET-dsainet-wave-axis-tokenizer-r1",
     "role": "exact_negative_boundary"
   },
   "last_status_check": {
@@ -34955,16 +35779,16 @@
     "technical_acceptance": "PASS_OFFLINE_REPLAY"
   },
   "last_verified_intake": {
-    "analysis_receipt_sha256": "cafffc45d42785b5d67b1a5f2773547321f6c774316b4af68ecac039e61083cb",
-    "artifact_manifest_sha256": "30ee51fd4f86e327ead277c509dc807c2e7036fb86f9195152d106c67fe5b963",
-    "contract_sha256": "f5a506e8f669c6a1c5aa6fad8e30f0583c4de14c298cb6a9749f76f78985cb33",
+    "analysis_receipt_sha256": "b38d1c58175cbe46bbb95f714ffa169b5ad3682e7b65ec81f64a482d41fb6dc9",
+    "artifact_manifest_sha256": "2f743228e1a6c246cb3ea6fb3873171fb6d06be416564a2ed6b775dec08653a5",
+    "contract_sha256": "f8abc137efbf7aa69f62101de6789014be7f2958cfea18b2767e93aebf4b6436",
     "full_payload_local": false,
-    "intake_path": "results/logs/remote/2026-12-20_dsainet_wave_axis_tokenizer_r1-full-w1",
+    "intake_path": "results/logs/remote/2026-12-20_dsainet_spatial_response_split_r1-full-w1",
     "intake_scope": "analysis_v1",
-    "run_id": "2026-12-20_dsainet_wave_axis_tokenizer_r1-full-w1",
+    "run_id": "2026-12-20_dsainet_spatial_response_split_r1-full-w1",
     "run_status": "complete",
-    "transaction_id": "2026-12-20_dsainet_wave_axis_tokenizer_r1-tx",
-    "transfer_bytes": 3247500,
+    "transaction_id": "2026-12-20_dsainet_spatial_response_split_r1-tx",
+    "transfer_bytes": 16708878,
     "verified": true,
     "verified_at": null
   },
@@ -36030,10 +36854,10 @@
     "continue_after_positive": false,
     "max_rounds": 1,
     "monitor": "blocking",
-    "night_budget_hours": 32.0,
+    "night_budget_hours": 78.0,
     "queue_time_policy": "exclude_resource_wait",
     "round_index": 0,
-    "started_at": "2026-12-20T09:00:02.711029+00:00"
+    "started_at": "2026-12-20T11:12:30.832814+00:00"
   },
   "schema_version": "mieeg-ai4s-state-v1",
   "scientific_interpretation": {
@@ -36094,7 +36918,7 @@
     "total_hours": 276,
     "transaction_ceiling_hours": 47
   },
-  "updated_at": "2026-12-20T09:29:18.738716+00:00",
+  "updated_at": "2026-12-21T12:25:17.225919+00:00",
   "user_pause": {
     "archive_reason": "解除 PhysioNet 用户暂停：恢复指令见本轮 AUTHORIZATION.md。",
     "archived": true,
@@ -36109,8 +36933,8 @@
     ]
   },
   "v3_follow_up": {
-    "decision_record": "ai4s/programs/dsainet/research/dsainet-query-set-attention-r1_decision.yaml",
-    "evidence_id": "AI4S-DSAINET-dsainet-query-set-attention-r1",
+    "decision_record": "ai4s/programs/dsainet/research/dsainet-wave-axis-tokenizer-r1_decision.yaml",
+    "evidence_id": "AI4S-DSAINET-dsainet-wave-axis-tokenizer-r1",
     "next_design": null,
     "reason": "round_limit"
   },
