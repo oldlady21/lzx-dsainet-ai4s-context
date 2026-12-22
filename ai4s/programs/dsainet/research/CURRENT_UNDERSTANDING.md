@@ -2,7 +2,13 @@
 
 ## 当前研究判断
 
-2026-12-20，[原生已选点的相对空间校正](relative_modes_review_20261220/RESULT.md)未支持按人群空间偏差改变时间核。[波形与强度分解](relative_modes_review_20261220/GAIN_RESULT.md)显示，基于拟合人和单条输入二阶矩的固定处理在 001 只 +.521 pp，逐导 +.535 且完整处理靠 A09。PN 源人折均 +1.426，等人 +1.415，形状、幅值两项都有，去一人至少 +1.33。只在原拟合／源验证，受源选点、首段提示、任务差异影响。停止把固定滤波本身当 A。[外审处置](relative_modes_review_20261220/DISPOSITION.md)后先比较[原生、逐行独立学习波形和强度改变量、固定校正](spatial_response_split_20261220/research_brief.md)，专问从头训练是否还有超过预处理的收益。两项几乎相加和任务分跑次是反例，同剂量学习能否替代仍待区分。
+2026-12-22，**完整校正 F 的波形作用在两库选点源人上可见，稳定的跨导分类增量尚未确立。暂不列为创新 A 主攻。** [001 同期九折三臂](spatial_001_20261222/RESULT_ANALYSIS.md)以原生 B0 和逐导 D 分开检验整法与增量。F−B0 +0.270 pp（+2.373 / −1.833），F−D +0.318（−0.019 / +0.656），两者均过保护，均未过均差和两次严格正向，[登记 NO_SIGNAL](dsainet-spatial-001-r1_decision.yaml)。前者 5 人正，后者 6 人正，各仅 2 人两次都正。F−D 合计净多 33 次，A01 一人多 131 次，A08 少 86 次。两项 NLL 都更高。三臂都能拟合，无改选或延长训练依据。
+
+[PN 专项](spatial_diagonal_20261221/RESULT_ANALYSIS.md)的整法收益限于同一已暴露 109 人十折。种子 2、3 的 F（旧 C）、D 对[原生](branch_relation_20261219/RESULT_ANALYSIS.md) +2.118、+1.408 pp，F−D +0.710 且 14 人退至少 5 点，超过上限 12，[原判 NO_SIGNAL](dsainet-spatial-diagonal-r1_decision.yaml)。种子 0、1 复用上轮 F、B0，仅补 D。四次 F−D 都正、NLL 都降，描述 +1.086 不改判。两批个人增量相关仅 0.019。主批双拳双脚组内 +1.896，左右拳 +0.137，右拳召回 −2.907。[PN 结果意见](spatial_diagonal_20261221/result_review/DISPOSITION.md)仍适用。
+
+[001](spatial_001_20261222/SOURCE_DIAGNOSTICS.json)和 [PN](spatial_diagonal_20261221/SOURCE_REPLAY.json)在 F / D 已选权重下换入 F 波形的源侧边际分别为 +0.924 / +0.581 和 +0.697 / +0.591 pp。PN 的 D 权重上组内只余 +0.029。001 左手对脚条件排序改善，四类直接互错却增加。两库角色与任务不同，不合并。[复核及处置](spatial_001_20261222/result_review/DISPOSITION.md)保留波形线索和 F、D 参照，收束现有实例。重开须有新预测，能在不参与拟合与选点的合规开发角色中区分同幅值下波形重混合与普通收缩，兼顾四类首位、真类概率和个人风险。不追种子、不补审计、不据源响应分人。
+
+[上轮三臂](spatial_response_split_20261220/RESULT_ANALYSIS.md)的开发 [SCREEN_POSITIVE](dsainet-spatial-response-split-r1_decision.yaml) 保留。种子 0、1，P、固定 C 相对原生 +2.146、+2.169 pp，P−C −0.022。额外学习两个剂量尚无增量依据，仍暂缓 P。[前次外审](spatial_response_split_20261220/result_review/DISPOSITION.md)限定跑次、提示与重复暴露。[原空间方向](relative_modes_review_20261220/RESULT.md)未支持改时间核。[原生点源侧拆分](relative_modes_review_20261220/GAIN_RESULT.md)的完整与逐导增益，在 PN 为 +1.415 / +0.676，001 为 +0.521 / +0.535，001 完整收益依赖 A09。两库不互推。它们用于[立题](relative_modes_review_20261220/DISPOSITION.md)、[三臂](spatial_response_split_20261220/research_brief.md)和[本次机制对照](spatial_diagonal_20261221/research_brief.md)，不与审计分数合并。保留[时差路线的关闭边界](action_structure_review_20261220/DISPOSITION.md)。
 
 2026-12-20，[跨轮复核](trial_clock_review_20261220/DISPOSITION.md)覆盖波形与无向轴。停止由类别共同波形给全窗估时。用原拟合人二阶矩加岭的逆作[类均值内积](trial_clock_review_20261220/PRECISION.md)，001／PN 源人 ACC 32.60→44.78／36.65→50.18%，六对 AUC +.145／+.116，均胜仅去全导均值。逐条、分带调整均未稳胜。不能当作 B0 增量，首段和提示仍是重要限制。[类差波形的前两轴](trial_clock_review_20261220/RANK.md)在 001 不及余空间的组内排序，去两轴后段协方差不稳胜错配。停止只用该平面或只让偶部排除该平面的设计。保留完整空间混合，先检验相对人群的空间变化能否为时间滤波提供条件。
 

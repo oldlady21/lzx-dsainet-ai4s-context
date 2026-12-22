@@ -6,7 +6,7 @@
     "不自动递归补齐引用；未公开引用见每库SYNC_MANIFEST.json。",
     "不上传凭据、SSH配置、数据集、checkpoint、原始预测、机器日志或完整实验目录。"
   ],
-  "exported_at": "2026-12-21T12:36:47.662422+00:00",
+  "exported_at": "2026-12-22T09:35:58.704981+00:00",
   "files": [
     {
       "bytes": 12158,
@@ -202,24 +202,24 @@
       "source_sha256": "8835b27d84df860eafbe5e51b6f3588d39e5eb1bc36b2f79bd22f4c4f8501b46"
     },
     {
-      "bytes": 59017,
+      "bytes": 61193,
       "path": "ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md",
-      "public_git_blob_sha1": "77c895ced86b22b08401efd57b0d3d7898d6a928",
-      "public_sha256": "0feeb42929f224663a802b90bce42478fa4fd8626c493654eee106316f49d304",
+      "public_git_blob_sha1": "5d553b16ba6948deca95c6b0a8588f98a37d13d5",
+      "public_sha256": "7f17efdbdbcd04de89d6fcf56253e520845a2ecacfebab070c49c9c1be3054df",
       "redactions": {},
-      "source_sha256": "0feeb42929f224663a802b90bce42478fa4fd8626c493654eee106316f49d304"
+      "source_sha256": "7f17efdbdbcd04de89d6fcf56253e520845a2ecacfebab070c49c9c1be3054df"
     },
     {
-      "bytes": 1004264,
+      "bytes": 1007172,
       "path": "ai4s/programs/dsainet/research/EVIDENCE_INDEX.yaml",
-      "public_git_blob_sha1": "22eb950fa441f8e0efe7f1067101b2393f7654ba",
-      "public_sha256": "c092e1e0f07893ef6f2ffa944371a3e55237f9267bea346a3663de33cc708f77",
+      "public_git_blob_sha1": "34ff157ecbe84019a18cde1a24b3b40dc69c5bcc",
+      "public_sha256": "3c56dd806886e3eb7bd50e4566ad646c98dfbfdefb131ad4f26e73b46be76838",
       "redactions": {
         "machine_field": 19,
         "unix_home_path": 8,
         "workspace_prefix": 7
       },
-      "source_sha256": "312cc9996474827fbd75fe50ba8193587f10e56819ade9fa6501b1538c73da98"
+      "source_sha256": "01ccbf3d008c36e67f9aaa8f3c901b686d00cf82dee54ef84323d947f41d0fbd"
     },
     {
       "bytes": 1743,
@@ -230,17 +230,17 @@
       "source_sha256": "b5b829a3df10efe0ad7b24921dbd7ebdac89b791891217219c7ee6f0458e66e8"
     },
     {
-      "bytes": 1641470,
+      "bytes": 1663999,
       "path": "ai4s/programs/dsainet/research/STATE.yaml",
-      "public_git_blob_sha1": "4ba83547aee01d1b8b55dd1a3639f28df547c683",
-      "public_sha256": "ab09eb15d4b5bddcfcfcb850db4367c1c70eae7da6a42479200784092168c1fd",
+      "public_git_blob_sha1": "9d37f543066be4f5233f56143d85d4b2b7b4ecab",
+      "public_sha256": "f5871d6753922b48c54f2d38b9c3f3f5cc8cd78e869499bd795832f9ab7b8b64",
       "redactions": {
         "host_alias": 7,
-        "machine_field": 362,
+        "machine_field": 366,
         "unix_home_path": 9,
         "workspace_prefix": 7
       },
-      "source_sha256": "33535049d98934698f410c5c04737cd8f13765946e6a2a188fc7cee10c9bf832"
+      "source_sha256": "e4fc4b95a19c1f43cad45be7003d8e2bdcae2d09779496c8b68c5c69c83e5fe9"
     },
     {
       "bytes": 10572,
@@ -579,17 +579,14 @@
   "observed_local_state": {
     "dsainet": {
       "active_operation": null,
-      "active_run": {
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "round_id": "dsainet-spatial-response-split-r1"
-      },
-      "paused": false,
+      "active_run": null,
+      "paused": true,
       "source_in_this_repository": true,
       "source_path": "ai4s/programs/dsainet/research/STATE.yaml",
       "source_public_url": "https://github.com/oldlady21/lzx-dsainet-ai4s-context/blob/main/ai4s/programs/dsainet/research/STATE.yaml",
-      "source_sha256": "33535049d98934698f410c5c04737cd8f13765946e6a2a188fc7cee10c9bf832",
-      "source_updated_at": "2026-12-21T12:25:17.225919+00:00",
-      "status": "ANALYZING"
+      "source_sha256": "e4fc4b95a19c1f43cad45be7003d8e2bdcae2d09779496c8b68c5c69c83e5fe9",
+      "source_updated_at": "2026-12-22T08:11:29.604475+00:00",
+      "status": "COMPLETE_MAX_ROUNDS"
     }
   },
   "policy_version": "public-documents-v1",
@@ -617,7 +614,7 @@
     "ai4s/prompts/LEVEL2_EXECUTION_v4.1.md",
     "ai4s/prompts/LEVEL2_EXECUTION_v4.2.md"
   ],
-  "snapshot_id": "2ea40efdf5787f749c9369d61b857a4e284c33cdb843eef42f88b0772b65dd1c",
+  "snapshot_id": "4843614522438ab38c56fd90d78fda69e67a167bc35df210fe03ec8d0873e172",
   "unpublished_references": [
     {
       "from": "AGENTS.md",
@@ -3137,7 +3134,19 @@
     },
     {
       "from": "ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/dsainet/research/dsainet-spatial-001-r1_decision.yaml"
+    },
+    {
+      "from": "ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md",
       "not_in_snapshot": "ai4s/programs/dsainet/research/dsainet-spatial-axis-delay-r1_decision.yaml"
+    },
+    {
+      "from": "ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/dsainet/research/dsainet-spatial-diagonal-r1_decision.yaml"
+    },
+    {
+      "from": "ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/dsainet/research/dsainet-spatial-response-split-r1_decision.yaml"
     },
     {
       "from": "ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md",
@@ -3493,6 +3502,18 @@
     },
     {
       "from": "ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/dsainet/research/spatial_001_20261222/RESULT_ANALYSIS.md"
+    },
+    {
+      "from": "ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/dsainet/research/spatial_001_20261222/SOURCE_DIAGNOSTICS.json"
+    },
+    {
+      "from": "ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/dsainet/research/spatial_001_20261222/result_review/DISPOSITION.md"
+    },
+    {
+      "from": "ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md",
       "not_in_snapshot": "ai4s/programs/dsainet/research/spatial_axis_delay_20261215/RESULT_ANALYSIS.md"
     },
     {
@@ -3505,11 +3526,35 @@
     },
     {
       "from": "ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/dsainet/research/spatial_diagonal_20261221/RESULT_ANALYSIS.md"
+    },
+    {
+      "from": "ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/dsainet/research/spatial_diagonal_20261221/SOURCE_REPLAY.json"
+    },
+    {
+      "from": "ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/dsainet/research/spatial_diagonal_20261221/research_brief.md"
+    },
+    {
+      "from": "ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/dsainet/research/spatial_diagonal_20261221/result_review/DISPOSITION.md"
+    },
+    {
+      "from": "ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md",
       "not_in_snapshot": "ai4s/programs/dsainet/research/spatial_projection_replication_20261202/analysis/REPORT.md"
     },
     {
       "from": "ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/dsainet/research/spatial_response_split_20261220/RESULT_ANALYSIS.md"
+    },
+    {
+      "from": "ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md",
       "not_in_snapshot": "ai4s/programs/dsainet/research/spatial_response_split_20261220/research_brief.md"
+    },
+    {
+      "from": "ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/dsainet/research/spatial_response_split_20261220/result_review/DISPOSITION.md"
     },
     {
       "from": "ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md",

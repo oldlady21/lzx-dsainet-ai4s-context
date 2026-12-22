@@ -1,8 +1,8 @@
 # lzx-dsainet-ai4s 讨论资料入口
 
 仓库：https://github.com/oldlady21/lzx-dsainet-ai4s-context
-导出时间（UTC）：2026-12-21T12:36:47.662422+00:00
-快照身份：`2ea40efdf5787f749c9369d61b857a4e284c33cdb843eef42f88b0772b65dd1c`
+导出时间（UTC）：2026-12-22T09:35:58.704981+00:00
+快照身份：`4843614522438ab38c56fd90d78fda69e67a167bc35df210fe03ec8d0873e172`
 
 这是本地已保存文件的公开讨论副本。来源与公开文件 SHA-256、脱敏计数、未公开引用见 [SYNC_MANIFEST.json](SYNC_MANIFEST.json)。
 机器字段已机械脱敏；保留原研究身份、冻结边界、预算、证据状态和历史。它不替代本地权威记录，不授予执行/恢复/改协议权限。
@@ -17,16 +17,13 @@
 {
   "dsainet": {
     "source_path": "ai4s/programs/dsainet/research/STATE.yaml",
-    "source_sha256": "33535049d98934698f410c5c04737cd8f13765946e6a2a188fc7cee10c9bf832",
+    "source_sha256": "e4fc4b95a19c1f43cad45be7003d8e2bdcae2d09779496c8b68c5c69c83e5fe9",
     "source_public_url": "https://github.com/oldlady21/lzx-dsainet-ai4s-context/blob/main/ai4s/programs/dsainet/research/STATE.yaml",
     "source_in_this_repository": true,
-    "source_updated_at": "2026-12-21T12:25:17.225919+00:00",
-    "status": "ANALYZING",
-    "paused": false,
-    "active_run": {
-      "round_id": "dsainet-spatial-response-split-r1",
-      "dispatch_status": "REMOTE_ACCEPTED"
-    },
+    "source_updated_at": "2026-12-22T08:11:29.604475+00:00",
+    "status": "COMPLETE_MAX_ROUNDS",
+    "paused": true,
+    "active_run": null,
     "active_operation": null
   }
 }
