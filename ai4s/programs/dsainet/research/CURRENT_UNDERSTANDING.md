@@ -2,6 +2,14 @@
 
 ## 当前研究判断
 
+2026-12-24，**本次两库四臂扩大复核已完成。保留 001 整法开发信号，结束当前短支延后访问实例的重点培育。** [两库综合与投入判断](access_four_20261223/TWO_DATASET_RESULTS.md) · [事前方案](access_four_20261223/TWO_DATASETS.md)。两库各用 seed 2、3、4 的完整同期 B0、P、C 和从头训练的直接读出 D，共 57 个四元组、228 个有效拟合。沿用原生配方与 15–100 单点。P−B0 在 [001](access_four_20261223/RESULT_ANALYSIS.md) 为 +3.993 pp，8/9 人正，删一最低 +2.951，[SCREEN_POSITIVE](dsainet-access-four-r1_decision.yaml)。在 [PhysioNet MI](access_pn_20261223/RESULT_ANALYSIS.md) 为 −2.480 pp，三枚都负，82/109 人下降，两组动作内也都下降，[NO_SIGNAL](dsainet-access-pn-r1_decision.yaml)。各库独立判定，均为已有暴露开发。两库 P−C 分别 −0.064、−0.140，001 合初筛共五枚描述 +0.062，已选源人即时切换也很小。缺少延后访问的独立判别增量，不能推断两模型等效。
+
+[从头 D 改变了归因](access_four_20261223/TWO_DATASET_CHECKS.json)。D−B0 从 +2.887 变为 −3.860 pp，P−D 从 +1.106 变为 +1.380，C−D 从 +1.170 变为 +1.520。001 的 P−D 有一枚少对 1 条，C−D 过单项，但两对去 A08 都反号且增加 NLL 和高置信错率。PN 两对多数人正，却都出现三人重复重损，双拳对双脚组内无增量，净收益主要在追回 B0 已会而 D 不会的试次。两种后端都不具备普遍双支增益证据。[PN 训练诊断](access_pn_20261223/RESULT_ANALYSIS.md#训练健康分析)显示 P、C、D 前十轮源侧全部领先 B0，到 41–60 轮训练仍领先但源侧明显落后。保留能否让时空读出补足原生判别且保护个人的问题。后继须有区别于简单直读和完整访问的新预测，能解释动作组差异及原生能力保留。单纯补种子、改选点或改推 C 无法解决当前争议。本批到此收束，无后续派发或正式 Claim。
+
+[PN 设备风险与恢复](access_pn_20261223/RECOVERY_CLOSEOUT.md) · [专项外审处置](access_pn_20261223/result_review/DISPOSITION.md)。原拟合 3 项源侧失败同身份补一次，其余 117 不动。编号 2 集中出现源复读差、两项同条件 B0 首轮轨迹分叉和交付拟合中最高的五个梯度峰。未确认硬件原因。即使给全部 17 个关联任务最有利的数学界，四对仍各有重复重损者。可保留原否决，不能保证无扰动效应值。新研究应先核实该设备一致性，不将本批疑点权重直接当作无争议复用参照。未修改共享设备策略。
+
+2026-12-23，**原生双支加时空直接读出获得可信的 001 开发收益，短支推迟取得这组方向的独立收益尚未成立。** [完整同期三臂](delayed_contrast_20261223/RESULT_ANALYSIS.md)中，只有 P−B0 决定[整法 SCREEN_POSITIVE](dsainet-delayed-contrast-r1_decision.yaml)。两枚与两会话均正、逐人留一稳健。同头完整输入 C 已获得相近收益，P−C 两枚反向，去掉最大贡献人转负。两者共有的净纠错占主要部分。两枚均稳定受益者只有四人，源选点明显提前，第二枚 NLL 与高置信错误反向。按[复核](delayed_contrast_20261223/result_review/DISPOSITION.md)保留早期读出与深部路径联合学习问题，暂不认定创新 A。结论限已反复使用的 001 九人和原单选点配方，PN 仍仅有相关原生探针，不能据此推及跨库或运动生理。
+
 2026-12-22，**完整校正 F 的波形作用在两库选点源人上可见，稳定的跨导分类增量尚未确立。暂不列为创新 A 主攻。** [001 同期九折三臂](spatial_001_20261222/RESULT_ANALYSIS.md)以原生 B0 和逐导 D 分开检验整法与增量。F−B0 +0.270 pp（+2.373 / −1.833），F−D +0.318（−0.019 / +0.656），两者均过保护，均未过均差和两次严格正向，[登记 NO_SIGNAL](dsainet-spatial-001-r1_decision.yaml)。前者 5 人正，后者 6 人正，各仅 2 人两次都正。F−D 合计净多 33 次，A01 一人多 131 次，A08 少 86 次。两项 NLL 都更高。三臂都能拟合，无改选或延长训练依据。
 
 [PN 专项](spatial_diagonal_20261221/RESULT_ANALYSIS.md)的整法收益限于同一已暴露 109 人十折。种子 2、3 的 F（旧 C）、D 对[原生](branch_relation_20261219/RESULT_ANALYSIS.md) +2.118、+1.408 pp，F−D +0.710 且 14 人退至少 5 点，超过上限 12，[原判 NO_SIGNAL](dsainet-spatial-diagonal-r1_decision.yaml)。种子 0、1 复用上轮 F、B0，仅补 D。四次 F−D 都正、NLL 都降，描述 +1.086 不改判。两批个人增量相关仅 0.019。主批双拳双脚组内 +1.896，左右拳 +0.137，右拳召回 −2.907。[PN 结果意见](spatial_diagonal_20261221/result_review/DISPOSITION.md)仍适用。
@@ -72,6 +80,12 @@
 
 **[五次重复的分差分解](shared_context_review_20261217/OFFSET_REPORT.md)** 显示，B0 和双速率同一人同一划分跨会话的逐类分数偏移内积中，84% 左右由各真类共有的平移贡献。B0 换真类的内积中约七成沿双手对脚舌轴。去掉温度尺度和换 seed 后仍可见，可能来自人、固定分区或交互，不能换算成可纠错比例。只追问单条试次内能否减少对这种分差的依赖。
 
+**将偏移剔除后，动作排序对空间核的要求仍因人而异。** 已选 001 原生核的[交叉熵](conditional_origin_20261222/source_or_trial/GRADIENT_RESULT.md)和[去固定类偏移的会话内排序导数](conditional_origin_20261222/source_or_trial/RANK_RESULT.md)可见同一人的跨日方向有重复。后一项的每组面外拟合同人余弦 .273 / .320，错配 −.043 / −.057，源两人之差 .419 / .290，16/18 正。只变行增益的方向重复得更好，能量小。源差沿拟合人子空间保留的跨日内积有限。故值得检验能否在拟合时容纳分歧、推理时保留配套空间响应。不能推出新人需要哪个方向，也不能据此认定跨导或个体化有效。只用作候选取舍。
+
+**在训练时分担个人差异，推理时等权合并，不能保证对新人的动作判别。** [五套空间核](source_banks_20261223/RESULT_ANALYSIS.md)在拟合数据偏向本人比均匀高 1.72 pp，错轮比本人低 5.19 pp。源选模人用相同权重，非线性后再合并比只用共同核高 .280 pp、比提前合并高 .217。保持各组对同一人的对应相对四序错配只高 .098，拟合侧重算两处 BN 后仅 +.029 且种子反向。001 对实际原生 −1.514 pp（−.849 / −2.180），净失 157 条，组内占 116，左右手排序下降，NLL 更高。[登记关闭](dsainet-source-banks-r1_decision.yaml)。不同人的空间需求可重复、条件拟合有效、多种响应有用都不保证来源对应有独立效用。重开需要无身份取用及区分同容量非来源替代的证据，不调偏移量或显示频率。
+
+**时间均值的人间偏移可以被估计，减少它仍未解决输出偏向。** [跨轮复核](conditional_origin_20261222/research_brief.md)覆盖联合回读。[原生 38 个选点](conditional_origin_20261222/RESULT.md)用拟合类差的正交补估人均偏移，改两支压缩后的共同输入，保留各格相对差和拟合类均值差。同一批源选模人，001 / PN 中间偏移的平方范数仅余 .351 / .357，四分数的均值偏向却达到原来的 1.088 / 1.057，ACC −.603 / −.050 pp，六对排序均降。停止此固定校正，不改剂量。先区分人间响应方向与普通增益，不能把减少中间层的人间距离作为解码增量的充分依据。
+
 **最近三项正式负判已完成[跨轮复核](regional_span_review_20261217/research_brief.md)。** 在中线及左右各自相对中线的时间子空间上，两个节律带的跨人四类方向强于简单逐导相对能量，却和整体移位只差 .00064。[咨询及反证](regional_span_review_20261217/ROUTE_DECISION.md)表明，只用另四人参考，P 对两份 B0 拟合残差的跨会话四类方向均负且低于错位。停止这项新前端及寻址解释，不把静态类别方向换算成解码增量。
 
 **让持续水平只以一阶响应进入双尺度网络，原配方几乎没有学起来。** [整法九折](level_tangent_network_20261217/RESULT_ANALYSIS.md)的 18 格训练末段仅 25.10%–30.04%，[采样梯度](level_tangent_network_20261217/GRADIENT_HEALTH.txt)在全部格都有超过 50 的记录，B0 峰值 11.53。未见人 ACC 由 52.324% 降至 28.858%，九人均损失超过 10 pp。[关闭当前实例](dsainet-level-tangent-network-r1_decision.yaml)，不能把共同配方下的拟合障碍概括为持续水平无效或条件仿射的表达上限。与前两项正式负判共同触发跨轮选题复核。
@@ -118,12 +132,22 @@
 
 ### 粗细表征与交互
 
+**保留持续水平对读数的作用，暂缓用轨迹限制全程选时。** [原位首段波形](conditional_evidence_20261222/RESULT.md)以固定单位方向补入原生分数，001 源验证 +1.852 pp，PN −.005。提示混杂未排除。[真实池化位置](conditional_evidence_20261222/PATCH_RESULT.md)的格间变化 T 在 001 仍 +1.577 pp，PN +.191、重复反向。格内剩余不能说明必须学全局时间旋转。[同权交叉复核](signal_and_address_20261222/RESULT.md)只将去均值轨迹用于全部选时，保留完整内容 N，001 / PN 为 +.275 / −.234 pp。反过来只让 T 提供值与直通，−6.829 / −2.286。只在 inter 用 T 选时小幅同向，NLL 均变差。旧点定向干预，均无重训或新审计。保留完整内容的学习机会，停止 T 控制所有寻址。
+
+**保住全局均值不足以支持迁移局部时序预测器。** [跨尺度时间预测器](context_transfer_20261222/RESULT_ANALYSIS.md)在原生 inter 位置用供体两邻格到中点的岭映射读另一支，九折 −0.820 pp（−1.485 / −0.154），[登记 NO_SIGNAL](dsainet-context-transfer-r1_decision.yaml)。末十轮源 ACC 两次较好，原单选点源 ACC 与开发审计两次均低。A01 在 s0、s1 为 −22.049 / +3.819 pp，九人有六人跨次反号。保留单点与训练轨迹的区别，关闭当前实例。没有证明逐点交互无用，也无证据支持按审计结果改选点。
+
+**同一已选模型的 intra 和 inter 对供体选择的依赖很不同。** 38 份 B0 [源验证对照](inter_evidence_20261222/RESULT.md)中，双向 inter 全换成供体 V 的均值，001 / PN 四类 ACC +.039 / +.016 pp，NLL 均升约 .016。只切掉两条跨支消息，ACC −1.317 / −.915 pp，两库两次组内排序均降，NLL 却均好。相比之下，[intra 换均匀](event_or_query_20261220/SOURCE_RESULT.md)两库均损失超过 12 pp。保留分支独立的地址选择和 inter 全局值，暂缓更复杂的逐点派发。用共同查询的供体联合票调整 inter，排序未稳定胜错配。保留训练中可利用个别消息和动作的可能，固定点干预不说明平均重训足够。
+
 **混用摘要的线索比固定分工强。** 旧源侧比较中，激活均值与能量各给一支，较两支同用一种的平均优势在有、无 inter 时分别为 +1.369、+1.034 pp。九人中无人跨两个后端和两个 seed 都支持固定由粗支接能量。两组比较共用数据和原生参照，适中用量也可能解释差异，不能据此认定跨支交互必要。[A 池化复盘](../../../_work/dsainet_scientific_retrospective_20261213/REPORT.md#pooling) · [F 逐人复算](../../../_work/integrated_research_strategy_20261213/EVIDENCE.md#d-old)
 
 **改变信息来源未必带来原生净收益。** 跨支 FFN 门控对等剂量自门控两 seed 均正，平均 +0.96 pp，对 B0 却为 −0.85 pp。同刻共波动读出没有稳定超过 B0 和错时读出。供体消息减同刻参照对 B0 和等范数错时参照仅 +0.28、+0.17 pp，均跨 seed 反向。三种固定接线均登记 NO_SIGNAL，不能合并推断双支无用。
 
 - FFN 门控见[设计](inter_ffn_cross_gate_20261209/research_brief.md)、[分析](inter_ffn_cross_gate_20261209/analysis_verified/ANALYSIS.json)和[判决](dsainet-inter-ffn-cross-gate-r1_decision.yaml)。共波动读出见[分析](coscale_readout_20261208/analysis_verified/ANALYSIS.json)与[判决](dsainet-coscale-readout-r1_decision.yaml)。
 - 同刻参照见[设计](inter_value_reference_20261208/research_brief.md)、[完整性核验](inter_value_reference_20261208_torch113_repair1/analysis_verified/RECOVERY_INTEGRITY.json)、[分析](inter_value_reference_20261208_torch113_repair1/analysis_verified/ANALYSIS.json)和[判决](dsainet-inter-value-reference-r1_decision.yaml)。
+
+**两支对同一组时空信息的依赖不同。** 两库原生 38 个选点仅在各自源人上，第二次池化后去掉拟合人三维时变类差，001／PN 首位下降 12.30／18.63 pp。[直接头和两支分开解释](trial_reference_20261223/locked_component/RESULT.md)、[局部斜率](trial_reference_20261223/locked_component/SLOPE_RESULT.md)都不足以恢复原效用。[仅删长支](trial_reference_20261223/locked_component/BRANCH_RESULT.md)下降 8.07／12.24 pp，仅删短支下降 1.78／.58。短支已删时，保留长支相应回传两库均高约 2.87 pp。叠加同样直接头后，删短支却仍比两支完整低 .84／.12 pp，四次均负。[独立质疑和处置](trial_reference_20261223/locked_component/review/DISPOSITION.md)要求的同头同参数比较现已在 001 完成。[联合学习后](delayed_contrast_20261223/RESULT_ANALYSIS.md)，原选模人上 P 恢复短支完整访问的变化约 −0.04 pp，去直接项 −20.79，单看直接项 −5.11。错位、改换分支和指定回传也未显示稳定优势。两库原生探针和本轮可学习方向并非同一投影，不能推出普遍回传无效。收束本次延后限制，只有出现超出强 C 的可复验效用和针对性使用证据才重审。时刻与视觉提示仍未分离。
+
+**原生对时间顺序敏感，不能推出应再加入局部先后关系。** [选题复核](trial_reference_20261223/FIRST.md)覆盖多相与相交方向。原生旧点只在原选模人上读数。同时去掉两支 ConvTime 栈在序列翻转共轭和位置相加前内容反号下均变号的量，001 / PN 首位 −.51 / −1.04 pp（[初算](trial_reference_20261223/ORDER_RESULT.md)）。[相对两种背景的复核](trial_reference_20261223/COOP_RESULT.md)说明对长支而言单格响应相加已经保留大部分首位。[受限邻域的等级顺序](trial_reference_20261223/order_mechanism/LOCAL_RESULT.md)不能稳定区别普通时间趋势，停该读法。
 
 ### 时间尺度与训练
 
@@ -169,11 +193,21 @@
 
 ## 当前待区分的问题
 
-**原生压缩和交互应保留到哪一步？** [跨半段预测](cross_half_spatial_20261216/RESULT_ANALYSIS.md)、[时间模式分配](time_mode_allocation_20261216/RESULT_ANALYSIS.md)与[滤组空间反差](filter_covariance_contrast_20261216/RESULT_ANALYSIS.md)检验了不同预测，却都沿用原生可训练参数、双支交互和读出。三项未见九折净收益，尚未比较让网络学习不同的压缩或交换方式能否保留跨人判别信息。[独立功率图](shell_path_contrast_20261214/RESULT_ANALYSIS.md)连拟合也落后，不能分开固定谱窗、容量、训练条件与路径的影响。再比较两类设计时，应指出简单变换不能利用的具体信息，及学习它需要的输入和公平训练机会。错配或逐导替代已能解释局部信号时，单凭可测差异不足以优先投入。
+**原生压缩和交互应保留到哪一步？** [同头三臂](delayed_contrast_20261223/RESULT_ANALYSIS.md)使“联合模型能否在同一可训练前端加直接分类头之上，稳定取得足以承担复杂度的增量”优先于继续调整短支时机。需要独立从头训练的简单模型，原选点临时关闭一项不能代替该比较。原生参照、P 整法和同头 C 的角色不能互换。[跨半段预测](cross_half_spatial_20261216/RESULT_ANALYSIS.md)、[时间模式分配](time_mode_allocation_20261216/RESULT_ANALYSIS.md)与[滤组空间反差](filter_covariance_contrast_20261216/RESULT_ANALYSIS.md)检验了不同预测，却都沿用原生可训练参数、双支交互和读出。三项未见九折净收益，尚未比较让网络学习不同的压缩或交换方式能否保留跨人判别信息。[独立功率图](shell_path_contrast_20261214/RESULT_ANALYSIS.md)连拟合也落后，不能分开固定谱窗、容量、训练条件与路径的影响。再比较两类设计时，应指出简单变换不能利用的具体信息，及学习它需要的输入和公平训练机会。错配或逐导替代已能解释局部信号时，单凭可测差异不足以优先投入。
 
 **粗支衰减记忆已按 NO_SIGNAL 收束。** [补跑后完整分析](coarse_decay_memory_20261212/RESULT_ANALYSIS.md)与[判决](dsainet-coarse-decay-memory-r1_decision.yaml)显示，P−B0 平均 −1.736 pp，两个 seed 分别 −0.193、−3.279 pp。A01、A07 回撤超过 5 pp。36 项拟合、36 项审计齐全。关闭当前两层粗支替换组合，不触发依赖整法阳性的平窗对照。无机制臂，不能据此排除一般长时记忆。
 
 ### 压缩前该保留什么
+
+**在各核只有两个空间读数之前，需要读取其它核的部分重合方向吗？** [两库已选点](rotation_evidence_20261223/RESULT.md)的旋转朝向在给定功率及无方向量之后没有一致的判别增量，[相似内容协调](rotation_evidence_20261223/interaction_options/RESULT.md)不胜错配。转到第一次空间测量。[固定空间削弱](rotation_evidence_20261223/common_components/review/DISPOSITION.md)会让方向偏离的纯源只剩约四分之一，所以不预先决定共同成分的去留。[两份旧原生点的无标签输入](rotation_evidence_20261223/common_components/ANGULAR_RESULT.md)中，其余组方向在本组切空间的响应有原信号约三分之一，静态联合重构不足，普通幅度二阶矩仍能近似大部。[原生 001 开发](angular_read_20261223/RESULT_ANALYSIS.md)保留原测量并多学两行，读取对单一空间源为零的成分。两次左右手排序均改善，但手部试次组内净多对 40、跨组净少对 120，整体 −0.521 pp（+0.193 / −1.235），[关闭本实例](dsainet-angular-read-r1_decision.yaml)。在选点源侧，切除有损，匹配普通二阶矩几乎追平。今后要区分通路被使用、超出等量证据的独有价值和首位决策改善，不能把排序直接写成四类解码收益。
+
+**固定格内的全部值是否应该保留到两支各自选完内容？** [软边界专项](variable_partition_20261223/RESULT.md)对两库原生已选权重只作源侧替换。响应定界对均匀软边和镜像在 001 低 .005/.019 pp，PN 高 .051/.045，对 PN 原生也只约 +.007。降低这项分段方案，仍不能排除较细的观测对后续取用有用。[本次跨轮复核](competing_interpretations_20261223/FIRST.md)覆盖五套空间核，原首选动作条件路径的跳转解释出现翻号，且有一阶局部替代。[独立复算和外审处置](competing_interpretations_20261223/review/DISPOSITION.md)改选[同一采样偏移的跨格轨迹](phase_tracks_20261223/research_brief.md)。[整法结果](phase_tracks_20261223/RESULT_ANALYSIS.md)在 001 为 −1.244 pp（−.675 / −1.813），只有 A02 两次正，组间少 154、组内多 25，左右手排序仍降，[登记关闭](dsainet-phase-tracks-r1_decision.yaml)。在 P 的选模人上提前均池损失 3.390 pp，共用注意矩阵而各读本相也低 1.032，说明各相取用已起作用。与四种逐格重排相比只高 .188 pp，排序差 +.010 pp 且种子异向，没有达到跨格连续性预期。两臂都学得起来，P 早期较快但选点源和开发均低。保留原生有符号均值和内容选择优先，降低无直接格均值的多次编码。重开须解释跨格对应何以超过同格无序的多次读取。
+
+**沿用原生时间值，重新考虑何时决定空间测量。** [跨轮复核](ordered_or_static_20261222/research_brief.md)覆盖近期三项闭案中尚未复核的单删支持。38 个旧点源侧，扣除水平、趋势和共同轨迹后，真实[顺序余量](ordered_or_static_20261222/RESULT.md)比乱序可读，但向原生固定叠加仍 −.965 / −.566 pp（001 / PN）。把原生空间核和两条类时间方向都投掉后，[双轴余量](ordered_or_static_20261222/flexible_learning/axis/RESULT.md)虽然与整例余弦 .959 / .954，却只保留拟合类差范数 .518 / .356，源侧固定叠加仍负。两项不派发，不据此否决其他学习方式。原生两固定核先把导联压缩、后形成两种上下文，这一先后关系值得放开。[联合空间回读](joint_waveform_read_20261222/research_brief.md)保留原路与原 inter，在原生首 BN 后留存两种上下文可重新测量的值。其主要对手是相同路径、各支单独求解的动态读数。[九折闭案](joint_waveform_read_20261222/RESULT_ANALYSIS.md)与[判决](dsainet-joint-waveform-read-r1_decision.yaml)改变了这项取舍。保持输入和原路径也可能学出很强的替代依赖。已选源侧关门损 9.983 pp，联合解对同向量直接投影却只多 1/20736，对等幅独立解的净 32 条有 29 来自一人。末段拟合高 5.04 pp，开发效用 −4.697 pp，两枚皆退。关闭本实例和门量微调。与下述单删约束共同提示，后续须区分更强的读出、可迁移的判别增量和跨人适配，不能把干预敏感直接当作独有功能。
+
+**降低过度确信不保证保住动作差异。** [逐一省略单导的支持响应](electrode_support_20261222/RESULT_ANALYSIS.md)保留短支全量，长支读相对全零点在所有单删中都成立的同向部分。001 普通九折两次 −.791/−2.141 pp，均差 −1.466，A01、A03 两次均退，均值 −10.590/−9.028，逐一去人仍负，[NO_SIGNAL](dsainet-electrode-support-r1_decision.yaml)。所选点源 ACC 接近，源 NLL 与审计 NLL 下降，高置信错误少 140 条，但 Brier 略高，六对 AUC 下降。左右手 AUC 两次均降，足舌均升，四类净正确 −215/−227/+112/+178。中、后期所有格拟合 ACC 都低于 B0。身份错配和逐行缩放在[技术阶段](electrode_support_20261222/SELECTED_CHECK.json)可辨，不能归因为真实电极分工。本实例及调弱省略停。下一结构应避免对局部强判别方向施加普遍抑制，保留两手与非手取舍的反证。
+
+**不再优先只在格内改变取时。** 两库已选原生点的[前端源人对照](reopen_A_20261222/DIRECTION.md)未支持优先给同一滤组配独立时间核。不同组时间任取的[原型](subspace_timing_20261222/DIAGNOSTIC.md)在无训练状态难与二阶近似区分，技术止步。允许同刻相加和反射参照竞争的[长支选时](opponent_pool_20261222/RESULT_ANALYSIS.md)已登记 [NO_SIGNAL](dsainet-opponent-pool-r1_decision.yaml)，九折 +0.521 / −1.119 pp，均值 −0.299。A02、03、04、08 两次正，A01、07 两次负且平均退 6.684、8.681。两次六对排序都降，末段拟合优势没有稳定转到源人。与[行独立取时](filter_time_coupling_20261217/RESULT_ANALYSIS.md)对相遇关系的处理相反，但排序风险相同。优先保留原生有符号波形，再找能跨人保住类别差异的尺度关系。两臂结果未否定反射本身，不重试原取样规则。
 
 [修订二 D](reserve_batch3_20261213/research_brief.md#d)在格内把相邻关系加回均值。折 0 的 128 条无标签源输入上，初始化时整项相对均值的 RMS 上界为 18.70%／17.78%，扣掉简单缩放二次项后只剩 2.53%／2.23%。这是两种不同的作用量，不能外推至训练后。[技术检查及条件](ordered_cell_pooling_20261213/research_brief.md) · [原始读数](ordered_cell_pooling_20261213/TECH_CHECK.json)
 
