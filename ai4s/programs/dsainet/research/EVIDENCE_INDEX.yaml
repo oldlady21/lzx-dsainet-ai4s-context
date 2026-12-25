@@ -18767,6 +18767,20 @@
       "round_contract": "ai4s/programs/dsainet/research/dsainet-access-pn-r1.yaml",
       "round_id": "dsainet-access-pn-r1",
       "run_id": "2026-12-23_dsainet_access_pn_r1-full-w1"
+    },
+    {
+      "claim_status": "no_paper_claim",
+      "decision": "DIAGNOSTIC_COMPLETE",
+      "decision_record": "ai4s/programs/dsainet/research/dsainet-dual-checkpoint-fairness-r1_decision.yaml",
+      "evidence_id": "AI4S-DSAINET-dsainet-dual-checkpoint-fairness-r1",
+      "executor_id": "lab10",
+      "follow_up_status": "v3_record_design_constraint_or_precise_closure",
+      "intake_status": "verified_ai4s_round",
+      "interpretation_boundary": "Selector comparison on nine exposed people only.",
+      "role": "diagnostic_observation",
+      "round_contract": "ai4s/programs/dsainet/research/dsainet-dual-checkpoint-fairness-r1.yaml",
+      "round_id": "dsainet-dual-checkpoint-fairness-r1",
+      "run_id": "2026-12-24_dsainet_dual_checkpoint_fairness_r1-full-w1"
     }
   ],
   "schema_version": "mieeg-ai4s-evidence-index-v1",

@@ -5098,6 +5098,32 @@
       },
       "closing_status": "COMPLETE_MAX_ROUNDS",
       "closure_reason": "Second dataset of the user-requested four-arm paired expansion, pre-specified before either outcome. Exposed PhysioNet MI 109 people, ten folds with all B0 P C D trained from scratch, seeds 2 3 4. One original selection. Separate ledger and bounded technical recovery only."
+    },
+    {
+      "campaign_id": "dsainet-access-pn-r1-20261223",
+      "closed_at": "2026-12-23T18:15:03.182116+00:00",
+      "closing_decision": {
+        "decision": "NO_SIGNAL",
+        "disposition": "NO_SIGNAL",
+        "round_id": "dsainet-access-pn-r1"
+      },
+      "closing_round": "dsainet-access-pn-r1",
+      "closing_run": {
+        "analysis_receipt_sha256": "0894d49034778143a4ee10b19f07a691ec086b8fe1e2073b448a0e6f5f4c6061",
+        "artifact_manifest_sha256": "b97814ce845ffb1abb33dc55634caf71a3279e53000d542340b7f8b42f3ef467",
+        "contract_sha256": "89d99be0855a20e480defff998017d7fa364216b7116e55a82c66db39eb390d9",
+        "full_payload_local": false,
+        "intake_path": "results/logs/remote/2026-12-23_dsainet_access_pn_r1-full-w1",
+        "intake_scope": "analysis_v1",
+        "run_id": "2026-12-23_dsainet_access_pn_r1-full-w1",
+        "run_status": "complete",
+        "transaction_id": "2026-12-23_dsainet_access_pn_r1-tx",
+        "transfer_bytes": 24937583,
+        "verified": true,
+        "verified_at": null
+      },
+      "closing_status": "COMPLETE_MAX_ROUNDS",
+      "closure_reason": "User authorized one independent paired dual-checkpoint methodology round on Lab10. B0 D170 D158, all nine contexts, seeds 2 and 3. No historical B0 substitution, no follow-up. See ai4s/programs/dsainet/research/dual_selector_20261224/AUTHORIZATION.md."
     }
   ],
   "automatic_follow_up": false,
@@ -5195,10 +5221,10 @@
   },
   "campaign": {
     "allowed_transitions": [
-      "CONFIRM_TO_CAP"
+      "SCREEN_NEW"
     ],
-    "authorization_reason": "Second dataset of the user-requested four-arm paired expansion, pre-specified before either outcome. Exposed PhysioNet MI 109 people, ten folds with all B0 P C D trained from scratch, seeds 2 3 4. One original selection. Separate ledger and bounded technical recovery only.",
-    "campaign_id": "dsainet-access-pn-r1-20261223",
+    "authorization_reason": "User authorized one independent paired dual-checkpoint methodology round on Lab10. B0 D170 D158, all nine contexts, seeds 2 and 3. No historical B0 substitution, no follow-up. See ai4s/programs/dsainet/research/dual_selector_20261224/AUTHORIZATION.md.",
+    "campaign_id": "dsainet-dual-checkpoint-fairness-r1-20261224",
     "continuation_policy_version": "evidence_to_design_v1",
     "decision_policy": "stop_at_positive",
     "execution_authorization": {
@@ -5210,47 +5236,47 @@
         "intake"
       ],
       "allowed_transitions": [
-        "CONFIRM_TO_CAP"
+        "SCREEN_NEW"
       ],
-      "authorization_ref": "ai4s/programs/dsainet/research/access_pn_20261223/AUTHORIZATION.md",
-      "campaign_id": "dsainet-access-pn-r1-20261223",
+      "authorization_ref": "ai4s/programs/dsainet/research/dual_selector_20261224/AUTHORIZATION.md",
+      "campaign_id": "dsainet-dual-checkpoint-fairness-r1-20261224",
       "executor_id": "lab10",
-      "recorded_at": "2026-12-23T11:34:15.573797+00:00",
+      "recorded_at": "2026-12-23T18:15:07.926244+00:00",
       "research_scope": {
         "allow_new_module": false,
         "allowed_module_ids": [
-          "dsainet.delayed-contrast.r1"
+          "dsainet.selector-fairness.v1"
         ],
         "allowed_stages": [
-          "DSAINET_ACCESS_PN_V1"
+          "DSAINET_DUAL_CHECKPOINT_FAIRNESS_V1"
         ],
-        "data_scope_id": "physionet-mi-109-exposed-fixed10-source-rotation",
-        "question_id": "delay-short-branch-access-to-learned-time-contrasts-until-cross-attention"
+        "data_scope_id": "bnci001-cue4-exposed-nine-contexts-fit5-select2-audit1-excluded1",
+        "question_id": "same-fit-raw-nll-versus-accuracy-selector"
       },
-      "source_sha256": "d9491f6bb976a4da7496b3f81027acbf189fe2072b635ef996a1460abdb39edd"
+      "source_sha256": "f51e7377a99533982bbb3aad3a4d800c3a5c97f8ea4c3fd88ddc8c147d6fd255"
     },
     "governance_chain_id": "dsainet-transaction-v4.7",
     "invalid_behavior": "fail_closed_without_advancing",
     "positive_signal_behavior": "pause_for_human_review",
     "purpose": "user-authorized bounded AI4S campaign",
     "queue_accounting": {
-      "2026-12-23_dsainet_access_pn_r1-full-w1": {
-        "contract_sha256": "89d99be0855a20e480defff998017d7fa364216b7116e55a82c66db39eb390d9",
-        "queue_seconds": 1193.527164697647,
-        "run_id": "2026-12-23_dsainet_access_pn_r1-full-w1",
-        "transaction_id": "2026-12-23_dsainet_access_pn_r1-tx"
+      "2026-12-24_dsainet_dual_checkpoint_fairness_r1-full-w1": {
+        "contract_sha256": "91d8feca04c78d3bfaae45c9ef54a93028bd78e840435a5fc3a5d680a039684c",
+        "queue_seconds": 13.405141353607178,
+        "run_id": "2026-12-24_dsainet_dual_checkpoint_fairness_r1-full-w1",
+        "transaction_id": "2026-12-24_dsainet_dual_checkpoint_fairness_r1-tx"
       }
     },
     "round_decisions": [
       {
-        "decision": "NO_SIGNAL",
-        "decision_record": "ai4s/programs/dsainet/research/dsainet-access-pn-r1_decision.yaml",
-        "evidence_id": "AI4S-DSAINET-dsainet-access-pn-r1",
-        "recorded_at": "2026-12-23T17:33:41.519897+00:00",
-        "round_id": "dsainet-access-pn-r1"
+        "decision": "DIAGNOSTIC_COMPLETE",
+        "decision_record": "ai4s/programs/dsainet/research/dsainet-dual-checkpoint-fairness-r1_decision.yaml",
+        "evidence_id": "AI4S-DSAINET-dsainet-dual-checkpoint-fairness-r1",
+        "recorded_at": "2026-12-23T19:34:04.351939+00:00",
+        "round_id": "dsainet-dual-checkpoint-fairness-r1"
       }
     ],
-    "started_at": "2026-12-23T11:34:10.165201+00:00"
+    "started_at": "2026-12-23T18:15:03.182626+00:00"
   },
   "capacity_calibration_recovery": {
     "added_budget_seconds": 0,
@@ -23433,6 +23459,125 @@
           }
         ]
       }
+    },
+    {
+      "decision": {
+        "claim_status": "no_paper_claim",
+        "decision": "DIAGNOSTIC_COMPLETE",
+        "disposition": "KEEP_R0",
+        "next_training_authorized": false,
+        "round_id": "dsainet-dual-checkpoint-fairness-r1",
+        "run_action": "STOP",
+        "scientific_release": "DEVELOPMENT_ONLY"
+      },
+      "decision_record": "ai4s/programs/dsainet/research/dsainet-dual-checkpoint-fairness-r1_decision.yaml",
+      "evidence_id": "AI4S-DSAINET-dsainet-dual-checkpoint-fairness-r1",
+      "round_id": "dsainet-dual-checkpoint-fairness-r1",
+      "run": {
+        "bundle_id": "2026-12-24_dsainet_dual_checkpoint_fairness_r1_bundle",
+        "dispatch_status": "REMOTE_ACCEPTED",
+        "estimated_training_hours": 40.0,
+        "execution_mode": "user_managed",
+        "executor_id": "lab10",
+        "planned_units": 109,
+        "recorded_at": "2026-12-23T18:25:59.434508+00:00",
+        "round_id": "dsainet-dual-checkpoint-fairness-r1",
+        "run_prefix": "2026-12-24_dsainet_dual_checkpoint_fairness_r1",
+        "transaction_operations": [
+          {
+            "operation": "upload",
+            "recorded_at": "2026-12-23T18:27:06.516902+00:00",
+            "result": {
+              "action": "UPLOADED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-12-24_dsainet_dual_checkpoint_fairness_r1-full-w1"
+            }
+          },
+          {
+            "operation": "launch",
+            "recorded_at": "2026-12-23T18:27:13.158405+00:00",
+            "result": {
+              "action": "SUBMISSION_SENT_NOT_VERIFIED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-12-24_dsainet_dual_checkpoint_fairness_r1-full-w1"
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-12-23T18:27:22.266798+00:00",
+            "result": {
+              "action": "WAIT_FOR_RESOURCES",
+              "node_id": "smoke",
+              "run_id": "2026-12-24_dsainet_dual_checkpoint_fairness_r1-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "91d8feca04c78d3bfaae45c9ef54a93028bd78e840435a5fc3a5d680a039684c",
+                "execution_seconds": 3.7582521438598633,
+                "queue_seconds": 1.1125411987304688,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-12-24_dsainet_dual_checkpoint_fairness_r1-full-w1",
+                "transaction_id": "2026-12-24_dsainet_dual_checkpoint_fairness_r1-tx",
+                "waiting_for_resources": true,
+                "wall_seconds": 4.870793342590332
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-12-23T18:28:32.149458+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "screen",
+              "run_id": "2026-12-24_dsainet_dual_checkpoint_fairness_r1-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "91d8feca04c78d3bfaae45c9ef54a93028bd78e840435a5fc3a5d680a039684c",
+                "execution_seconds": 65.26783561706543,
+                "queue_seconds": 9.486619234085083,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-12-24_dsainet_dual_checkpoint_fairness_r1-full-w1",
+                "transaction_id": "2026-12-24_dsainet_dual_checkpoint_fairness_r1-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 74.75445485115051
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-12-23T19:20:30.927764+00:00",
+            "result": {
+              "action": "FETCH_VERIFY_INTAKE",
+              "run_id": "2026-12-24_dsainet_dual_checkpoint_fairness_r1-full-w1",
+              "scientific_stop_boundary": "NEXT_SCIENTIFIC_DECISION",
+              "timing": {
+                "contract_sha256": "91d8feca04c78d3bfaae45c9ef54a93028bd78e840435a5fc3a5d680a039684c",
+                "execution_seconds": 3147.900584936142,
+                "queue_seconds": 13.405141353607178,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-12-24_dsainet_dual_checkpoint_fairness_r1-full-w1",
+                "transaction_id": "2026-12-24_dsainet_dual_checkpoint_fairness_r1-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 3161.305726289749
+              }
+            }
+          },
+          {
+            "operation": "fetch",
+            "recorded_at": "2026-12-23T19:23:50.280743+00:00",
+            "result": {
+              "analysis_receipt_sha256": "a28aeda1a3b6bc21e0f507270c4d0af723dd7e708153aaa77eb56ad365135af8",
+              "artifact_manifest_sha256": "b7d674d3a0ebe1020ecffa44e1ba4aad5933076c707ed2c38b1ec6996af9f62f",
+              "contract_sha256": "91d8feca04c78d3bfaae45c9ef54a93028bd78e840435a5fc3a5d680a039684c",
+              "full_payload_local": false,
+              "intake_scope": "analysis_v1",
+              "run_id": "2026-12-24_dsainet_dual_checkpoint_fairness_r1-full-w1",
+              "transaction_id": "2026-12-24_dsainet_dual_checkpoint_fairness_r1-tx",
+              "transfer_bytes": 12244183,
+              "verified": true
+            }
+          }
+        ]
+      }
     }
   ],
   "continuation_history": [
@@ -37112,9 +37257,13 @@
     ]
   },
   "last_decision": {
-    "decision": "NO_SIGNAL",
-    "disposition": "NO_SIGNAL",
-    "round_id": "dsainet-access-pn-r1"
+    "claim_status": "no_paper_claim",
+    "decision": "DIAGNOSTIC_COMPLETE",
+    "disposition": "KEEP_R0",
+    "next_training_authorized": false,
+    "round_id": "dsainet-dual-checkpoint-fairness-r1",
+    "run_action": "STOP",
+    "scientific_release": "DEVELOPMENT_ONLY"
   },
   "last_ds07_activation": {
     "authorization_id": "DS07-R1-SCIENCE1-266H-20261102",
@@ -38643,9 +38792,9 @@
     "standard_verified_intake": false
   },
   "last_round_evidence": {
-    "decision_record": "ai4s/programs/dsainet/research/dsainet-access-pn-r1_decision.yaml",
-    "evidence_id": "AI4S-DSAINET-dsainet-access-pn-r1",
-    "role": "exact_negative_boundary"
+    "decision_record": "ai4s/programs/dsainet/research/dsainet-dual-checkpoint-fairness-r1_decision.yaml",
+    "evidence_id": "AI4S-DSAINET-dsainet-dual-checkpoint-fairness-r1",
+    "role": "diagnostic_observation"
   },
   "last_status_check": {
     "automatic_monitor_enabled": false,
@@ -38681,16 +38830,16 @@
     "technical_acceptance": "PASS_OFFLINE_REPLAY"
   },
   "last_verified_intake": {
-    "analysis_receipt_sha256": "0894d49034778143a4ee10b19f07a691ec086b8fe1e2073b448a0e6f5f4c6061",
-    "artifact_manifest_sha256": "b97814ce845ffb1abb33dc55634caf71a3279e53000d542340b7f8b42f3ef467",
-    "contract_sha256": "89d99be0855a20e480defff998017d7fa364216b7116e55a82c66db39eb390d9",
+    "analysis_receipt_sha256": "a28aeda1a3b6bc21e0f507270c4d0af723dd7e708153aaa77eb56ad365135af8",
+    "artifact_manifest_sha256": "b7d674d3a0ebe1020ecffa44e1ba4aad5933076c707ed2c38b1ec6996af9f62f",
+    "contract_sha256": "91d8feca04c78d3bfaae45c9ef54a93028bd78e840435a5fc3a5d680a039684c",
     "full_payload_local": false,
-    "intake_path": "results/logs/remote/2026-12-23_dsainet_access_pn_r1-full-w1",
+    "intake_path": "results/logs/remote/2026-12-24_dsainet_dual_checkpoint_fairness_r1-full-w1",
     "intake_scope": "analysis_v1",
-    "run_id": "2026-12-23_dsainet_access_pn_r1-full-w1",
+    "run_id": "2026-12-24_dsainet_dual_checkpoint_fairness_r1-full-w1",
     "run_status": "complete",
-    "transaction_id": "2026-12-23_dsainet_access_pn_r1-tx",
-    "transfer_bytes": 24937583,
+    "transaction_id": "2026-12-24_dsainet_dual_checkpoint_fairness_r1-tx",
+    "transfer_bytes": 12244183,
     "verified": true,
     "verified_at": null
   },
@@ -39759,7 +39908,7 @@
     "night_budget_hours": 48.0,
     "queue_time_policy": "exclude_resource_wait",
     "round_index": 1,
-    "started_at": "2026-12-23T11:34:10.165201+00:00"
+    "started_at": "2026-12-23T18:15:03.182626+00:00"
   },
   "schema_version": "mieeg-ai4s-state-v1",
   "scientific_interpretation": {
@@ -39820,7 +39969,7 @@
     "total_hours": 276,
     "transaction_ceiling_hours": 47
   },
-  "updated_at": "2026-12-23T17:33:41.519897+00:00",
+  "updated_at": "2026-12-23T19:34:04.351939+00:00",
   "user_pause": {
     "archive_reason": "解除 PhysioNet 用户暂停：恢复指令见本轮 AUTHORIZATION.md。",
     "archived": true,
@@ -39835,8 +39984,8 @@
     ]
   },
   "v3_follow_up": {
-    "decision_record": "ai4s/programs/dsainet/research/dsainet-access-pn-r1_decision.yaml",
-    "evidence_id": "AI4S-DSAINET-dsainet-access-pn-r1",
+    "decision_record": "ai4s/programs/dsainet/research/dsainet-dual-checkpoint-fairness-r1_decision.yaml",
+    "evidence_id": "AI4S-DSAINET-dsainet-dual-checkpoint-fairness-r1",
     "next_design": null,
     "reason": "round_limit"
   },
